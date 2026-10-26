@@ -61,6 +61,8 @@ export interface YearTransition {
       frame: number;
       open: number;
       central: number;
+      own: number;
+      ownSlots: number;
       slots: number;
       topics: number;
       climatePercent: number;
@@ -205,6 +207,8 @@ export function buildYearTransition(exec: ExecutiveSummary): YearTransition {
         frame: g9.frame,
         open: g9.budget,
         central: g9.central,
+        own: g9.own,
+        ownSlots: g9.ownSlots,
         slots: g9.slots,
         topics: g9.topics,
         climatePercent: g9.climatePercent,

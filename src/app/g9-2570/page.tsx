@@ -12,17 +12,21 @@ import raw from "@/data/g9-2570-topics.json";
 export const metadata: Metadata = {
   title: "(ร่าง) แนวทางโครงการย่อย ง.9 ปีงบประมาณ 2570 | ใต้ร่มพระบารมี",
   description:
-    "(ร่าง) แนวทางโครงการย่อย ง.9 ปีงบประมาณ 2570 ทั้ง 33 หัวข้อ 61 โครงการ — วัตถุประสงค์ เป้า ระยะเวลา วงเงิน หมวดงบที่แนะนำ และข้อควรระวังในการเขียน (ร่างเพื่อหารือ)",
+    "(ร่าง) แนวทางโครงการย่อย ง.9 ปีงบประมาณ 2570 29 หัวข้อ 51 โครงการ ตามร่างประกาศรับข้อเสนอ V1 — วัตถุประสงค์ เป้า ระยะเวลา วงเงิน หมวดงบที่แนะนำ และข้อควรระวังในการเขียน (ร่างเพื่อหารือ)",
 };
 
 interface Section { label: string; items: string[] }
 interface Topic {
-  code: string; plan: string; frame: string; frameName: string; title: string;
+  code: string; annCode: string; plan: string; frame: string; frameName: string; title: string;
   months: number; window: string; slots: number; budgetEach: number; track: string;
   climateCore: boolean; climateNote: string; sections: Section[];
 }
 interface Data {
-  meta: { status: string; source: string; exported: string; note: string; slots: number; topics: number; open: number };
+  meta: {
+    status: string; source: string; exported: string; note: string; slots: number; topics: number; open: number;
+    ownRun: { code: string; title: string; slots: number; budgetEach: number; months: number; track: string; whole: boolean }[];
+    ownSlots: number; ownBudget: number; ownNote: string;
+  };
   frames: { id: string; plan: string; name: string; budget: number }[];
   rules: Record<string, (string | string[])[]>;
   topicsList: Topic[];
@@ -93,8 +97,9 @@ function TopicCard({ t }: { t: Topic }) {
     <details id={t.code} className="group scroll-mt-20 rounded-lg bg-white ring-1 ring-slate-200 open:ring-cyan-300">
       <summary className="cursor-pointer list-none px-3 py-2.5">
         <p className="text-[0.95rem] font-medium leading-snug text-slate-800">
-          <span className="mr-1.5 rounded bg-slate-700 px-1.5 text-[0.8rem] font-bold text-white">{t.code}</span>
+          <span className="mr-1.5 rounded bg-slate-700 px-1.5 text-[0.8rem] font-bold text-white">{t.annCode}</span>
           {t.title}
+          <span className="ml-1.5 text-[0.75rem] text-slate-400">(เดิม {t.code})</span>
         </p>
         <p className="mt-1 flex flex-wrap gap-x-2 gap-y-0.5 text-[0.8rem] text-slate-500">
           <span>{t.months} เดือน · {t.window}</span>
@@ -162,6 +167,10 @@ export default function G9Page() {
             </div>
           ))}
         </div>
+        <p className="text-[0.85rem] leading-snug text-slate-600">
+          ตรงกับร่างประกาศรับข้อเสนอโครงการ V1 (26 ต.ค. 2569) · รหัสหัวข้อใช้รหัสในประกาศ (TRPB…) วงเล็บท้ายชื่อคือรหัสในร่าง ง.9 เดิม ·
+          อีก {meta.ownSlots} โครงการ {baht(meta.ownBudget)} บาท <a href="#own" className="text-cyan-700 hover:underline">กลุ่มแผนงานดำเนินการเอง</a>
+        </p>
         <nav className="flex flex-wrap gap-1.5 text-[0.85rem]">
           <a href="#rules" className="rounded-full bg-slate-800 px-2.5 py-1 font-medium text-white">ข้อควรระวังในการเขียน ง.9</a>
           {Object.entries(PLANS).map(([id, name]) => (
@@ -175,6 +184,10 @@ export default function G9Page() {
       <section id="rules" className="scroll-mt-20 space-y-2">
         <h2 className="text-lg font-bold text-slate-900">ข้อควรระวังในการเขียน ง.9 — กติกากลางทุกหัวข้อ</h2>
         <p className="text-[0.9rem] text-slate-600">การ์ดรายหัวข้อด้านล่างเขียนเฉพาะสิ่งที่ต่างกัน เงื่อนไขที่ใช้ร่วมกันอยู่ในส่วนนี้</p>
+        <Rule title="กำหนดการตามประกาศรับข้อเสนอ ปี 2570" open>
+          <RuleTable head={["กิจกรรม", "ระยะเวลา"]} rows={asRows("schedule")} />
+          <p className="text-[0.8rem] text-slate-500">เวลาอาจเปลี่ยนแปลงตามความเหมาะสม · ช่วงดำเนินงานในการ์ดแต่ละหัวข้อเป็นช่วงที่วางไว้ในร่าง ง.9 นับจากวันเริ่มโครงการจริง</p>
+        </Rule>
         <Rule title="สิ่งที่ทุกโครงการต้องมี" open>
           <RuleTable head={["ต้องมี", "ที่มา"]} rows={asRows("mustHave")} />
         </Rule>
@@ -225,6 +238,24 @@ export default function G9Page() {
           </section>
         );
       })}
+
+      <section id="own" className="scroll-mt-20 space-y-2">
+        <div className="flex flex-wrap items-baseline justify-between gap-1 border-b-2 border-slate-400 pb-1">
+          <h2 className="text-lg font-bold text-slate-900">โครงการที่กลุ่มแผนงานดำเนินการเอง (ไม่เปิดรับข้อเสนอ)</h2>
+          <p className="text-[0.85rem] tabular-nums text-slate-500">{meta.ownSlots} โครงการ · {baht(meta.ownBudget)} บาท</p>
+        </div>
+        <p className="text-[0.9rem] text-slate-600">{meta.ownNote}</p>
+        <RuleTable
+          head={["รหัสเดิม", "หัวข้อ", "จำนวน", "งบ (บาท)", "ระยะเวลา"]}
+          rows={meta.ownRun.map((o) => [
+            o.code,
+            o.title + (o.whole ? " (ทั้งหัวข้อ)" : " (ส่วนที่เหลือของหัวข้อเปิดรับ)"),
+            `${o.slots}`,
+            baht(o.slots * o.budgetEach),
+            `${o.months} เดือน`,
+          ])}
+        />
+      </section>
 
       <footer className="border-t border-slate-200 pt-3 text-[0.8rem] leading-snug text-slate-500">
         สถานะ: ร่างแนวทางโครงการ ปี 2570 · ที่มา: {meta.source} · ส่งออกข้อมูล {meta.exported} · เลขแผนงานในหน้านี้ใช้ลำดับของร่าง ง.9

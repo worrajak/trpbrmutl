@@ -218,6 +218,7 @@ export default function YearTransition({
             </p>
             <p className="text-[0.8rem] leading-snug text-slate-500">
               ภูมิอากาศเป็นสาระหลัก {data.to.g9.climatePercent.toFixed(0)}% ของวงเงิน ·
+              กลุ่มแผนงานดำเนินการเอง {data.to.g9.ownSlots} โครงการ {baht(data.to.g9.own)} บาท ·
               ส่วนกลาง {baht(data.to.g9.central)} บาท
             </p>
           </div>
