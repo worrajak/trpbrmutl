@@ -21,6 +21,7 @@ maintained_by: Worrajak
 - ดูผลปิดปีงบ 2569 → [[1_Projects/รายงานผลการดำเนินงาน-2569/ปิดปีงบ-2569-บันทึกการทำงาน|บันทึกการทำงาน + ตัวเลขที่ใช้อ้างอิง]]
 - ทำรายงานสิ้นปีงบ → [[1_Projects/รายงานผลการดำเนินงาน-2569/runbook-อัปเดตข้อมูล|runbook อัปเดตข้อมูล + build เล่ม]]
 - เปิดเอกสารตรวจรับ → [[1_Projects/acceptance-2569/_project-brief|Acceptance 2569]]
+- บรรยาย/วิดีโอ 25 ปีการเดินทาง (NAS) → [[1_Projects/บรรยาย-25ปีการเดินทาง/README|ไฟล์ล่าสุด + วิธีทำซ้ำ]]
 - ต้อง deploy → [[DEPLOYMENT]] · [[HANDOFF]]
 - แก้ปัญหา user → [[USER_MANUAL]] · [[ADMIN_MANUAL]]
 - ดูข้อมูลโปรเจกต์ → [[projects-summary]] · [[researchers]] · [[sites]] · [[staff]]
@@ -34,6 +35,7 @@ maintained_by: Worrajak
 | Acceptance 2569 | 🟢 active | [[1_Projects/acceptance-2569/_project-brief\|brief]] |
 | **รายงานผลการดำเนินงาน 2569** | ✅ เสร็จ 6 ต.ค. 2569 · เบิกจ่ายปิดปี 93.1% | [[1_Projects/รายงานผลการดำเนินงาน-2569/_project-brief\|brief]] |
 | Dashboard TOR 2569 | 🟢 active | [[1_Projects/dashboard-tor-2569/_project-brief\|brief]] |
+| บรรยาย 25 ปีการเดินทาง · NAS 2570 | ✅ สไลด์ 26 หน้า + วิดีโอเสียงของผม 19:23 (ฉบับ 2) · ค้าง: วิดีโอให้ตรง 26 สไลด์ | [[1_Projects/บรรยาย-25ปีการเดินทาง/README\|README]] |
 
 ---
 
