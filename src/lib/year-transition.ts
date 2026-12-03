@@ -192,7 +192,7 @@ export function buildYearTransition(exec: ExecutiveSummary): YearTransition {
       fy: NEXT_FY,
       label: `ปีงบประมาณ ${NEXT_FY}`,
       status: "เริ่มแล้ว",
-      budgetNote: `แผนรับข้อเสนอ ง.9 ยังเป็น${G9_META.status} (ปรับปรุง ${G9_META.revised}) ยังไม่ใช่ประกาศฉบับทางการ · ${G9_META.note}`,
+      budgetNote: `แผนรับข้อเสนอ ง.9 ${G9_META.status} (ปรับปรุง ${G9_META.revised}) · ${G9_META.note}`,
       carryover: { count: exec.outlook.items.length, amount: exec.outlook.total },
       targets: [
         { k: "รายงานผลเข้าระบบ", v: "ไม่น้อยกว่า 80% ของกิจกรรม" },

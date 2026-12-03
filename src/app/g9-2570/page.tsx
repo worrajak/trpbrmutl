@@ -12,7 +12,7 @@ import raw from "@/data/g9-2570-topics.json";
 export const metadata: Metadata = {
   title: "(ร่าง) แนวทางโครงการย่อย ง.9 ปีงบประมาณ 2570 | ใต้ร่มพระบารมี",
   description:
-    "(ร่าง) แนวทางโครงการย่อย ง.9 ปีงบประมาณ 2570 29 หัวข้อ 51 โครงการ ตามร่างประกาศรับข้อเสนอ V1 — วัตถุประสงค์ เป้า ระยะเวลา วงเงิน หมวดงบที่แนะนำ และข้อควรระวังในการเขียน (ร่างเพื่อหารือ)",
+    "(ร่าง) แนวทางโครงการย่อย ง.9 ปีงบประมาณ 2570 29 หัวข้อ 45 โครงการ ตามประกาศรับข้อเสนอ ลงวันที่ 23 พ.ย. 2569 — วัตถุประสงค์ เป้า ระยะเวลา วงเงิน หมวดงบที่แนะนำ และข้อควรระวังในการเขียน (ร่างเพื่อหารือ)",
 };
 
 interface Section { label: string; items: string[] }
@@ -152,7 +152,7 @@ export default function G9Page() {
           <span className="rounded-full bg-amber-100 px-2 py-0.5 text-[0.85rem] font-bold text-amber-900">ร่าง · แนวทางโครงการ ปี 2570</span>
         </div>
         <p className="rounded-md bg-amber-50 px-3 py-2 text-[0.9rem] leading-snug text-amber-900 ring-1 ring-amber-200">
-          หน้านี้เป็น<b>ร่างแนวทางโครงการย่อย ปีงบประมาณ 2570</b> เพื่อหารือและเตรียมเขียนข้อเสนอ ยังไม่ใช่ประกาศรับข้อเสนอฉบับทางการ หัวข้อ วงเงิน และเงื่อนไขอาจเปลี่ยนได้ ·
+          หน้านี้เป็น<b>ร่างแนวทางโครงการย่อย ปีงบประมาณ 2570</b> ประกอบประกาศรับข้อเสนอโครงการ ลงวันที่ 23 พ.ย. 2569 (เปิดรับ 18 พ.ย. – 15 ธ.ค. 2569) · หัวข้อ จำนวน และวงเงินยึดตามประกาศ การ์ดรายหัวข้อเป็นแนวทางการเขียน ·
           {" "}{meta.note}
         </p>
         <div className="grid grid-cols-3 gap-2">
@@ -168,8 +168,8 @@ export default function G9Page() {
           ))}
         </div>
         <p className="text-[0.85rem] leading-snug text-slate-600">
-          ตรงกับร่างประกาศรับข้อเสนอโครงการ V1 (26 ต.ค. 2569) · รหัสหัวข้อใช้รหัสในประกาศ (TRPB…) วงเล็บท้ายชื่อคือรหัสในร่าง ง.9 เดิม ·
-          อีก {meta.ownSlots} โครงการ {baht(meta.ownBudget)} บาท <a href="#own" className="text-cyan-700 hover:underline">กลุ่มแผนงานดำเนินการเอง</a>
+          ตรงกับประกาศรับข้อเสนอโครงการ ลงวันที่ 23 พ.ย. 2569 · รหัสหัวข้อใช้รหัสในประกาศ (TRPB…) วงเล็บท้ายชื่อคือรหัสในร่าง ง.9 เดิม ·
+          อีก {meta.ownSlots} โครงการ {baht(meta.ownBudget)} บาท <a href="#own" className="text-cyan-700 hover:underline">ไม่เปิดรับ (ดำเนินการเองหรือมีผู้ดำเนินการแล้ว)</a>
         </p>
         <nav className="flex flex-wrap gap-1.5 text-[0.85rem]">
           <a href="#rules" className="rounded-full bg-slate-800 px-2.5 py-1 font-medium text-white">ข้อควรระวังในการเขียน ง.9</a>
@@ -241,7 +241,7 @@ export default function G9Page() {
 
       <section id="own" className="scroll-mt-20 space-y-2">
         <div className="flex flex-wrap items-baseline justify-between gap-1 border-b-2 border-slate-400 pb-1">
-          <h2 className="text-lg font-bold text-slate-900">โครงการที่กลุ่มแผนงานดำเนินการเอง (ไม่เปิดรับข้อเสนอ)</h2>
+          <h2 className="text-lg font-bold text-slate-900">โครงการที่ไม่เปิดรับข้อเสนอ (กลุ่มแผนงานดำเนินการเองหรือมีผู้ดำเนินการแล้ว)</h2>
           <p className="text-[0.85rem] tabular-nums text-slate-500">{meta.ownSlots} โครงการ · {baht(meta.ownBudget)} บาท</p>
         </div>
         <p className="text-[0.9rem] text-slate-600">{meta.ownNote}</p>
