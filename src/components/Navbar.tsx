@@ -96,16 +96,16 @@ export default function Navbar() {
       <div className="mx-auto max-w-7xl px-4 py-2 sm:px-6">
         <div className="flex items-center justify-between">
           {/* Logo */}
-          <a href="/" className="flex items-center gap-3">
+          <a href="/" className="flex shrink-0 items-center gap-3">
             <Logo className="h-12 w-auto" />
             <div>
-              <p className="text-lg font-bold text-white leading-tight">ใต้ร่มพระบารมี</p>
-              <p className="text-[0.65rem] text-gold-300">ระบบติดตามโครงการ | มทร.ล้านนา</p>
+              <p className="whitespace-nowrap text-lg font-bold text-white leading-tight">ใต้ร่มพระบารมี</p>
+              <p className="whitespace-nowrap text-[0.8rem] text-gold-300">ระบบติดตามโครงการ | มทร.ล้านนา</p>
             </div>
           </a>
 
           {/* Desktop links */}
-          <div className="hidden lg:flex items-center gap-1 text-sm">
+          <div className="hidden xl:flex items-center gap-1 text-sm">
             {mainLinks.map((l) => (
               <a key={l.href} href={l.href}
                 className="whitespace-nowrap rounded px-2 py-1 text-white/90 transition hover:bg-white/10 hover:text-white">
@@ -177,7 +177,7 @@ export default function Navbar() {
 
           {/* Mobile hamburger */}
           <button
-            className="lg:hidden flex flex-col justify-center items-center gap-1.5 p-2 rounded hover:bg-white/10 transition"
+            className="xl:hidden flex flex-col justify-center items-center gap-1.5 p-2 rounded hover:bg-white/10 transition"
             onClick={() => setOpen(!open)}
             aria-label="เมนู"
           >
@@ -189,7 +189,7 @@ export default function Navbar() {
 
         {/* Mobile menu */}
         {open && (
-          <div className="lg:hidden mt-2 pb-2 border-t border-white/20 pt-2 flex flex-col gap-1">
+          <div className="xl:hidden mt-2 pb-2 border-t border-white/20 pt-2 flex flex-col gap-1">
             {mainLinks.map((l) => (
               <a key={l.href} href={l.href}
                 onClick={() => setOpen(false)}
