@@ -93,6 +93,9 @@ export default function ProjectsPage() {
       setFilterInitiative(MAIN_TO_INITIATIVE[mainParam] || "all");
     }
     if (params.get("filter") === "risky") setRiskyOnly(true);
+    // ช่องค้นหาในเมนู "รายงานผล" ส่งคำค้นมาทาง ?q=
+    const q = params.get("q");
+    if (q) setSearch(q);
 
     // เกณฑ์ overdue activity ต้องใช้ activities — ดึงตรงจาก Supabase (anon client)
     // ดึงเสมอเพราะการ์ด "เร่งโครงการนี้ก่อน" ด้านบนต้องใช้ด้วย ไม่ใช่แค่ตอนเปิด filter

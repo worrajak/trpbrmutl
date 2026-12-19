@@ -1,0 +1,123 @@
+<!doctype html><html lang="th"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ร่างหน้าแรก ปี 2570 — ร่าง 1</title>
+<link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--royal:#1e3a7b;--royal9:#0f204a;--gold:#d4a017;--gold3:#fcd34d;--slate:#475569;--line:#e2e8f0;--bg:#f6f7fb}
+*{box-sizing:border-box}body{margin:0;font-family:Sarabun,sans-serif;font-size:17px;background:var(--bg);color:#1e293b}
+nav{background:linear-gradient(90deg,var(--royal9),var(--royal));color:#fff}
+nav .bar{height:4px;background:linear-gradient(90deg,var(--gold),var(--gold3),var(--gold))}
+nav .in{max-width:1400px;margin:auto;display:flex;align-items:center;gap:14px;padding:8px 20px;flex-wrap:wrap}
+nav .brand b{font-size:1.1rem}nav .brand small{display:block;color:var(--gold3);font-size:.8rem}
+nav a{color:#fff;text-decoration:none;padding:4px 9px;border-radius:6px;font-size:.92rem}nav a:hover{background:#ffffff1f}
+.dd{position:relative}.dd>span{padding:4px 9px;border-radius:6px;background:#ffffff26;font-size:.92rem;cursor:pointer}
+.dd .menu{position:absolute;top:30px;left:0;background:#fff;color:#1e293b;border-radius:10px;box-shadow:0 8px 24px #0003;padding:8px;width:290px;z-index:5}
+.dd .menu a{color:#1e293b;display:block}.dd .menu a:hover{background:#eef2ff}
+.dd .menu input{width:100%;padding:6px 8px;border:1px solid var(--line);border-radius:6px;font-family:inherit;font-size:.9rem;margin-bottom:6px}
+.tag{font-size:.78rem;padding:1px 7px;border-radius:99px;margin-left:6px}
+.new{background:#fef3c7;color:#92400e}.closed{background:#e2e8f0;color:#475569}
+.wrap{max-width:1400px;margin:auto;padding:16px 20px}
+.insight{background:#fff;border-left:5px solid var(--gold);border-radius:10px;padding:12px 16px;margin-bottom:14px;box-shadow:0 1px 2px #0001}
+.insight b{color:var(--royal)}
+.cols{display:grid;grid-template-columns:1fr 1.05fr 1.15fr;gap:14px;align-items:start}
+@media(max-width:1100px){.cols{grid-template-columns:1fr}}
+.col{background:#fff;border-radius:14px;box-shadow:0 1px 3px #0001;overflow:hidden}
+.col h2{margin:0;padding:10px 14px;font-size:1.02rem;color:#fff}
+.col h2 small{display:block;font-weight:400;opacity:.85;font-size:.82rem}
+.c1 h2{background:#475569}.c2 h2{background:var(--royal)}.c3 h2{background:#0f766e}
+.body{padding:12px 14px}
+.card{border:1px solid var(--line);border-radius:10px;padding:9px 11px;margin-bottom:9px}
+.card h3{margin:0 0 3px;font-size:.92rem}.card p{margin:0;font-size:.85rem;color:var(--slate);line-height:1.45}
+.chip{display:inline-block;font-size:.78rem;background:#eef2ff;color:var(--royal);border-radius:99px;padding:1px 8px;margin:3px 3px 0 0}
+.road{display:flex;gap:4px;margin:6px 0 10px}.road div{flex:1;text-align:center;font-size:.8rem;padding:6px 2px;border-radius:6px;background:#f1f5f9}
+.road .now{background:var(--gold3);font-weight:700}
+.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:10px}
+.kpi{background:#f8fafc;border-radius:9px;padding:7px 8px;text-align:center}.kpi b{display:block;font-size:1.25rem;color:var(--royal)}.kpi span{font-size:.8rem;color:var(--slate)}
+.planrow{margin:8px 0}.planrow .t{display:flex;justify-content:space-between;font-size:.86rem}
+.barbg{height:10px;background:#e2e8f0;border-radius:99px;overflow:hidden;margin-top:3px;position:relative}
+.barbg i{position:absolute;top:0;bottom:0;left:0;border-radius:99px}
+.note{font-size:.8rem;color:#64748b;margin-top:6px}
+.more{display:block;text-align:right;font-size:.86rem;color:#0e7490;text-decoration:none;margin-top:6px}
+.steps{list-style:none;margin:0 0 10px;padding:0}
+.steps li{display:grid;grid-template-columns:18px 1fr auto;gap:8px;align-items:start;font-size:.86rem;padding:4px 0;border-bottom:1px dashed #eef}
+.dot{width:12px;height:12px;border-radius:99px;margin-top:5px;background:#cbd5e1}
+.done .dot{background:#16a34a}.cur .dot{background:var(--gold);box-shadow:0 0 0 4px #fcd34d66}
+.cur{font-weight:700;background:#fffbeb}.steps .d{color:#64748b;font-size:.8rem;white-space:nowrap}
+.flow{display:flex;align-items:stretch;gap:4px;margin:6px 0 10px;flex-wrap:wrap}
+.flow div{flex:1;min-width:76px;background:#f1f5f9;border-radius:8px;padding:6px;text-align:center;font-size:.78rem;color:#475569}
+.flow b{display:block;font-size:1rem;color:#0f766e}.flow .z b{color:#94a3b8}
+table{width:100%;border-collapse:collapse;font-size:.84rem}th,td{padding:4px 5px;border-bottom:1px solid #f1f5f9;text-align:right}th:first-child,td:first-child{text-align:left}
+th{color:#64748b;font-weight:600;font-size:.8rem}
+.anno{background:#fff7ed;border:1px dashed #fb923c;border-radius:8px;padding:6px 9px;font-size:.8rem;color:#9a3412;margin-top:8px}
+</style></head><body>
+
+<nav><div class="bar"></div><div class="in">
+ <div class="brand"><b>ใต้ร่มพระบารมี</b><small>ระบบติดตามโครงการ | มทร.ล้านนา</small></div>
+ <a href="#">ภาพรวม</a><a href="#">โครงการ</a>
+ <div class="dd"><span>📑 รายงานผล ▾</span>
+  <div class="menu">
+   <input placeholder="ค้นหาในรายงานผล (ชื่อโครงการ ผู้รับผิดชอบ คณะ ตัวชี้วัด)">
+   <a href="#">ปีงบประมาณ 2570 <span class="tag new">กำลังดำเนินการ</span></a>
+   <a href="#">ปีงบประมาณ 2569 <span class="tag closed">ปิดแล้ว</span></a>
+   <a href="#" style="font-size:.85rem;color:#64748b">· บทสรุปผู้บริหาร 2569 · การเปลี่ยนผ่าน 2569→2570</a>
+  </div></div>
+ <a href="#">📢 เปิดรับ ง.9</a><a href="#">🔬 นักวิจัย</a><a href="#">🔔 แจ้งเตือน</a><a href="#">ℹ เกี่ยวกับ ▾</a>
+</div></nav>
+
+<div class="wrap">
+ <div class="insight">วันนี้ <b>19 ธ.ค. 2569</b> · ปีงบประมาณ 2570 อยู่ขั้น <b>คณะกรรมการพิจารณาข้อเสนอ</b> (16–29 ธ.ค.) · รับข้อเสนอ ง.9 แล้ว <b>20 เรื่อง 2.25 ล้านบาท</b> จากที่เปิดรับ 45 โครงการ 4.40 ล้านบาท · โอนงบงวดที่ 1 วันที่ 18–22 ม.ค. 2570</div>
+
+ <div class="cols">
+ <!-- ===== ซ้าย: แผน 5 ปี ===== -->
+ <section class="col c1"><h2>🧭 แผน 5 ปีที่ต้องเดินตาม<small>2571–2575 · ปี 2570 คือปีเตรียมตัว</small></h2><div class="body">
+  <div class="road"><div class="now">2570<br>เตรียม</div><div>2571<br>ซ่อม</div><div>2572–73<br>เสริม</div><div>2574–75<br>สร้าง</div></div>
+  <div class="card"><h3>แผนพัฒนาฯ ฉบับที่ 14 (ร่าง)</h3><p>เสาหลัก TRUST — ใต้ร่มฯ ตอบเสาหลักที่ 3 ยกระดับทุนมนุษย์ · 4 ทรัพยากรและสิ่งแวดล้อม · 5 วิจัยและนวัตกรรม</p></div>
+  <div class="card"><h3>แผน อว. ด้านการอุดมศึกษา 2571–2575 (ร่าง)</h3><p>กำลังคนทักษะสูง · Lifelong Learning · พลิกโฉมมหาวิทยาลัย</p></div>
+  <div class="card"><h3>กรอบยุทธศาสตร์ มทร.ล้านนา 2571–2575 (ร่าง)</h3><p>3 มิติ: การเรียนการสอน · วิจัยและบริการวิชาการ · บริหารจัดการ<br>เรือธง Lifelong Learning & Reskilling Hub · Clean Energy & Climate Resilience</p></div>
+  <div class="card"><h3>สวพส. แผนพื้นที่สูงยั่งยืน 2571–2575 (ร่าง)</h3><p>811 แห่ง 3,912 กลุ่มบ้าน · แผนงาน 1.4 1.5 3.6 3.8</p></div>
+  <div class="card"><h3>มูลนิธิโครงการหลวง แผนพื้นที่ 2571–2575 (ร่าง)</h3><p>วิจัยปรับปรุงพันธุ์ · หัตถกรรมร่วมสมัย · พลังงานทางเลือก · ฐานข้อมูล</p></div>
+  <div class="card" style="background:#f8fafc"><h3>การปรับตัวของแผนงาน</h3><p>ง.8 ปี 2571 ส่งแล้ว 18 ธ.ค. 2569 (8 ล้านบาท 3 แผนงาน) · ทุนตั้งต้น → ต่อยอดทุน · ผูกรายวิชาและนักวิจัยใหม่</p>
+   <span class="chip">แผนงาน 1 → เสา 4–5</span><span class="chip">แผนงาน 2 → เสา 3</span><span class="chip">แผนงาน 3 → มิติ 2</span></div>
+  <a class="more" href="#">ดูตารางความสอดคล้อง 6 ระดับ →</a>
+ </div></section>
+
+ <!-- ===== กลาง: แผนรับ ง.9 ปี 2570 ===== -->
+ <section class="col c2"><h2>📢 แผนรับข้อเสนอ ง.9 ปี 2570<small>ตามประกาศ ลว. 23 พ.ย. 2569</small></h2><div class="body">
+  <div class="kpis"><div class="kpi"><b>45</b><span>โครงการที่เปิดรับ</span></div><div class="kpi"><b>4.40</b><span>ล้านบาท</span></div><div class="kpi"><b>20</b><span>ข้อเสนอที่ยื่นแล้ว</span></div></div>
+  <div class="planrow"><div class="t"><b>แผนงาน 1 ผลักดันเทคโนโลยี</b><span>ยื่น 5 / เปิด 15 ช่อง</span></div><div class="barbg"><i style="width:33%;background:#5a7ce8"></i></div></div>
+  <div class="planrow"><div class="t"><b>แผนงาน 2 พัฒนากำลังคน</b><span>ยื่น 7 / เปิด 20 ช่อง</span></div><div class="barbg"><i style="width:35%;background:#5a7ce8"></i></div></div>
+  <div class="planrow"><div class="t"><b>แผนงาน 3 ขับเคลื่อนองค์ความรู้</b><span>ยื่น 8 / เปิด 10 ช่อง</span></div><div class="barbg"><i style="width:80%;background:#5a7ce8"></i></div></div>
+  <p class="note">ช่องที่มีผู้ยื่นเกินจำนวน: 301-02 หลักสูตร SDG13 (6 ต่อ 2) · 202-01 หลักสูตรอาชีพระยะสั้น (4 ต่อ 3)<br>ช่องที่ยังไม่มีผู้ยื่น: 17 การ์ด — เปิดรับรอบ 2 หรือไม่ (รอเคาะ)</p>
+  <div class="card" style="margin-top:8px"><h3>การ์ดที่ยังว่าง (ตัวอย่าง)</h3><p>หลักสูตรอาชีพที่ได้รับรอง · แหล่งเรียนรู้ที่ขึ้นทะเบียน · ทรัพย์สินทางปัญญา</p></div>
+  <a class="more" href="#">ดูการ์ดหัวข้อทั้ง 45 โครงการ →</a>
+ </div></section>
+
+ <!-- ===== ขวา: รายงานผลปี 2570 ณ ปัจจุบัน ===== -->
+ <section class="col c3"><h2>📊 รายงานผลปี 2570 ณ วันนี้<small>1 ต.ค. 2569 – 30 ก.ย. 2570 · อัปเดตอัตโนมัติ</small></h2><div class="body">
+  <ul class="steps">
+   <li class="done"><span class="dot"></span><span>เปิดรับข้อเสนอ</span><span class="d">18 พ.ย.–15 ธ.ค.</span></li>
+   <li class="cur"><span class="dot"></span><span>คณะกรรมการพิจารณา ◀ วันนี้</span><span class="d">16–29 ธ.ค.</span></li>
+   <li><span class="dot"></span><span>ประกาศผล</span><span class="d">30 ธ.ค.</span></li>
+   <li><span class="dot"></span><span>ปรับแก้ / ขออนุมัติ</span><span class="d">4–15 ม.ค.</span></li>
+   <li><span class="dot"></span><span>โอนงวดที่ 1 (50%)</span><span class="d">18–22 ม.ค.</span></li>
+   <li><span class="dot"></span><span>ชี้แจง · ติดตามทุกวันที่ 25</span><span class="d">29 ม.ค.→</span></li>
+   <li><span class="dot"></span><span>โอนงวดที่ 2 (50%)</span><span class="d">ภายใน พ.ค.</span></li>
+   <li><span class="dot"></span><span>รายงานฉบับสมบูรณ์ · เวทีนำเสนอ</span><span class="d">25 ส.ค. · 17 ก.ย.</span></li>
+  </ul>
+  <b style="font-size:.9rem">เส้นทางเงิน</b>
+  <div class="flow"><div><b>8.00</b>ง.8 ได้รับ</div><div><b>4.40</b>เปิดรับ ง.9</div><div><b>2.25</b>ยื่นขอ</div><div class="z"><b>–</b>อนุมัติ</div><div class="z"><b>0</b>โอนแล้ว</div></div>
+  <b style="font-size:.9rem">การปล่อย งปม. รายหน่วยงาน (บาท)</b>
+  <table><tr><th>เขตพื้นที่/หน่วยงาน</th><th>เรื่อง</th><th>ยื่นขอ</th><th>อนุมัติ</th><th>โอนแล้ว</th></tr>
+   <tr><td>เชียงใหม่</td><td>10</td><td>1,107,500</td><td>–</td><td>0</td></tr>
+   <tr><td>เชียงราย</td><td>2</td><td>320,000</td><td>–</td><td>0</td></tr>
+   <tr><td>ลำปาง</td><td>2</td><td>227,000</td><td>–</td><td>0</td></tr>
+   <tr><td>สถาบันวิจัยเทคโนโลยีเกษตร</td><td>2</td><td>200,000</td><td>–</td><td>0</td></tr>
+   <tr><td>ตาก</td><td>1</td><td>185,000</td><td>–</td><td>0</td></tr>
+   <tr><td>พิษณุโลก</td><td>2</td><td>130,000</td><td>–</td><td>0</td></tr>
+   <tr><td>น่าน</td><td>1</td><td>80,000</td><td>–</td><td>0</td></tr>
+   <tr><td><b>รวม</b></td><td><b>20</b></td><td><b>2,249,500</b></td><td>–</td><td><b>0</b></td></tr></table>
+  <p class="note">หลังโอนงวดแรก ตารางนี้เปลี่ยนเป็น ร้อยละเบิกจ่าย + S-curve รายหน่วย และส่วนนี้ขยายเป็น KPI ปี 2570</p>
+  <a class="more" href="#">ดูรายงานผลปี 2570 ฉบับเต็ม →</a>
+ </div></section>
+ </div>
+ <div class="anno">ร่างเพื่อหารือ — ตัวเลขมาจากข้อเสนอรอบที่ 1 (ยังไม่อนุมัติ) และประกาศ ลว. 23 พ.ย. 2569 · ยังไม่ได้แก้เว็บจริง</div>
+</div></body></html>

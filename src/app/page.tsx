@@ -1,131 +1,67 @@
 /**
- * Home dashboard — decision-first
+ * หน้าแรก — ปีงบประมาณ 2570 (ปรับ 19 ธ.ค. 2569)
  *
- * ออกแบบรอบ "การตัดสินใจของแอดมิน/ทีมงาน" ไม่ใช่ "data dump"
+ * 3 คอลัมน์ (มือถือซ้อนแนวตั้ง):
+ *   ซ้าย  — แผน 5 ปี 2571–2575 ที่แผนงานต้องเดินตาม
+ *   กลาง  — แผนรับข้อเสนอ ง.9 ปี 2570 (ตามประกาศ ลว. 23 พ.ย. 2569)
+ *   ขวา   — รายงานผลปี 2570 ณ วันนี้ (ไทม์ไลน์ · เส้นทางเงิน · การปล่อย งปม. รายหน่วยงาน)
  *
- * 3 คำถามที่ตอบใน 5 วินาที:
- *   Q1. งบประมาณเร่งใช้แค่ไหน?
- *   Q2. KPI ไหนยังไม่ตอบ?
- *   Q3. โครงการไหนเสี่ยง?
- *
- * Pyramid layered:
- *   TIER 0 — Insight sentence (1 ประโยค)
- *   TIER 1 — 3 หัวข้อใหญ่ (ทุกตัวมีของเปรียบเทียบ)
- *   TIER 2 — Action items (top 3 risky · ไม่ใช่ทุกตัว)
- *   TIER 3 — Drill-down links → หน้า detail
+ * หน้าแรกเดิม (dashboard ปี 2569 จาก Supabase) ย้ายไปที่ /report/2569
+ * ข้อมูลปี 2570 อ่านจาก src/data/fy2570-status.json จนกว่าจะนำเข้าโครงการปี 2570 ลงฐานข้อมูล
+ * (CURRENT_FY ใน fiscal-year.ts ยังเป็น 2569 — เปลี่ยนเมื่อมีโครงการปี 2570 ในฐานข้อมูลแล้ว)
  */
-import {
-  fetchProjects,
-  fetchActivities,
-  fetchKpiCatalog,
-  fetchKpiTargetsWithCode,
-  fetchFaculties,
-  fetchActivityReportCount,
-} from "@/lib/supabase-data";
-import { buildExecutiveSummary } from "@/lib/executive-summary";
-import { buildYearTransition } from "@/lib/year-transition";
-import { CURRENT_FY } from "@/lib/fiscal-year";
-import {
-  computeBudgetUrgency,
-  computeKpiGap,
-  computeRiskyProjects,
-  composeInsightSentence,
-} from "@/lib/dashboard-decisions";
 import Link from "next/link";
-import InsightHeader from "@/components/dashboard/InsightHeader";
-import HealthTier1 from "@/components/dashboard/HealthTier1";
-import DrillDownTier3 from "@/components/dashboard/DrillDownTier3";
-import ExecSummaryCard from "@/components/dashboard/ExecSummaryCard";
-import YearTransition from "@/components/dashboard/YearTransition";
+import status from "@/data/fy2570-status.json";
+import FiveYearPlans from "@/components/home2570/FiveYearPlans";
+import G9Intake from "@/components/home2570/G9Intake";
+import Report2570 from "@/components/home2570/Report2570";
 
-export const revalidate = 60;
+export const revalidate = 3600;
 
-export default async function Home() {
-  const fy = CURRENT_FY;
-  const projects = await fetchProjects(fy);
-  const [activities, kpiCatalog, kpiTargets, faculties, activityReportCount] =
-    await Promise.all([
-      fetchActivities(projects.map((p) => p.id)),
-      fetchKpiCatalog(fy),
-      fetchKpiTargetsWithCode(),
-      fetchFaculties(),
-      fetchActivityReportCount(),
-    ]);
+/** วันที่วันนี้ตามเวลาไทย รูปแบบ YYYY-MM-DD */
+function todayTH() {
+  return new Date().toLocaleDateString("sv-SE", { timeZone: "Asia/Bangkok" });
+}
 
-  // fetchProjects ไม่กรอง status='cancelled' — ตัดออกจากทุก compute ที่นี่
-  const activeProjects = projects.filter((p) => p.status !== "cancelled");
-  const budget = computeBudgetUrgency(activeProjects, fy);
-  const kpiGap = computeKpiGap(activeProjects, kpiCatalog, kpiTargets);
-  const risky = computeRiskyProjects(activeProjects, activities, fy);
-  const insight = composeInsightSentence(budget, kpiGap, risky);
-  const execSummary = buildExecutiveSummary({
-    projects,
-    kpiCatalog,
-    kpiTargets,
-    faculties,
-    activities,
-    activityReportCount,
-  });
-  const transition = buildYearTransition(execSummary);
+export default function Home() {
+  const today = todayTH();
+  const steps = status.steps;
+  const cur = steps.find((s) => today <= s.end);
+  const inStep = cur && today >= cur.start;
+  const nextTransfer = steps.find((s) => s.label.startsWith("โอนงบ") && today <= s.end);
+  const mb = (n: number) => (n / 1_000_000).toFixed(2);
+  const todayLabel = new Date(today).toLocaleDateString("th-TH", { day: "numeric", month: "short", year: "numeric" });
 
   return (
     <div className="space-y-4">
-      {/* TIER 0 — 1 ประโยค "วันนี้ดีไหม?" */}
-      <InsightHeader insight={insight} />
-
-      {/* การเปลี่ยนผ่านปีงบ — อยู่บนสุดเพราะเป็นสิ่งที่ต้องตัดสินใจต่อ
-          ซ้าย 2569 ที่ปิดแล้ว · กลาง ทิศทางใหม่ · ขวา 2570 ที่กำลังเริ่ม */}
-      <YearTransition data={transition} compact />
-
-      {/* ---- ด้านล่างนี้คือการรายงานผลของปีที่ปิดแล้ว ---- */}
-      <div className="flex items-center gap-2 pt-1">
-        <span className="h-px flex-1 bg-slate-200" />
-        <span className="text-[0.8rem] font-medium text-slate-400">
-          รายงานผลการดำเนินงาน ปีงบประมาณ {fy}
-        </span>
-        <span className="h-px flex-1 bg-slate-200" />
+      <div className="rounded-xl border-l-4 border-gold-500 bg-white px-4 py-3 text-[0.95rem] leading-relaxed shadow-sm">
+        วันนี้ <b className="text-royal-700">{todayLabel}</b> · ปีงบประมาณ 2570{" "}
+        {cur ? (
+          <>
+            {inStep ? "อยู่ขั้น" : "ขั้นถัดไป"} <b className="text-royal-700">{cur.label}</b> ({cur.when})
+          </>
+        ) : (
+          "ดำเนินการครบทุกขั้นแล้ว"
+        )}{" "}
+        · รับข้อเสนอ ง.9 แล้ว{" "}
+        <b className="text-royal-700">
+          {status.intake.submitted} เรื่อง {mb(status.money.requested)} ล้านบาท
+        </b>{" "}
+        จากที่เปิดรับ {status.intake.openProjects} โครงการ {mb(status.money.g9Open)} ล้านบาท
+        {nextTransfer && <> · {nextTransfer.label} {nextTransfer.when}</>}
       </div>
 
-      {/* สรุปผู้บริหาร — การ์ดย่อ · คลิกอ่านฉบับเต็มที่ /executive-summary */}
-      <ExecSummaryCard data={execSummary} />
+      <div className="grid items-start gap-4 lg:grid-cols-[1fr_1.05fr_1.15fr]">
+        <FiveYearPlans />
+        <G9Intake />
+        <Report2570 today={today} />
+      </div>
 
-      {/* TIER 1 — 3 หัวข้อใหญ่ (5-sec scan) */}
-      <HealthTier1 budget={budget} kpiGap={kpiGap} risky={risky} />
-
-      {/* TIER 2 — Action: สรุป 1 บรรทัด + ลิงก์ไปรายการเต็มที่หน้าโครงการ
-          (รายการเร่งฉบับเต็มย้ายไปอยู่หัวหน้า /projects ซึ่งเป็นที่ที่ลงมือทำงานจริง) */}
-      {risky.riskyCount > 0 && (
-        <Link
-          href="/projects?filter=risky"
-          className={`flex flex-col gap-1 rounded-xl bg-white px-4 py-3.5 ring-1 transition hover:shadow-md sm:flex-row sm:items-center sm:justify-between ${risky.closed ? "ring-amber-200" : "ring-red-200"}`}
-        >
-          <span className={`text-sm font-bold ${risky.closed ? "text-amber-900" : "text-red-900"}`}>
-            ⚠ {risky.closed ? "เบิกไม่ครบ" : "เร่ง"} {risky.riskyCount} โครงการ ·{" "}
-            {risky.closed ? "เหลือไม่ได้เบิก" : "ค้างเบิก"}{" "}
-            {risky.riskyRemaining.toLocaleString("th-TH")} บาท
-          </span>
-          <span className="text-xs text-slate-600">
-            {risky.zeroSpendCount > 0 && (
-              <>
-                ไม่เบิกเลย {risky.zeroSpendCount} โครงการ (
-                {risky.zeroSpendRemaining.toLocaleString("th-TH")} บาท) ·{" "}
-              </>
-            )}
-            <span className="font-medium text-cyan-700">
-              {risky.closed ? "ดูรายการ →" : "ดูรายการเร่ง →"}
-            </span>
-          </span>
+      <p className="text-center text-[0.85rem] text-slate-500">
+        รายงานผลปีงบประมาณ 2569 (ปิดแล้ว) ดูได้ที่{" "}
+        <Link href="/report/2569" className="font-medium text-cyan-700 hover:underline">
+          เมนูรายงานผล → ปีงบประมาณ 2569
         </Link>
-      )}
-
-      {/* TIER 3 — Drill-down links → หน้า detail */}
-      <DrillDownTier3 />
-
-      {/* Footer — meta info (เล็ก ไม่ใช่ decision) */}
-      <p className="text-center text-[0.8rem] text-slate-400 pt-3">
-        ปี {fy} · {activeProjects.length} โครงการ (ไม่รวมยกเลิก) ·{" "}
-        {execSummary.counts.activities} กิจกรรม ·
-        refresh ทุก 60 วินาที · {new Date().toLocaleDateString("th-TH")}
       </p>
     </div>
   );
