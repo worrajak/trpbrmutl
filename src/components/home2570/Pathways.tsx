@@ -4,10 +4,11 @@
  *   แหล่งทุนต่อยอด — SF1–SF4 สป.อว. + ทุนอื่นที่เปิดรับ ผูกกับแผนงานใต้ร่มฯ
  *   ตีพิมพ์ TCI — บทความที่ตอบรับแล้ว + วารสารที่ตรวจข้อมูลแล้ว
  * ทุน: rpf_funding_calls (published) ผ่าน getPublishedCalls() · สำรองจาก pathways-2570.json
- * SkillChain/TCI: src/data/pathways-2570.json · สถานะปิดรับคำนวณจากวันนี้
+ * SkillChain + บทความตอบรับ: src/data/pathways-2570.json · รายชื่อวารสาร TCI: src/data/tci1-journals-2570.json (lib/tci) · สถานะปิดรับคำนวณจากวันนี้
  */
 import data from "@/data/pathways-2570.json";
 import { daysLeft, type FundingCall } from "@/lib/funding-calls";
+import { AREA_ICON, TCI_AREAS, tci as tciList } from "@/lib/tci";
 
 const planTone: Record<string, string> = {
   ผลักดันเทคโนโลยี: "bg-cyan-50 text-cyan-800 ring-cyan-200",
@@ -176,7 +177,7 @@ export default function Pathways({ today, calls }: { today: string; calls: Fundi
         <div className={card}>
           <h3 className={`${head} bg-emerald-700`}>
             📰 ตีพิมพ์วารสาร TCI
-            <span className="block text-[0.8rem] font-normal text-white/90">ผลงานที่ตอบรับแล้ว และวารสารที่ตรวจข้อมูลแล้ว</span>
+            <span className="block text-[0.8rem] font-normal text-white/90">ผลงานที่ตอบรับแล้ว และวารสารกลุ่ม 1 แยกตามสายงานใต้ร่ม</span>
           </h3>
           <div className="space-y-3 p-3.5 text-[0.9rem] leading-relaxed">
             <div className="rounded-lg bg-emerald-50 p-3 ring-1 ring-emerald-200">
@@ -194,22 +195,47 @@ export default function Pathways({ today, calls }: { today: string; calls: Fundi
               </p>
             </div>
 
-            <ul className="space-y-2">
-              {tci.journals.map((j) => (
-                <li key={j.name}>
-                  <a
-                    href={j.url}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="font-semibold text-cyan-700 hover:underline"
-                  >
-                    {j.name} ↗
-                  </a>
-                  <span className="ml-1 text-[0.8rem] text-slate-500">{j.tier}</span>
-                  <p className="text-[0.85rem] text-slate-600">{j.facts}</p>
-                </li>
-              ))}
-            </ul>
+            <div>
+              <p className="font-semibold text-slate-800">
+                วารสาร TCI กลุ่ม 1 ที่ตรวจค่าธรรมเนียมแล้ว {tciList.verified.length} ฉบับ
+                <span className="font-normal text-slate-500"> (จากกลุ่ม 1 ทั้งหมด {tciList.tier1.length})</span>
+              </p>
+              <ul className="mt-1.5 space-y-2">
+                {TCI_AREAS.map((area) => {
+                  const js = tciList.verified.filter((j) => j.area === area);
+                  const free = js.filter((j) => j.fee_thb === 0);
+                  return (
+                    <li key={area} className="rounded-lg bg-slate-50 px-2.5 py-2">
+                      <div className="flex flex-wrap items-center justify-between gap-x-2">
+                        <b className="text-slate-800">
+                          {AREA_ICON[area]} {area}
+                        </b>
+                        <span className="text-[0.8rem] text-slate-500">
+                          {js.length} ฉบับ · ไม่เก็บ {free.length}
+                        </span>
+                      </div>
+                      <p className="mt-0.5 text-[0.85rem] text-slate-600">
+                        {(free.length ? free : js).slice(0, 2).map((j, i) => (
+                          <span key={j.url}>
+                            {i > 0 && " · "}
+                            <a href={j.url} target="_blank" rel="noopener noreferrer" className="text-cyan-700 hover:underline">
+                              {j.name}
+                            </a>
+                          </span>
+                        ))}
+                      </p>
+                    </li>
+                  );
+                })}
+              </ul>
+              <a
+                href="/tci-journals"
+                className="mt-2 block rounded-lg bg-emerald-700 py-2 text-center text-[0.9rem] font-semibold text-white hover:bg-emerald-800"
+              >
+                ดูวารสารทั้งหมด · กรองตามค่าธรรมเนียม · ค้น {tciList.tier1.length} ฉบับ →
+              </a>
+              <p className="mt-1 text-[0.8rem] text-slate-500">{tciList.disclaimer}</p>
+            </div>
             <p className="rounded-lg bg-amber-50 px-3 py-2 text-[0.85rem] text-amber-900">⚠️ {tci.caution}</p>
           </div>
         </div>

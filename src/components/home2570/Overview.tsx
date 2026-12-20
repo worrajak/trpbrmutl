@@ -7,6 +7,7 @@ import status from "@/data/fy2570-status.json";
 import topics from "@/data/g9-2570-topics.json";
 import paths from "@/data/pathways-2570.json";
 import { daysLeft, type FundingCall } from "@/lib/funding-calls";
+import { tci } from "@/lib/tci";
 
 type Topic = { slots: number; budgetEach: number };
 const mb = (n: number) => (n / 1_000_000).toFixed(2);
@@ -144,7 +145,7 @@ export default function Overview({ today, calls: fundingCalls }: { today: string
         <Tile href="#pathways" icon="📰" title="ตีพิมพ์ TCI" tone="bg-emerald-700">
           <Big v="1" unit={`เรื่องตอบรับ · ${paths.tci.accepted.tier}`} />
           <p className="line-clamp-2 text-slate-700">{paths.tci.accepted.title}</p>
-          <p className="text-slate-500">{paths.tci.journals.length} วารสารตรวจข้อมูลแล้ว</p>
+          <p className="text-slate-500">วารสารกลุ่ม 1 ตรวจค่าธรรมเนียมแล้ว {tci.verified.length} ฉบับ · ไม่เก็บ {tci.verified.filter((j) => j.fee_thb === 0).length}</p>
         </Tile>
 
         <Tile href={paths.skillchain.url} external icon="🎓" title="SkillChain" tone="bg-amber-600">

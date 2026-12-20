@@ -1,0 +1,3484 @@
+{
+ "checked": "2026-12-20",
+ "tciRound": "รอบที่ 5 (พ.ศ. 2568–2572) รวมผลปรับกลุ่มครั้งที่ 2 (ประกาศ 6 ก.ค. 2569)",
+ "source": "สรุปจาก 2015-04-10_Research_x/2026-12-20_TCI1-journals/TCI1-วารสาร-2569-12-20.md (ThaiJo API + หน้า about/submissions/announcement ของแต่ละวารสาร)",
+ "disclaimer": "ข้อมูลตรวจจากหน้าวารสารบน ThaiJo เมื่อ 20 ธ.ค. 2569 ค่าธรรมเนียมและแม่แบบเปลี่ยนได้ โปรดตรวจหน้าวารสารอีกครั้งก่อนส่ง · ที่มา: TCI / ThaiJo",
+ "kmutnbTemplate": "https://drive.google.com/drive/folders/1A4kycQi0xhL48hqh4DxNKuAXBjcc4I5I",
+ "verified": [
+  {
+   "area": "วิศวกรรม-พลังงาน",
+   "name": "วารสารวิศวกรรมศาสตร์ มหาวิทยาลัยเทคโนโลยีราชมงคลล้านนา",
+   "en": "RMUTL Engineering Journal",
+   "issn": "3027-7426 / 3027-7434",
+   "years": "2568-2572",
+   "fee": "ไม่เก็บทุกขั้นตอน",
+   "fee_thb": 0,
+   "note": "วารสารของ มทร.ล้านนา · ระวังผู้ทรงฯ/กองบ.ทับซ้อน",
+   "url": "https://ph01.tci-thaijo.org/index.php/RMUTLEngJ"
+  },
+  {
+   "area": "วิศวกรรม-พลังงาน",
+   "name": "Science and Engineering Connect",
+   "en": "Science and Engineering Connect",
+   "issn": "3027-7914",
+   "years": "2568-2572",
+   "fee": "ไม่เก็บ (พิจารณาและตีพิมพ์ฟรี)",
+   "fee_thb": 0,
+   "note": "ชื่อเดิม วารสารวิจัยและพัฒนา มจธ. · ไทย/อังกฤษ",
+   "url": "https://ph04.tci-thaijo.org/index.php/SEC"
+  },
+  {
+   "area": "วิศวกรรม-พลังงาน",
+   "name": "วารสารครุศาสตร์อุตสาหกรรม",
+   "en": "Journal of Industrial Education",
+   "issn": "2985-1890",
+   "years": "2568-2572",
+   "fee": "ไม่เก็บทุกขั้นตอน",
+   "fee_thb": 0,
+   "note": "มจพ. · งานพัฒนากำลังคน/ถ่ายทอดเทคโนโลยี",
+   "url": "https://ph01.tci-thaijo.org/index.php/JIE"
+  },
+  {
+   "area": "วิศวกรรม-พลังงาน",
+   "name": "วารสารวิชาการเทคโนโลยีอุตสาหกรรม",
+   "en": "The Journal of Industrial Technology",
+   "issn": "2697-5548",
+   "years": "2568-2572",
+   "fee": "ไม่เก็บ",
+   "fee_thb": 0,
+   "note": "",
+   "url": "https://ph01.tci-thaijo.org/index.php/jit_journal"
+  },
+  {
+   "area": "วิศวกรรม-พลังงาน",
+   "name": "วารสารวิชาการและวิจัย มทร.พระนคร สาขาวิทยาศาสตร์และเทคโนโลยี",
+   "en": "RMUTP Research Journal Sciences and Technology",
+   "issn": "3027-8260",
+   "years": "2569-2572",
+   "fee": "ไม่เก็บ",
+   "fee_thb": 0,
+   "note": "ไทย/อังกฤษ",
+   "url": "https://ph02.tci-thaijo.org/index.php/RMUTP"
+  },
+  {
+   "area": "วิศวกรรม-พลังงาน",
+   "name": "วารสารวิชาการ มทร.สุวรรณภูมิ",
+   "en": "RMUTSB ACADEMIC JOURNAL",
+   "issn": "2651-1932",
+   "years": "2568-2572",
+   "fee": "ไม่เก็บ (ถอนกลางทางปรับ 3,000 บาท)",
+   "fee_thb": 0,
+   "note": "",
+   "url": "https://li01.tci-thaijo.org/index.php/rmutsb-sci"
+  },
+  {
+   "area": "วิศวกรรม-พลังงาน",
+   "name": "Journal of Renewable Energy and Smart Grid Technology",
+   "en": "Journal of Renewable Energy and Smart Grid Technology",
+   "issn": "2586-8764 / 2630-0036",
+   "years": "2568-2572",
+   "fee": "ไม่เก็บ",
+   "fee_thb": 0,
+   "note": "ภาษาอังกฤษ · ตรงงานพลังงาน",
+   "url": "https://ph01.tci-thaijo.org/index.php/RAST"
+  },
+  {
+   "area": "วิศวกรรม-พลังงาน",
+   "name": "วารสารวิชาการครุศาสตร์อุตสาหกรรมและวิศวกรรมศึกษา",
+   "en": "Journal of Technical and Engineering Education",
+   "issn": "2985-2153",
+   "years": "2569-2572",
+   "fee": "1,500 บาท หลังตอบรับ",
+   "fee_thb": 1500,
+   "note": "มจพ.",
+   "url": "https://so10.tci-thaijo.org/index.php/FTEJournal"
+  },
+  {
+   "area": "วิศวกรรม-พลังงาน",
+   "name": "วารสารวิชาการพระจอมเกล้าพระนครเหนือ",
+   "en": "The Journal of King Mongkut’s University of Technology North Bangkok",
+   "issn": "2985-2080 / 2985-2145",
+   "years": "2568-2572",
+   "fee": "ไม่เกิน 4,000 บาท หลังตอบรับ (นศ.บัณฑิต มจพ. ไม่เกิน 3,000)",
+   "fee_thb": 4000,
+   "note": "แม่แบบ 1 คอลัมน์ตั้งแต่ 1 ต.ค. 2569 · อ้างอิง APA",
+   "url": "https://ph01.tci-thaijo.org/index.php/kmutnb-journal"
+  },
+  {
+   "area": "วิศวกรรม-พลังงาน",
+   "name": "วิศวกรรมสารเกษมบัณฑิต",
+   "en": "Kasem Bundit Engineering Journal",
+   "issn": "3027-6519 / 3027-6527",
+   "years": "2568-2572",
+   "fee": "4,000 บาท ก่อนส่งผู้ทรงคุณวุฒิ",
+   "fee_thb": 4000,
+   "note": "",
+   "url": "https://ph01.tci-thaijo.org/index.php/kbej"
+  },
+  {
+   "area": "วิศวกรรม-พลังงาน",
+   "name": "วารสารวิศวกรรมศาสตร์และเทคโนโลยีดิจิทัล",
+   "en": "Journal of Engineering and Digital Technology (JEDT)",
+   "issn": "2774-0617",
+   "years": "2568-2572",
+   "fee": "4,500 บาท",
+   "fee_thb": 4500,
+   "note": "ขึ้นจาก 3,000 เมื่อ 18 ก.ค. 2568",
+   "url": "https://ph01.tci-thaijo.org/index.php/TNIJournal"
+  },
+  {
+   "area": "วิศวกรรม-พลังงาน",
+   "name": "Journal of Advanced Development in Engineering and Science",
+   "en": "Journal of Advanced Development in Engineering and Science",
+   "issn": "2985-1637",
+   "years": "2568-2572",
+   "fee": "5,000 บาท ค่าพิจารณา",
+   "fee_thb": 5000,
+   "note": "",
+   "url": "https://ph03.tci-thaijo.org/index.php/pitjournal"
+  },
+  {
+   "area": "วิศวกรรม-พลังงาน",
+   "name": "Engineering Access",
+   "en": "Engineering Access",
+   "issn": "2730-4175",
+   "years": "2568-2572",
+   "fee": "3,500 บาท หลังตอบรับ",
+   "fee_thb": 3500,
+   "note": "ภาษาอังกฤษ",
+   "url": "https://ph02.tci-thaijo.org/index.php/mijet"
+  },
+  {
+   "area": "วิศวกรรม-พลังงาน",
+   "name": "Engineering and Applied Science Research",
+   "en": "Engineering and Applied Science Research",
+   "issn": "2539-6161 / 2539-6218",
+   "years": "2568-2572",
+   "fee": "7,000 บาท หลังตอบรับ",
+   "fee_thb": 7000,
+   "note": "ภาษาอังกฤษ · Scopus",
+   "url": "https://ph01.tci-thaijo.org/index.php/easr"
+  },
+  {
+   "area": "เกษตร",
+   "name": "วารสารวิชาการเกษตร",
+   "en": "Thai Agricultural Research Journal",
+   "issn": "3027-7264 / 3027-7272",
+   "years": "2568-2572",
+   "fee": "ไม่เก็บ",
+   "fee_thb": 0,
+   "note": "กรมวิชาการเกษตร",
+   "url": "https://li01.tci-thaijo.org/index.php/thaiagriculturalresearch"
+  },
+  {
+   "area": "เกษตร",
+   "name": "Journal of Vocational Education in Agriculture",
+   "en": "Journal of Vocational Education in Agriculture",
+   "issn": "3027-6993 / 3027-7000",
+   "years": "2568-2572",
+   "fee": "ไม่เก็บ",
+   "fee_thb": 0,
+   "note": "อาชีวศึกษาเกษตร/ถ่ายทอด",
+   "url": "https://li01.tci-thaijo.org/index.php/JVIA"
+  },
+  {
+   "area": "เกษตร",
+   "name": "วารสารเกษตรพระจอมเกล้า",
+   "en": "King Mongkut's Agricultural Journal",
+   "issn": "3027-8287",
+   "years": "2568-2572",
+   "fee": "หน้าเว็บไม่ระบุ",
+   "fee_thb": null,
+   "note": "",
+   "url": "https://li01.tci-thaijo.org/index.php/agritechjournal"
+  },
+  {
+   "area": "เกษตร",
+   "name": "Journal of Agricultural Research and Communications",
+   "en": "Journal of Agricultural Research and Communications",
+   "issn": "3057-1022",
+   "years": "2569-2572",
+   "fee": "3,000 บาท (ภายนอก แบ่ง 2 งวด) · ภายใน 2,500",
+   "fee_thb": 3000,
+   "note": "มช.",
+   "url": "https://li01.tci-thaijo.org/index.php/joacmu"
+  },
+  {
+   "area": "เกษตร",
+   "name": "วารสารเกษตรศาสตร์และเทคโนโลยี มทร.อีสาน",
+   "en": "Agriculture & Technology RMUTI Journal",
+   "issn": "3057-0174 / 3057-0182",
+   "years": "2568-2572",
+   "fee": "2,500 บาท (บุคคลทั่วไป)",
+   "fee_thb": 2500,
+   "note": "มทร.อีสาน",
+   "url": "https://li01.tci-thaijo.org/index.php/atj"
+  },
+  {
+   "area": "เกษตร",
+   "name": "วารสารแก่นเกษตร",
+   "en": "Khon Kaen Agriculture Journal",
+   "issn": "3027-6497",
+   "years": "2568-2572",
+   "fee": "3,500 บาท (ภายนอก แบ่ง 2 งวด)",
+   "fee_thb": 3500,
+   "note": "มข.",
+   "url": "https://li01.tci-thaijo.org/index.php/agkasetkaj"
+  },
+  {
+   "area": "เกษตร",
+   "name": "วารสารวิจัยและส่งเสริมวิชาการเกษตร",
+   "en": "Journal of Agricultural Research and Extension",
+   "issn": "0125-8850 / 2985-0118",
+   "years": "2568-2572",
+   "fee": "3,500 บาท",
+   "fee_thb": 3500,
+   "note": "แม่โจ้",
+   "url": "https://li01.tci-thaijo.org/index.php/MJUJN"
+  },
+  {
+   "area": "เกษตร",
+   "name": "Journal of Fisheries and Environment",
+   "en": "Journal of Fisheries and Environment",
+   "issn": "2630-0702 / 2630-0826",
+   "years": "2568-2572",
+   "fee": "ฟรีถึงสิ้น 2569 · เริ่มเก็บ 1 ม.ค. 2570 (อัตรายังไม่ได้อ่าน)",
+   "fee_thb": null,
+   "note": "ภาษาอังกฤษ · มก.",
+   "url": "https://li01.tci-thaijo.org/index.php/JFE"
+  },
+  {
+   "area": "เกษตร",
+   "name": "วารสารวิชาการข้าว",
+   "en": "Thai Rice Research Journal",
+   "issn": "2985-2439 / 2985-2447",
+   "years": "2568-2572",
+   "fee": "หน้าเว็บไม่ระบุ",
+   "fee_thb": null,
+   "note": "กรมการข้าว",
+   "url": "https://li03.tci-thaijo.org/index.php/TRRJ"
+  },
+  {
+   "area": "เกษตร",
+   "name": "วารสารสัตวศาสตร์ประยุกต์",
+   "en": "Journal of Applied Animal Science",
+   "issn": "1906-2257 / 2985-1211",
+   "years": "2568-2572",
+   "fee": "หน้าเว็บไม่ระบุ",
+   "fee_thb": null,
+   "note": "",
+   "url": "https://he02.tci-thaijo.org/index.php/jaas_muvs"
+  },
+  {
+   "area": "สิ่งแวดล้อม-ป่าไม้-ภัยพิบัติ",
+   "name": "Applied Environmental Research",
+   "en": "Applied Environmental Research",
+   "issn": "2287-075X",
+   "years": "2568-2572",
+   "fee": "ไม่เก็บ",
+   "fee_thb": 0,
+   "note": "ภาษาอังกฤษ · Scopus Q3",
+   "url": "https://ph01.tci-thaijo.org/index.php/aer"
+  },
+  {
+   "area": "สิ่งแวดล้อม-ป่าไม้-ภัยพิบัติ",
+   "name": "สหวิทยาการและความยั่งยืนปริทัศน์ไทย",
+   "en": "Thai Interdisciplinary and Sustainability Review",
+   "issn": "2286-7252",
+   "years": "2568-2572",
+   "fee": "ไม่เก็บ",
+   "fee_thb": 0,
+   "note": "สหวิทยาการ ความยั่งยืน",
+   "url": "https://so03.tci-thaijo.org/index.php/JIRGS"
+  },
+  {
+   "area": "สิ่งแวดล้อม-ป่าไม้-ภัยพิบัติ",
+   "name": "วารสารวนศาสตร์ไทย",
+   "en": "Thai Journal of Forestry",
+   "issn": "2822-115X",
+   "years": "2569-2572",
+   "fee": "หน้าเว็บไม่ระบุ (อยู่ใน PDF คำแนะนำผู้เขียน)",
+   "fee_thb": null,
+   "note": "ตรงงานไฟป่า/ป่าชุมชน",
+   "url": "https://li01.tci-thaijo.org/index.php/tjf"
+  },
+  {
+   "area": "สิ่งแวดล้อม-ป่าไม้-ภัยพิบัติ",
+   "name": "วารสารวิศวกรรมสิ่งแวดล้อมไทย",
+   "en": "Thai Environmental Engineering Journal",
+   "issn": "1686-2961 / 2673-0359",
+   "years": "2568-2572",
+   "fee": "หน้าเว็บไม่ระบุ",
+   "fee_thb": null,
+   "note": "ของ สวสท. (EEAT) · รับบทความระดับ excellence จากงานประชุม EESM ครั้งที่ 16 (27–28 พ.ค. 2570) เข้าพิจารณา ไม่รับประกัน",
+   "url": "https://so05.tci-thaijo.org/index.php/teej"
+  },
+  {
+   "area": "สิ่งแวดล้อม-ป่าไม้-ภัยพิบัติ",
+   "name": "วารสารการจัดการสิ่งแวดล้อมและความยั่งยืน",
+   "en": "JOURNAL OF ENVIRONMENTAL AND SUSTAINABLE MANAGEMENT",
+   "issn": "3056-9486",
+   "years": "2569-2572",
+   "fee": "3,000 บาท ส่ง + 1,000 บาท ตีพิมพ์",
+   "fee_thb": 4000,
+   "note": "",
+   "url": "https://so02.tci-thaijo.org/index.php/JEM"
+  },
+  {
+   "area": "สิ่งแวดล้อม-ป่าไม้-ภัยพิบัติ",
+   "name": "Environment and Natural Resources Journal",
+   "en": "Environment and Natural Resources Journal",
+   "issn": "1686-5456 / 2408-2384",
+   "years": "2568-2572",
+   "fee": "280 USD ตั้งแต่ 1 ม.ค. 2570",
+   "fee_thb": null,
+   "note": "ภาษาอังกฤษ · มหิดล",
+   "url": "https://ph02.tci-thaijo.org/index.php/ennrj"
+  },
+  {
+   "area": "พัฒนาชุมชน-สังคม",
+   "name": "วารสารพัฒนศาสตร์ วิทยาลัยพัฒนศาสตร์ ป๋วย อึ๊งภากรณ์ มหาวิทยาลัยธรรมศาสตร์",
+   "en": "PSDS Journal of Development Studies, Puey Ungphakorn School of Development Studies, Thammasat University",
+   "issn": "2774-0935",
+   "years": "2569-2572",
+   "fee": "ไม่เก็บทุกขั้นตอน",
+   "fee_thb": 0,
+   "note": "วิทยาลัยพัฒนศาสตร์ ป๋วย มธ.",
+   "url": "https://so05.tci-thaijo.org/index.php/gvc-tu"
+  },
+  {
+   "area": "พัฒนาชุมชน-สังคม",
+   "name": "RICE Journal of Creative Entrepreneurship and Management",
+   "en": "RICE Journal of Creative Entrepreneurship and Management",
+   "issn": "2730-2601 / 2821-9074",
+   "years": "2569-2572",
+   "fee": "ไม่เก็บ",
+   "fee_thb": 0,
+   "note": "",
+   "url": "https://so12.tci-thaijo.org/index.php/RJCM"
+  },
+  {
+   "area": "พัฒนาชุมชน-สังคม",
+   "name": "วารสารวิทยาศาสตร์และเทคโนโลยีสู่ชุมชน",
+   "en": "Science and Technology to Community",
+   "issn": "2822-132X / 2822-1338",
+   "years": "2568-2572",
+   "fee": "3,000 บาท (เริ่ม 1 ม.ค. 2569)",
+   "fee_thb": 3000,
+   "note": "มร.ชม. · ตรงงานใต้ร่มที่สุด",
+   "url": "https://li02.tci-thaijo.org/index.php/STC"
+  },
+  {
+   "area": "พัฒนาชุมชน-สังคม",
+   "name": "วารสารการวิจัยเพื่อพัฒนาชุมชน (มนุษยศาสตร์และสังคมศาสตร์)",
+   "en": "Journal of Community Development Research (Humanities and Social Sciences)",
+   "issn": "2985-024X / 2985-0231",
+   "years": "2568-2572",
+   "fee": "3,500 บาท (ภายนอก) หลังผ่านคัดกรอง",
+   "fee_thb": 3500,
+   "note": "มน.",
+   "url": "https://so18.tci-thaijo.org/index.php/JCDR-HS"
+  },
+  {
+   "area": "พัฒนาชุมชน-สังคม",
+   "name": "Community and Social Development Journal",
+   "en": "Community and Social Development Journal",
+   "issn": "3027-7485 / 3027-7493",
+   "years": "2568-2572",
+   "fee": "3,500 บาท หลังตอบรับ",
+   "fee_thb": 3500,
+   "note": "ภาษาอังกฤษ · มร.ชม.",
+   "url": "https://so05.tci-thaijo.org/index.php/cmruresearch"
+  },
+  {
+   "area": "พัฒนาชุมชน-สังคม",
+   "name": "วารสารบริหารธุรกิจและศิลปศาสตร์ ราชมงคลล้านนา",
+   "en": "RMUTL Journal of Business Administration and Liberal Arts",
+   "issn": "3027-6470 / 3027-6543",
+   "years": "2569-2572",
+   "fee": "2,500 บาท",
+   "fee_thb": 2500,
+   "note": "วารสารของ มทร.ล้านนา",
+   "url": "https://so05.tci-thaijo.org/index.php/balajhss"
+  },
+  {
+   "area": "พัฒนาชุมชน-สังคม",
+   "name": "วารสารการบริหารการปกครองและนวัตกรรมท้องถิ่น",
+   "en": "Journal of Local Governance and Innovation",
+   "issn": "3027-8120 / 2673-0405",
+   "years": "2568-2572",
+   "fee": "5,000 บาท (ไทย) / 6,000 บาท (อังกฤษ)",
+   "fee_thb": 5000,
+   "note": "",
+   "url": "https://so03.tci-thaijo.org/index.php/JLGISRRU"
+  },
+  {
+   "area": "พัฒนาชุมชน-สังคม",
+   "name": "วารสารนวัตกรรมสังคมและการเรียนรู้ตลอดชีวิต",
+   "en": "Journal of Social Innovation and Lifelong Learning",
+   "issn": "3027-8414",
+   "years": "2568-2572",
+   "fee": "5,500 บาท (ไทย) / 6,500 บาท (อังกฤษ)",
+   "fee_thb": 5500,
+   "note": "",
+   "url": "https://so01.tci-thaijo.org/index.php/FEU"
+  },
+  {
+   "area": "พัฒนาชุมชน-สังคม",
+   "name": "วารสารสังคมลุ่มน้ำโขง",
+   "en": "Journal of Mekong Societies",
+   "issn": "1686-6541 / 2697-6056",
+   "years": "2568-2572",
+   "fee": "10,000 บาท",
+   "fee_thb": 10000,
+   "note": "",
+   "url": "https://so03.tci-thaijo.org/index.php/mekongjournal"
+  }
+ ],
+ "notInTci": [
+  {
+   "name": "วารสารนวัตกรรมการจัดการและบริหารธุรกิจ (JIMBA) ม.ราชภัฏเลย",
+   "url": "https://so15.tci-thaijo.org/index.php/jimba_journal",
+   "note": "ฟรีตามประกาศ แต่นับเป็นผลงาน TCI ไม่ได้"
+  },
+  {
+   "name": "วารสารวิทยาการจัดการ ม.ราชภัฏมหาสารคาม",
+   "url": "https://so15.tci-thaijo.org/index.php/MS-RMUJournal",
+   "note": "เริ่มฉบับแรก ก.ค.–ธ.ค. 2568 · เว็บไม่ระบุค่าธรรมเนียม"
+  }
+ ],
+ "tier1": [
+  {
+   "cat": "health01",
+   "name": "ASEAN Journal of Rehabilitation Medicine",
+   "en": "ASEAN Journal of Rehabilitation Medicine",
+   "issn": "2673-0863",
+   "years": "2568-2572",
+   "url": "https://he01.tci-thaijo.org/index.php/aseanjrm"
+  },
+  {
+   "cat": "health01",
+   "name": "Archives of Allied Health Sciences",
+   "en": "Archives of Allied Health Sciences",
+   "issn": "2730-2008",
+   "years": "2568-2572",
+   "url": "https://he01.tci-thaijo.org/index.php/ams"
+  },
+  {
+   "cat": "health01",
+   "name": "Biomedical Sciences and Clinical Medicine",
+   "en": "Biomedical Sciences and Clinical Medicine",
+   "issn": "2774-1079",
+   "years": "2568-2572",
+   "url": "https://he01.tci-thaijo.org/index.php/CMMJ-MedCMJ"
+  },
+  {
+   "cat": "health01",
+   "name": "Journal of Associated Medical Sciences",
+   "en": "Journal of Associated Medical Sciences",
+   "issn": "2539-6056",
+   "years": "2568-2572",
+   "url": "https://he01.tci-thaijo.org/index.php/bulletinAMS"
+  },
+  {
+   "cat": "health01",
+   "name": "Journal of Health Research",
+   "en": "Journal of Health Research",
+   "issn": "0857-4421 / 2586-940X",
+   "years": "2568-2572",
+   "url": "https://he01.tci-thaijo.org/index.php/jhealthres"
+  },
+  {
+   "cat": "health01",
+   "name": "Journal of Health Science and Medical Research",
+   "en": "Journal of Health Science and Medical Research",
+   "issn": "2586-9981 / 2630-0559",
+   "years": "2568-2572",
+   "url": "https://he01.tci-thaijo.org/index.php/jhsmr"
+  },
+  {
+   "cat": "health01",
+   "name": "Journal of Medical Bioscience",
+   "en": "Journal of Medical Bioscience",
+   "issn": "2773-9996 / 2774-0293",
+   "years": "2568-2572",
+   "url": "https://he01.tci-thaijo.org/index.php/clmb"
+  },
+  {
+   "cat": "health01",
+   "name": "Journal of Thai Association of Radiation Oncology",
+   "en": "Journal of Thai Association of Radiation Oncology",
+   "issn": "2730-177X",
+   "years": "2568-2572",
+   "url": "https://he01.tci-thaijo.org/index.php/jtaro"
+  },
+  {
+   "cat": "health01",
+   "name": "Mahidol R2R e-Journal",
+   "en": "Mahidol R2R e-Journal",
+   "issn": "2392-5515",
+   "years": "2568-2572",
+   "url": "https://he01.tci-thaijo.org/index.php/mur2r"
+  },
+  {
+   "cat": "health01",
+   "name": "The Thai Journal of Veterinary Medicine",
+   "en": "The Thai Journal of Veterinary Medicine",
+   "issn": "-",
+   "years": "2568-2572",
+   "url": "https://he01.tci-thaijo.org/index.php/tjvm"
+  },
+  {
+   "cat": "health01",
+   "name": "พุทธชินราชเวชสาร",
+   "en": "Buddhachinaraj Medical Journal",
+   "issn": "3027-8074 / 3027-8953",
+   "years": "2568-2572",
+   "url": "https://he01.tci-thaijo.org/index.php/BMJ"
+  },
+  {
+   "cat": "health01",
+   "name": "ราชาวดีสาร วิทยาลัยพยาบาลบรมราชชนนี สุรินทร์",
+   "en": "Journal of Boromarajonani College of Nursing, Surin",
+   "issn": "2985-2900",
+   "years": "2568-2572",
+   "url": "https://he01.tci-thaijo.org/index.php/bcnsurin"
+  },
+  {
+   "cat": "health01",
+   "name": "วารสารการพยาบาลและการดูแลสุขภาพ",
+   "en": "Journal of Nursing and Therapeutic Care",
+   "issn": "2985-1432",
+   "years": "2568-2572",
+   "url": "https://he01.tci-thaijo.org/index.php/jnat-ned"
+  },
+  {
+   "cat": "health01",
+   "name": "วารสารการพยาบาลและการศึกษา",
+   "en": "Journal of Nursing and Education",
+   "issn": "1906-1773 / 2821-9058",
+   "years": "2568-2572",
+   "url": "https://he01.tci-thaijo.org/index.php/JNAE"
+  },
+  {
+   "cat": "health01",
+   "name": "วารสารการแพทย์แผนจีนในประเทศไทย",
+   "en": "Thailand Journal of Traditional Chinese Medicine",
+   "issn": "2822-0145 / 2822-0153",
+   "years": "2569-2572",
+   "url": "https://he01.tci-thaijo.org/index.php/TJTCM"
+  },
+  {
+   "cat": "health01",
+   "name": "วารสารการแพทย์แผนไทยและการแพทย์ทางเลือก",
+   "en": "Journal of Thai Traditional and Alternative Medicine",
+   "issn": "1685-991X",
+   "years": "2568-2572",
+   "url": "https://he01.tci-thaijo.org/index.php/JTTAM"
+  },
+  {
+   "cat": "health01",
+   "name": "วารสารการแพทย์และวิทยาศาสตร์สุขภาพ",
+   "en": "Journal of Medicine and Health Sciences",
+   "issn": "2651-2084",
+   "years": "2568-2572",
+   "url": "https://he01.tci-thaijo.org/index.php/jmhs"
+  },
+  {
+   "cat": "health01",
+   "name": "วารสารการแพทย์และสาธารณสุขเขต 4",
+   "en": "Journal of Medical and Public Health Region 4",
+   "issn": "3027-6047",
+   "years": "2568-2572",
+   "url": "https://he01.tci-thaijo.org/index.php/JMPH4"
+  },
+  {
+   "cat": "health01",
+   "name": "วารสารควบคุมโรค",
+   "en": "Disease Control Journal",
+   "issn": "1685-6481 / 2651-1649",
+   "years": "2568-2572",
+   "url": "https://he01.tci-thaijo.org/index.php/DCJ"
+  },
+  {
+   "cat": "health01",
+   "name": "วารสารความปลอดภัยและสุขภาพ",
+   "en": "Thai Journal of Safety and Health",
+   "issn": "3056-9540",
+   "years": "2569-2572",
+   "url": "https://he01.tci-thaijo.org/index.php/JSH"
+  },
+  {
+   "cat": "health01",
+   "name": "วารสารทันตกรรมจัดฟันไทย",
+   "en": "Thai Journal of Orthodontics",
+   "issn": "2822-0293",
+   "years": "2568-2572",
+   "url": "https://he01.tci-thaijo.org/index.php/THAIORTHO"
+  },
+  {
+   "cat": "health01",
+   "name": "วารสารพยาบาลตำรวจและวิทยาศาสตร์สุขภาพ",
+   "en": "JOURNAL OF THE POLICE NURSES AND HEALTH SCIENCE",
+   "issn": "3027-8791",
+   "years": "2569-2572",
+   "url": "https://he01.tci-thaijo.org/index.php/policenurse"
+  },
+  {
+   "cat": "health01",
+   "name": "วารสารพยาบาลทหารบก",
+   "en": "Journal of The Royal Thai Army Nurses",
+   "issn": "2985-1041",
+   "years": "2568-2572",
+   "url": "https://he01.tci-thaijo.org/index.php/JRTAN"
+  },
+  {
+   "cat": "health01",
+   "name": "วารสารพยาบาลศาสตร์และสุขภาพ",
+   "en": "Journal of Nursing Science and Health",
+   "issn": "2822-1133",
+   "years": "2568-2572",
+   "url": "https://he01.tci-thaijo.org/index.php/nah"
+  },
+  {
+   "cat": "health01",
+   "name": "วารสารพยาบาลเกื้อการุณย์",
+   "en": "Kuakarun Journal of Nursing",
+   "issn": "3057-1774 / 3057-1782",
+   "years": "2569-2572",
+   "url": "https://he01.tci-thaijo.org/index.php/kcn"
+  },
+  {
+   "cat": "health01",
+   "name": "วารสารมหาวิทยาลัยคริสเตียน",
+   "en": "Christian University Journal",
+   "issn": "3027-6217",
+   "years": "2568-2572",
+   "url": "https://he01.tci-thaijo.org/index.php/CUTJ"
+  },
+  {
+   "cat": "health01",
+   "name": "วารสารวิจัยการพยาบาลและสุขภาพ",
+   "en": "Journal of Nursing and Health Research",
+   "issn": "2985-1343",
+   "years": "2568-2572",
+   "url": "https://he01.tci-thaijo.org/index.php/bcnpy"
+  },
+  {
+   "cat": "health01",
+   "name": "วารสารวิจัยทางวิทยาศาสตร์สุขภาพ วิทยาลัยพยาบาลบรมราชชนนี จังหวัดนนทบุรี",
+   "en": "BCNNON Health Science Research Journal",
+   "issn": "2985-2501 / 3027-6659",
+   "years": "2568-2572",
+   "url": "https://he01.tci-thaijo.org/index.php/JHR"
+  },
+  {
+   "cat": "health01",
+   "name": "วารสารวิจัยสาธารณสุขและวิทยาศาสตร์สุขภาพ",
+   "en": "Journal of Public Health and Health Sciences Research",
+   "issn": "2985-296X",
+   "years": "2568-2572",
+   "url": "https://he01.tci-thaijo.org/index.php/JPHSR"
+  },
+  {
+   "cat": "health01",
+   "name": "วารสารวิจัยสุขภาพและการพยาบาล (วารสารวิทยาลัยพยาบาลบรมราชชนนี กรุงเทพ)",
+   "en": "Journal of Health and Nursing Research (Journal of Boromarajonani College of Nursing, Bangkok)",
+   "issn": "2730-1893 / 2697-5041",
+   "years": "2568-2572",
+   "url": "https://he01.tci-thaijo.org/index.php/bcnbangkok"
+  },
+  {
+   "cat": "health01",
+   "name": "วารสารวิชาการมหาวิทยาลัยอีสเทิร์นเอเชีย ฉบับวิทยาศาสตร์และเทคโนโลยี",
+   "en": "EAU Heritage Journal Science and Technology",
+   "issn": "2286-6175 / 2651-1738",
+   "years": "2568-2572",
+   "url": "https://he01.tci-thaijo.org/index.php/EAUHJSci"
+  },
+  {
+   "cat": "health01",
+   "name": "วารสารวิทยาลัยพยาบาลพระจอมเกล้า จังหวัดเพชรบุรี",
+   "en": "Journal of Prachomklao College of Nursing, Phetchaburi Province",
+   "issn": "2985-0150",
+   "years": "2568-2572",
+   "url": "https://he01.tci-thaijo.org/index.php/pck"
+  },
+  {
+   "cat": "health01",
+   "name": "วารสารวิทยาลัยพยาบาลพระปกเกล้า จันทบุรี",
+   "en": "Journal of Phrapokklao Nursing College, Chanthaburi",
+   "issn": "2985-2463",
+   "years": "2568-2572",
+   "url": "https://he01.tci-thaijo.org/index.php/pnc"
+  },
+  {
+   "cat": "health01",
+   "name": "วารสารวิทยาศาสตร์สุขภาพ วิทยาลัยพยาบาลบรมราชชนนี สรรพสิทธิประสงค์",
+   "en": "Journal of Health Science Boromarajonani College of Nursing Sunpasitthiprasong",
+   "issn": "3057-1421 / 3057-143X",
+   "years": "2569-2572",
+   "url": "https://he01.tci-thaijo.org/index.php/bcnsp"
+  },
+  {
+   "cat": "health01",
+   "name": "วารสารวิทยาศาสตร์สุขภาพและสุขภาวะ",
+   "en": "Journal of Health Sciences and Wellness",
+   "issn": "3056-9028",
+   "years": "2568-2572",
+   "url": "https://he01.tci-thaijo.org/index.php/HCUJOURNAL"
+  },
+  {
+   "cat": "health01",
+   "name": "วารสารสถาบันจิตเวชศาสตร์สมเด็จเจ้าพระยา",
+   "en": "Journal of Somdet Chaopraya Institute of Psychiatry",
+   "issn": "3027-8546",
+   "years": "2568-2572",
+   "url": "https://he01.tci-thaijo.org/index.php/journalsomdetchaopraya"
+  },
+  {
+   "cat": "health01",
+   "name": "วารสารสถาบันบำราศนราดูร",
+   "en": "Journal of Bamrasnaradura Infectious Diseases Institute",
+   "issn": "2673-0375",
+   "years": "2568-2572",
+   "url": "https://he01.tci-thaijo.org/index.php/bamrasjournal"
+  },
+  {
+   "cat": "health01",
+   "name": "วารสารสมาคมจิตแพทย์แห่งประเทศไทย",
+   "en": "Journal of the Psychiatric Association of Thailand",
+   "issn": "0125-6785 / 2697-4126",
+   "years": "2568-2572",
+   "url": "https://he01.tci-thaijo.org/index.php/JPAT"
+  },
+  {
+   "cat": "health01",
+   "name": "วารสารสมาคมเวชศาสตร์ป้องกันแห่งประเทศไทย",
+   "en": "Journal of Preventive Medicine Association of Thailand",
+   "issn": "2985-2943 / 2985-2951",
+   "years": "2568-2572",
+   "url": "https://he01.tci-thaijo.org/index.php/JPMAT"
+  },
+  {
+   "cat": "health01",
+   "name": "วารสารสมาคมโรคไตแห่งประเทศไทย",
+   "en": "Journal of the Nephrology Society of Thailand",
+   "issn": "0859-239X / 2774-0676",
+   "years": "2568-2572",
+   "url": "https://he01.tci-thaijo.org/index.php/JNST"
+  },
+  {
+   "cat": "health01",
+   "name": "วารสารสาธารณสุขและการพัฒนา",
+   "en": "Journal of Public Health and Development",
+   "issn": "2673-0774 / 2651-1258",
+   "years": "2568-2572",
+   "url": "https://he01.tci-thaijo.org/index.php/AIHD-MU"
+  },
+  {
+   "cat": "health01",
+   "name": "วารสารสำนักงานป้องกันควบคุมโรคที่ 7 ขอนแก่น",
+   "en": "Journal of the Office of Disease Prevention and Control, 7 Khon Kaen",
+   "issn": "3088-1757",
+   "years": "2569-2572",
+   "url": "https://he01.tci-thaijo.org/index.php/jdpc7kk"
+  },
+  {
+   "cat": "health01",
+   "name": "วารสารสุขภาพกับการจัดการสุขภาพ",
+   "en": "Journal of health and health management",
+   "issn": "3027-799X / 3027-6454",
+   "years": "2568-2572",
+   "url": "https://he01.tci-thaijo.org/index.php/slc"
+  },
+  {
+   "cat": "health01",
+   "name": "วารสารเครือข่ายวิทยาลัยพยาบาลและการสาธารณสุขภาคใต้",
+   "en": "The Southern College Network Journal of Nursing and Public Health",
+   "issn": "2985-1750",
+   "years": "2568-2572",
+   "url": "https://he01.tci-thaijo.org/index.php/scnet"
+  },
+  {
+   "cat": "health01",
+   "name": "วารสารเทคนิคการแพทย์",
+   "en": "Journal of the Medical Technologist Association of Thailand",
+   "issn": "2985-0924",
+   "years": "2568-2572",
+   "url": "https://he01.tci-thaijo.org/index.php/jmt-amtt"
+  },
+  {
+   "cat": "health01",
+   "name": "วารสารเภสัชกรรมไทย",
+   "en": "Thai Journal of Pharmacy Practice",
+   "issn": "3027-6136",
+   "years": "2568-2572",
+   "url": "https://he01.tci-thaijo.org/index.php/TJPP"
+  },
+  {
+   "cat": "health01",
+   "name": "วารสารแพทย์นาวี",
+   "en": "Royal Thai Navy Medical Journal",
+   "issn": "0125-6971 / 2985-1815",
+   "years": "2568-2572",
+   "url": "https://he01.tci-thaijo.org/index.php/nmdjournal"
+  },
+  {
+   "cat": "health01",
+   "name": "วารสารโรงพยาบาลนครพิงค์",
+   "en": "Journal of Nakornping Hospital",
+   "issn": "3088-2990 / 2697-4207",
+   "years": "2568-2572",
+   "url": "https://he01.tci-thaijo.org/index.php/jnkp"
+  },
+  {
+   "cat": "health01",
+   "name": "วารสารโลหิตวิทยาและเวชศาสตร์บริการโลหิต",
+   "en": "Journal of Hematology and Transfusion Medicine",
+   "issn": "2985-2390 / 2985-2404",
+   "years": "2568-2572",
+   "url": "https://he01.tci-thaijo.org/index.php/JHematolTransfusMed"
+  },
+  {
+   "cat": "health01",
+   "name": "วิจัยการพยาบาลและวิทยาศาสตร์สุขภาพ",
+   "en": "Journal of Nursing and Health Science Research",
+   "issn": "2822-0706",
+   "years": "2568-2572",
+   "url": "https://he01.tci-thaijo.org/index.php/unc"
+  },
+  {
+   "cat": "health01",
+   "name": "วิทยาสารทันตแพทยศาสตร์ มหาวิทยาลัยขอนแก่น",
+   "en": "Khon Kaen University Dental Journal",
+   "issn": "2730-1699",
+   "years": "2569-2572",
+   "url": "https://he01.tci-thaijo.org/index.php/KDJ"
+  },
+  {
+   "cat": "health02",
+   "name": "Clinical Critical Care",
+   "en": "Clinical Critical Care",
+   "issn": "2774-0048",
+   "years": "2568-2572",
+   "url": "https://he02.tci-thaijo.org/index.php/ccc"
+  },
+  {
+   "cat": "health02",
+   "name": "Outbreak, Surveillance, Investigation & Response (OSIR) Journal",
+   "en": "Outbreak, Surveillance, Investigation & Response (OSIR) Journal",
+   "issn": "2651-1061",
+   "years": "2568-2572",
+   "url": "https://he02.tci-thaijo.org/index.php/OSIR"
+  },
+  {
+   "cat": "health02",
+   "name": "Pacific Rim International Journal of Nursing Research",
+   "en": "Pacific Rim International Journal of Nursing Research",
+   "issn": "1906-8107 / 2586-8373",
+   "years": "2568-2572",
+   "url": "https://he02.tci-thaijo.org/index.php/PRIJNR"
+  },
+  {
+   "cat": "health02",
+   "name": "Siriraj Medical Journal",
+   "en": "Siriraj Medical Journal",
+   "issn": "2228-8082",
+   "years": "2568-2572",
+   "url": "https://he02.tci-thaijo.org/index.php/sirirajmedj"
+  },
+  {
+   "cat": "health02",
+   "name": "Thai JPEN วารสารโภชนบำบัด",
+   "en": "Thai JPEN วารสารโภชนบำบัด",
+   "issn": "2697-4479",
+   "years": "2568-2572",
+   "url": "https://he02.tci-thaijo.org/index.php/ThaiJPEN"
+  },
+  {
+   "cat": "health02",
+   "name": "Thai Journal of Obstetrics and Gynaecology",
+   "en": "Thai Journal of Obstetrics and Gynaecology",
+   "issn": "0857-6084 / 2673-0871",
+   "years": "2568-2572",
+   "url": "https://he02.tci-thaijo.org/index.php/tjog"
+  },
+  {
+   "cat": "health02",
+   "name": "Thai Journal of Public Health",
+   "en": "Thai Journal of Public Health",
+   "issn": "2697-584X / 2697-5866",
+   "years": "2568-2572",
+   "url": "https://he02.tci-thaijo.org/index.php/jph"
+  },
+  {
+   "cat": "health02",
+   "name": "Veterinary Integrative Sciences",
+   "en": "Veterinary Integrative Sciences",
+   "issn": "2629-9968",
+   "years": "2568-2572",
+   "url": "https://he02.tci-thaijo.org/index.php/vis"
+  },
+  {
+   "cat": "health02",
+   "name": "พยาบาลสาร มหาวิทยาลัยเชียงใหม่",
+   "en": "Nursing Journal CMU",
+   "issn": "2821-9120 / 2821-9139",
+   "years": "2568-2572",
+   "url": "https://he02.tci-thaijo.org/index.php/cmunursing"
+  },
+  {
+   "cat": "health02",
+   "name": "รามาธิบดีเวชสาร",
+   "en": "Research Medical Journal",
+   "issn": "3088-2788",
+   "years": "2568-2572",
+   "url": "https://he02.tci-thaijo.org/index.php/ramajournal"
+  },
+  {
+   "cat": "health02",
+   "name": "วชิรสารการพยาบาล",
+   "en": "Vajira Nursing Journal",
+   "issn": "3027-8058 / 3027-8066",
+   "years": "2569-2572",
+   "url": "https://he02.tci-thaijo.org/index.php/vnj"
+  },
+  {
+   "cat": "health02",
+   "name": "วารสารกรมการแพทย์",
+   "en": "Journal of The Department of Medical Services",
+   "issn": "2697-6404",
+   "years": "2568-2572",
+   "url": "https://he02.tci-thaijo.org/index.php/JDMS"
+  },
+  {
+   "cat": "health02",
+   "name": "วารสารกายภาพบำบัด",
+   "en": "Thai Journal of Physical Therapy",
+   "issn": "0125-4634 / 3027-7086",
+   "years": "2568-2572",
+   "url": "https://he02.tci-thaijo.org/index.php/tjpt"
+  },
+  {
+   "cat": "health02",
+   "name": "วารสารการพยาบาลจิตเวชและสุขภาพจิต",
+   "en": "THE JOURNAL OF PSYCHIATRIC NURSING AND MENTAL HEALTH",
+   "issn": "3027-8031",
+   "years": "2568-2572",
+   "url": "https://he02.tci-thaijo.org/index.php/JPNMH"
+  },
+  {
+   "cat": "health02",
+   "name": "วารสารพยาบาลกระทรวงสาธารณสุข",
+   "en": "Nursing Journal of The Ministry of Public Health",
+   "issn": "0857-3743 / 2673-0693",
+   "years": "2568-2572",
+   "url": "https://he02.tci-thaijo.org/index.php/tnaph"
+  },
+  {
+   "cat": "health02",
+   "name": "วารสารพยาบาลศาสตร์",
+   "en": "Nursing Science Journal of Thailand",
+   "issn": "0125-8885 / 2651-1959",
+   "years": "2568-2572",
+   "url": "https://he02.tci-thaijo.org/index.php/ns"
+  },
+  {
+   "cat": "health02",
+   "name": "วารสารพยาบาลสภากาชาดไทย",
+   "en": "Thai Red Cross Nursing Journal",
+   "issn": "1906-7925 / 3027-6489",
+   "years": "2568-2572",
+   "url": "https://he02.tci-thaijo.org/index.php/trcnj"
+  },
+  {
+   "cat": "health02",
+   "name": "วารสารพยาบาลโรคหัวใจและทรวงอก",
+   "en": "Thai Journal of Cardio-Thoracic Nursing",
+   "issn": "0857-605X / 2672-9474",
+   "years": "2568-2572",
+   "url": "https://he02.tci-thaijo.org/index.php/journalthaicvtnurse"
+  },
+  {
+   "cat": "health02",
+   "name": "วารสารวิจัยการพยาบาลและการสาธารณสุข",
+   "en": "Journal of Nursing and Public Health Research",
+   "issn": "2985-0916",
+   "years": "2568-2572",
+   "url": "https://he02.tci-thaijo.org/index.php/jnphr"
+  },
+  {
+   "cat": "health02",
+   "name": "วารสารวิจัยทางการพยาบาล การผดุงครรภ์และวิทยาศาสตร์สุขภาพ",
+   "en": "Journal of Research in Nursing-Midwifery and Health Sciences",
+   "issn": "2985-0061",
+   "years": "2568-2572",
+   "url": "https://he02.tci-thaijo.org/index.php/nur-psu"
+  },
+  {
+   "cat": "health02",
+   "name": "วารสารวิจัยและนวัตกรรมทางการพยาบาล",
+   "en": "Nursing Research and Innovation Journal",
+   "issn": "2822-1370 / 2822-1389",
+   "years": "2568-2572",
+   "url": "https://he02.tci-thaijo.org/index.php/RNJ"
+  },
+  {
+   "cat": "health02",
+   "name": "วารสารวิชาการ มหาวิทยาลัยการกีฬาแห่งชาติ",
+   "en": "Academic Journal of Thailand National Sports University",
+   "issn": "2985-2889",
+   "years": "2568-2572",
+   "url": "https://he02.tci-thaijo.org/index.php/TNSUJournal"
+  },
+  {
+   "cat": "health02",
+   "name": "วารสารวิชาการราชวิทยาลัยจุฬาภรณ์",
+   "en": "The Journal of Chulabhorn Royal Academy",
+   "issn": "3027-7418",
+   "years": "2568-2572",
+   "url": "https://he02.tci-thaijo.org/index.php/jcra"
+  },
+  {
+   "cat": "health02",
+   "name": "วารสารวิทยาลัยพยาบาลบรมราชชนนี สุพรรณบุรี",
+   "en": "The Journal of Boromarajonani College of Nursing, Suphanburi",
+   "issn": "1905-1859 / 2985-1882",
+   "years": "2568-2572",
+   "url": "https://he02.tci-thaijo.org/index.php/SNC"
+  },
+  {
+   "cat": "health02",
+   "name": "วารสารศูนย์การศึกษาแพทยศาสตร์คลินิก โรงพยาบาลพระปกเกล้า",
+   "en": "The Journal of Prapokklao Hospital Clinical Medical Education Center",
+   "issn": "0857-0914 / 2651-169X",
+   "years": "2568-2572",
+   "url": "https://he02.tci-thaijo.org/index.php/ppkjournal"
+  },
+  {
+   "cat": "health02",
+   "name": "วารสารสภาการพยาบาล",
+   "en": "Journal of Thailand Nursing and Midwifery Council",
+   "issn": "1513-1262 / 2985-0894",
+   "years": "2568-2572",
+   "url": "https://he02.tci-thaijo.org/index.php/TJONC"
+  },
+  {
+   "cat": "health02",
+   "name": "วารสารสังคมวิจัยและพัฒนา",
+   "en": "Journal of Multidisciplinary Academic Research and Development (JMARD)",
+   "issn": "2651-1142 / 2672-9938",
+   "years": "2568-2572",
+   "url": "https://he02.tci-thaijo.org/index.php/JMARD"
+  },
+  {
+   "cat": "health02",
+   "name": "วารสารสัตวศาสตร์ประยุกต์",
+   "en": "Journal of Applied Animal Science",
+   "issn": "1906-2257 / 2985-1211",
+   "years": "2568-2572",
+   "url": "https://he02.tci-thaijo.org/index.php/jaas_muvs"
+  },
+  {
+   "cat": "health02",
+   "name": "วารสารสำนักงานป้องกันควบคุมโรคที่ 10 จังหวัดอุบลราชธานี",
+   "en": "The Office of Disease Prevention and Control 10th Journal",
+   "issn": "2730-194X / 2774-0056",
+   "years": "2568-2572",
+   "url": "https://he02.tci-thaijo.org/index.php/odpc10ubon"
+  },
+  {
+   "cat": "health02",
+   "name": "วารสารสุขภาพและการศึกษาพยาบาล",
+   "en": "Journal of Health and Nursing Education",
+   "issn": "2730-2598",
+   "years": "2568-2572",
+   "url": "https://he02.tci-thaijo.org/index.php/Jolbcnm"
+  },
+  {
+   "cat": "health02",
+   "name": "วารสารเภสัชกรรมโรงพยาบาล",
+   "en": "Thai Journal of Hospital Pharmacy",
+   "issn": "2774-0102",
+   "years": "2568-2572",
+   "url": "https://he02.tci-thaijo.org/index.php/TJHP"
+  },
+  {
+   "cat": "health02",
+   "name": "วารสารโรคผิวหนัง",
+   "en": "Thai Journal of Dermatology",
+   "issn": "0125-8680 / 2651-2106",
+   "years": "2568-2572",
+   "url": "https://he02.tci-thaijo.org/index.php/TJD"
+  },
+  {
+   "cat": "health02",
+   "name": "วารสารโรคเอดส์",
+   "en": "Thai AIDS Journal",
+   "issn": "2985-0371",
+   "years": "2568-2572",
+   "url": "https://he02.tci-thaijo.org/index.php/ThaiAIDSJournal"
+  },
+  {
+   "cat": "health02",
+   "name": "วารสารโรงพยาบาลธรรมศาสตร์เฉลิมพระเกียรติ",
+   "en": "Thammasat University Hospital Journal Online",
+   "issn": "2985-1084",
+   "years": "2568-2572",
+   "url": "https://he02.tci-thaijo.org/index.php/TUHJ"
+  },
+  {
+   "cat": "health02",
+   "name": "วิทยาสารทันตสาธารณสุข",
+   "en": "Thai Dental Public Health Journal",
+   "issn": "3027-7469",
+   "years": "2568-2572",
+   "url": "https://he02.tci-thaijo.org/index.php/ThDPHJo"
+  },
+  {
+   "cat": "health02",
+   "name": "วิทยาสารทันตแพทยศาสตร์มหิดล",
+   "en": "Mahidol Dental Journal",
+   "issn": "0125-5614 / 2773-8906",
+   "years": "2568-2572",
+   "url": "https://he02.tci-thaijo.org/index.php/mdentjournal"
+  },
+  {
+   "cat": "health02",
+   "name": "เวชสารแพทย์ทหารบก",
+   "en": "Royal Thai Army Medical Journal",
+   "issn": "3057-1448 / 3057-1448",
+   "years": "2569-2572",
+   "url": "https://he02.tci-thaijo.org/index.php/rtamedj"
+  },
+  {
+   "cat": "health04",
+   "name": "Journal of the Medical Association of Thailand",
+   "en": "Journal of the Medical Association of Thailand",
+   "issn": "0125-2208 / 2408-1981",
+   "years": "2568-2572",
+   "url": "https://he04.tci-thaijo.org/index.php/JMAThai"
+  },
+  {
+   "cat": "health04",
+   "name": "วารสารวิชาการและการพยาบาล วิทยาลัยพยาบาลบรมราชชนนี จักรีรัช",
+   "en": "The Academic and Nursing Journal of Boromarajonani College of Nursing, Chakriraj",
+   "issn": "2730-3993 / 2985-1203",
+   "years": "2569-2572",
+   "url": "https://he04.tci-thaijo.org/index.php/jckr"
+  },
+  {
+   "cat": "health04",
+   "name": "วารสารโรงพยาบาลพหลพลพยุหเสนา",
+   "en": "Phaholpolpayuhasena Hospital Journal",
+   "issn": "3057-0026",
+   "years": "2568-2572",
+   "url": "https://he04.tci-thaijo.org/index.php/PPHJ"
+  },
+  {
+   "cat": "health05",
+   "name": "Chulalongkorn Medical Journal",
+   "en": "Chulalongkorn Medical Journal",
+   "issn": "2651-2343 / 2673-060X",
+   "years": "2568-2572",
+   "url": "https://he05.tci-thaijo.org/index.php/CMJ"
+  },
+  {
+   "cat": "health05",
+   "name": "Journal of Medicine and Urban Health",
+   "en": "Journal of Medicine and Urban Health",
+   "issn": "3088-2826 / 3088-2834",
+   "years": "2568-2572",
+   "url": "https://he05.tci-thaijo.org/index.php/jmuh"
+  },
+  {
+   "cat": "life01",
+   "name": "Agriculture and Natural Resources",
+   "en": "Agriculture and Natural Resources",
+   "issn": "2468-1458 / 2452-316X",
+   "years": "2568-2572",
+   "url": "https://li01.tci-thaijo.org/index.php/anres"
+  },
+  {
+   "cat": "life01",
+   "name": "CURRENT APPLIED SCIENCE AND TECHNOLOGY",
+   "en": "CURRENT APPLIED SCIENCE AND TECHNOLOGY",
+   "issn": "2586-9396",
+   "years": "2568-2572",
+   "url": "https://li01.tci-thaijo.org/index.php/cast"
+  },
+  {
+   "cat": "life01",
+   "name": "Health Science, Science and Technology Reviews",
+   "en": "Health Science, Science and Technology Reviews",
+   "issn": "2985-1521",
+   "years": "2568-2572",
+   "url": "https://li01.tci-thaijo.org/index.php/journalup"
+  },
+  {
+   "cat": "life01",
+   "name": "Journal of Agricultural Research and Communications",
+   "en": "Journal of Agricultural Research and Communications",
+   "issn": "3057-1022",
+   "years": "2569-2572",
+   "url": "https://li01.tci-thaijo.org/index.php/joacmu"
+  },
+  {
+   "cat": "life01",
+   "name": "Journal of Fisheries and Environment",
+   "en": "Journal of Fisheries and Environment",
+   "issn": "2630-0702 / 2630-0826",
+   "years": "2568-2572",
+   "url": "https://li01.tci-thaijo.org/index.php/JFE"
+  },
+  {
+   "cat": "life01",
+   "name": "Journal of SciTech-ASEAN",
+   "en": "Journal of SciTech-ASEAN",
+   "issn": "3088-2575",
+   "years": "2568-2572",
+   "url": "https://li01.tci-thaijo.org/index.php/STJS"
+  },
+  {
+   "cat": "life01",
+   "name": "Journal of Vocational Education in Agriculture",
+   "en": "Journal of Vocational Education in Agriculture",
+   "issn": "3027-6993 / 3027-7000",
+   "years": "2568-2572",
+   "url": "https://li01.tci-thaijo.org/index.php/JVIA"
+  },
+  {
+   "cat": "life01",
+   "name": "Recent Science and Technology",
+   "en": "Recent Science and Technology",
+   "issn": "3057-0786",
+   "years": "2568-2572",
+   "url": "https://li01.tci-thaijo.org/index.php/rmutsvrj"
+  },
+  {
+   "cat": "life01",
+   "name": "Science, Engineering and Health Studies",
+   "en": "Science, Engineering and Health Studies",
+   "issn": "2630-0087",
+   "years": "2568-2572",
+   "url": "https://li01.tci-thaijo.org/index.php/sehs"
+  },
+  {
+   "cat": "life01",
+   "name": "Thai Forest Bulletin (Botany)",
+   "en": "Thai Forest Bulletin (Botany)",
+   "issn": "0495-3843 / 2465-423X",
+   "years": "2568-2572",
+   "url": "https://li01.tci-thaijo.org/index.php/ThaiForestBulletin"
+  },
+  {
+   "cat": "life01",
+   "name": "Thai Journal of Agricultural Science",
+   "en": "Thai Journal of Agricultural Science",
+   "issn": "0049-3589 / 2697-4762",
+   "years": "2568-2572",
+   "url": "https://li01.tci-thaijo.org/index.php/TJAS"
+  },
+  {
+   "cat": "life01",
+   "name": "Tropical Natural History",
+   "en": "Tropical Natural History",
+   "issn": "1513-9700 / 2586-9892",
+   "years": "2568-2572",
+   "url": "https://li01.tci-thaijo.org/index.php/tnh"
+  },
+  {
+   "cat": "life01",
+   "name": "วารสารจันทรเกษมสาร",
+   "en": "Journal of Chandrakasemsarn",
+   "issn": "0858-0006 / 2651-1975",
+   "years": "2568-2572",
+   "url": "https://li01.tci-thaijo.org/index.php/crujournal"
+  },
+  {
+   "cat": "life01",
+   "name": "วารสารมหาวิทยาลัยนราธิวาสราชนครินทร์",
+   "en": "Princess of Naradhiwas University Journal",
+   "issn": "1906-5981 / 2651-1274",
+   "years": "2568-2572",
+   "url": "https://li01.tci-thaijo.org/index.php/pnujr"
+  },
+  {
+   "cat": "life01",
+   "name": "วารสารวนศาสตร์ไทย",
+   "en": "Thai Journal of Forestry",
+   "issn": "2822-115X",
+   "years": "2569-2572",
+   "url": "https://li01.tci-thaijo.org/index.php/tjf"
+  },
+  {
+   "cat": "life01",
+   "name": "วารสารวิจัย มสด สาขาวิทยาศาสตร์และเทคโนโลยี",
+   "en": "Journal of Food Health and Bioenvironmental Science",
+   "issn": "2629-9992 / 2630-0311",
+   "years": "2568-2572",
+   "url": "https://li01.tci-thaijo.org/index.php/sdust"
+  },
+  {
+   "cat": "life01",
+   "name": "วารสารวิจัยและส่งเสริมวิชาการเกษตร",
+   "en": "Journal of Agricultural Research and Extension",
+   "issn": "0125-8850 / 2985-0118",
+   "years": "2568-2572",
+   "url": "https://li01.tci-thaijo.org/index.php/MJUJN"
+  },
+  {
+   "cat": "life01",
+   "name": "วารสารวิชชา มหาวิทยาลัยราชภัฏนครศรีธรรมราช",
+   "en": "Wichcha Journal Nakhon Si Thammarat Rajabhat University",
+   "issn": "3027-737X",
+   "years": "2569-2572",
+   "url": "https://li01.tci-thaijo.org/index.php/wichcha"
+  },
+  {
+   "cat": "life01",
+   "name": "วารสารวิชาการ มทร.สุวรรณภูมิ",
+   "en": "RMUTSB ACADEMIC JOURNAL",
+   "issn": "2651-1932",
+   "years": "2568-2572",
+   "url": "https://li01.tci-thaijo.org/index.php/rmutsb-sci"
+  },
+  {
+   "cat": "life01",
+   "name": "วารสารวิชาการเกษตร",
+   "en": "Thai Agricultural Research Journal",
+   "issn": "3027-7264 / 3027-7272",
+   "years": "2568-2572",
+   "url": "https://li01.tci-thaijo.org/index.php/thaiagriculturalresearch"
+  },
+  {
+   "cat": "life01",
+   "name": "วารสารวิทยาศาสตร์และเทคโนโลยี มรย.",
+   "en": "YRU Journal of Science and Technology",
+   "issn": "2985-1416",
+   "years": "2569-2572",
+   "url": "https://li01.tci-thaijo.org/index.php/yru_jst"
+  },
+  {
+   "cat": "life01",
+   "name": "วารสารวิทยาศาสตร์และเทคโนโลยี มหาวิทยาลัยมหาสารคาม",
+   "en": "Journal of Science and Technology Mahasarakham University",
+   "issn": "2985-2617 / 2985-2625",
+   "years": "2568-2572",
+   "url": "https://li01.tci-thaijo.org/index.php/scimsujournal"
+  },
+  {
+   "cat": "life01",
+   "name": "วารสารวิทยาศาสตร์และเทคโนโลยี มหาวิทยาลัยอุบลราชธานี",
+   "en": "Journal of Science and Technology, Ubon Ratchathani University",
+   "issn": "3057-1472",
+   "years": "2569-2572",
+   "url": "https://li01.tci-thaijo.org/index.php/sci_ubu"
+  },
+  {
+   "cat": "life01",
+   "name": "วารสารเกษตรพระจอมเกล้า",
+   "en": "King Mongkut's Agricultural Journal",
+   "issn": "3027-8287",
+   "years": "2568-2572",
+   "url": "https://li01.tci-thaijo.org/index.php/agritechjournal"
+  },
+  {
+   "cat": "life01",
+   "name": "วารสารเกษตรศาสตร์และเทคโนโลยี มทร.อีสาน",
+   "en": "Agriculture & Technology RMUTI Journal",
+   "issn": "3057-0174 / 3057-0182",
+   "years": "2568-2572",
+   "url": "https://li01.tci-thaijo.org/index.php/atj"
+  },
+  {
+   "cat": "life01",
+   "name": "วารสารเทคโนโลยีการอาหาร มหาวิทยาลัยสยาม",
+   "en": "Journal of Food Technology, Siam University",
+   "issn": "1686-3070 / 2985-2528",
+   "years": "2568-2572",
+   "url": "https://li01.tci-thaijo.org/index.php/JFTSU"
+  },
+  {
+   "cat": "life01",
+   "name": "วารสารเภสัชวิทยา",
+   "en": "Journal of Basic and Applied Pharmacology",
+   "issn": "2774-0854",
+   "years": "2568-2572",
+   "url": "https://li01.tci-thaijo.org/index.php/JBAP"
+  },
+  {
+   "cat": "life01",
+   "name": "วารสารแก่นเกษตร",
+   "en": "Khon Kaen Agriculture Journal",
+   "issn": "3027-6497",
+   "years": "2568-2572",
+   "url": "https://li01.tci-thaijo.org/index.php/agkasetkaj"
+  },
+  {
+   "cat": "life01",
+   "name": "ไทยไภษัชยนิพนธ์",
+   "en": "Thai Bulletin of Pharmaceutical Sciences",
+   "issn": "1686-9540 / 2586-8659",
+   "years": "2568-2572",
+   "url": "https://li01.tci-thaijo.org/index.php/TBPS"
+  },
+  {
+   "cat": "life02",
+   "name": "วารสารวิชาการคณะวิทยาศาสตร์และเทคโนโลยีสวนสุนันทา",
+   "en": "Suan Sunandha Science and Technology Journal",
+   "issn": "2351-0889 / 2539-5742",
+   "years": "2568-2572",
+   "url": "https://li02.tci-thaijo.org/index.php/ssstj"
+  },
+  {
+   "cat": "life02",
+   "name": "วารสารวิทยาศาสตร์และเทคโนโลยีสู่ชุมชน",
+   "en": "Science and Technology to Community",
+   "issn": "2822-132X / 2822-1338",
+   "years": "2568-2572",
+   "url": "https://li02.tci-thaijo.org/index.php/STC"
+  },
+  {
+   "cat": "life03",
+   "name": "วารสารวิชาการข้าว",
+   "en": "Thai Rice Research Journal",
+   "issn": "2985-2439 / 2985-2447",
+   "years": "2568-2572",
+   "url": "https://li03.tci-thaijo.org/index.php/TRRJ"
+  },
+  {
+   "cat": "life04",
+   "name": "Chiang Mai Journal of Science",
+   "en": "Chiang Mai Journal of Science",
+   "issn": "0125-2526 / 2465-3845",
+   "years": "2568-2572",
+   "url": "https://li04.tci-thaijo.org/index.php/CMJS"
+  },
+  {
+   "cat": "life04",
+   "name": "International Journal of Agricultural Technology",
+   "en": "International Journal of Agricultural Technology",
+   "issn": "2630-0192",
+   "years": "2568-2572",
+   "url": "https://li04.tci-thaijo.org/index.php/IJAT"
+  },
+  {
+   "cat": "life04",
+   "name": "Pharmaceutical Sciences Asia",
+   "en": "Pharmaceutical Sciences Asia",
+   "issn": "2586-8195 / 2586-8470",
+   "years": "2568-2572",
+   "url": "https://li04.tci-thaijo.org/index.php/PSA"
+  },
+  {
+   "cat": "life05",
+   "name": "วารสารวิทยาศาสตร์บูรพา",
+   "en": "Burapha Science Journal",
+   "issn": "2985-0983",
+   "years": "2568-2572",
+   "url": "https://li05.tci-thaijo.org/index.php/buuscij"
+  },
+  {
+   "cat": "physical01",
+   "name": "Applied Environmental Research",
+   "en": "Applied Environmental Research",
+   "issn": "2287-075X",
+   "years": "2568-2572",
+   "url": "https://ph01.tci-thaijo.org/index.php/aer"
+  },
+  {
+   "cat": "physical01",
+   "name": "Creative Science",
+   "en": "Creative Science",
+   "issn": "2821-9996",
+   "years": "2568-2572",
+   "url": "https://ph01.tci-thaijo.org/index.php/snru_journal"
+  },
+  {
+   "cat": "physical01",
+   "name": "ECTI Transactions on Computer and Information Technology (ECTI-CIT)",
+   "en": "ECTI Transactions on Computer and Information Technology (ECTI-CIT)",
+   "issn": "2286-9131 / 2286-9131",
+   "years": "2568-2572",
+   "url": "https://ph01.tci-thaijo.org/index.php/ecticit"
+  },
+  {
+   "cat": "physical01",
+   "name": "Engineering and Applied Science Research",
+   "en": "Engineering and Applied Science Research",
+   "issn": "2539-6161 / 2539-6218",
+   "years": "2568-2572",
+   "url": "https://ph01.tci-thaijo.org/index.php/easr"
+  },
+  {
+   "cat": "physical01",
+   "name": "Engineering and Technology Horizons",
+   "en": "Engineering and Technology Horizons",
+   "issn": "2985-1688",
+   "years": "2568-2572",
+   "url": "https://ph01.tci-thaijo.org/index.php/lej"
+  },
+  {
+   "cat": "physical01",
+   "name": "Journal of Applied Research on Science and Technology (JARST)",
+   "en": "Journal of Applied Research on Science and Technology (JARST)",
+   "issn": "2773-9473",
+   "years": "2568-2572",
+   "url": "https://ph01.tci-thaijo.org/index.php/rmutt-journal"
+  },
+  {
+   "cat": "physical01",
+   "name": "Journal of Renewable Energy and Smart Grid Technology",
+   "en": "Journal of Renewable Energy and Smart Grid Technology",
+   "issn": "2586-8764 / 2630-0036",
+   "years": "2568-2572",
+   "url": "https://ph01.tci-thaijo.org/index.php/RAST"
+  },
+  {
+   "cat": "physical01",
+   "name": "Journal of Research and Applications in Mechanical Engineering",
+   "en": "Journal of Research and Applications in Mechanical Engineering",
+   "issn": "2229-2152 / 2697-424X",
+   "years": "2568-2572",
+   "url": "https://ph01.tci-thaijo.org/index.php/jrame"
+  },
+  {
+   "cat": "physical01",
+   "name": "Life Sciences and Environment Journal",
+   "en": "Life Sciences and Environment Journal",
+   "issn": "2773-9201 / 2730-3527",
+   "years": "2568-2572",
+   "url": "https://ph01.tci-thaijo.org/index.php/psru"
+  },
+  {
+   "cat": "physical01",
+   "name": "Nakhara: Journal of Environmental Design and Planning",
+   "en": "Nakhara: Journal of Environmental Design and Planning",
+   "issn": "2672-9016 / 2651-2416",
+   "years": "2568-2572",
+   "url": "https://ph01.tci-thaijo.org/index.php/nakhara"
+  },
+  {
+   "cat": "physical01",
+   "name": "PSRU Journal of Science and Technology",
+   "en": "PSRU Journal of Science and Technology",
+   "issn": "2465-5112 / 2672-9741",
+   "years": "2568-2572",
+   "url": "https://ph01.tci-thaijo.org/index.php/Scipsru"
+  },
+  {
+   "cat": "physical01",
+   "name": "วารสารครุศาสตร์อุตสาหกรรม",
+   "en": "Journal of Industrial Education",
+   "issn": "2985-1890",
+   "years": "2568-2572",
+   "url": "https://ph01.tci-thaijo.org/index.php/JIE"
+  },
+  {
+   "cat": "physical01",
+   "name": "วารสารมหาวิทยาลัยวงษ์ชวลิตกุล",
+   "en": "Journal of Vongchavalitkul university",
+   "issn": "3027-6888",
+   "years": "2569-2572",
+   "url": "https://ph01.tci-thaijo.org/index.php/vujournal"
+  },
+  {
+   "cat": "physical01",
+   "name": "วารสารวิชาการ มหาวิทยาลัยราชภัฏอุตรดิตถ์",
+   "en": "Academic Journal Uttaradit Rajabhat University",
+   "issn": "2985-2986",
+   "years": "2568-2572",
+   "url": "https://ph01.tci-thaijo.org/index.php/uruj"
+  },
+  {
+   "cat": "physical01",
+   "name": "วารสารวิชาการพระจอมเกล้าพระนครเหนือ",
+   "en": "The Journal of King Mongkut’s University of Technology North Bangkok",
+   "issn": "2985-2080 / 2985-2145",
+   "years": "2568-2572",
+   "url": "https://ph01.tci-thaijo.org/index.php/kmutnb-journal"
+  },
+  {
+   "cat": "physical01",
+   "name": "วารสารวิชาการเทคโนโลยีอุตสาหกรรม",
+   "en": "The Journal of Industrial Technology",
+   "issn": "2697-5548",
+   "years": "2568-2572",
+   "url": "https://ph01.tci-thaijo.org/index.php/jit_journal"
+  },
+  {
+   "cat": "physical01",
+   "name": "วารสารวิทยาศาสตร์ มข.",
+   "en": "KKU Science Journal",
+   "issn": "0125-2364 / 3027-6667",
+   "years": "2568-2572",
+   "url": "https://ph01.tci-thaijo.org/index.php/KKUSciJ"
+  },
+  {
+   "cat": "physical01",
+   "name": "วารสารวิศวกรรมศาสตร์ มหาวิทยาลัยเทคโนโลยีราชมงคลล้านนา",
+   "en": "RMUTL Engineering Journal",
+   "issn": "3027-7426 / 3027-7434",
+   "years": "2568-2572",
+   "url": "https://ph01.tci-thaijo.org/index.php/RMUTLEngJ"
+  },
+  {
+   "cat": "physical01",
+   "name": "วารสารวิศวกรรมศาสตร์และเทคโนโลยีดิจิทัล",
+   "en": "Journal of Engineering and Digital Technology (JEDT)",
+   "issn": "2774-0617",
+   "years": "2568-2572",
+   "url": "https://ph01.tci-thaijo.org/index.php/TNIJournal"
+  },
+  {
+   "cat": "physical01",
+   "name": "วารสารเทคโนโลยีสารสนเทศ มจพ.",
+   "en": "Information Technology Journal KMUTNB",
+   "issn": "1685-8573",
+   "years": "2568-2572",
+   "url": "https://ph01.tci-thaijo.org/index.php/IT_Journal"
+  },
+  {
+   "cat": "physical01",
+   "name": "วิศวกรรมสารเกษมบัณฑิต",
+   "en": "Kasem Bundit Engineering Journal",
+   "issn": "3027-6519 / 3027-6527",
+   "years": "2568-2572",
+   "url": "https://ph01.tci-thaijo.org/index.php/kbej"
+  },
+  {
+   "cat": "physical02",
+   "name": "ASEAN Journal of Scientific and Technological Reports",
+   "en": "ASEAN Journal of Scientific and Technological Reports",
+   "issn": "2773-8752",
+   "years": "2568-2572",
+   "url": "https://ph02.tci-thaijo.org/index.php/tsujournal"
+  },
+  {
+   "cat": "physical02",
+   "name": "Applied Science and Engineering Progress",
+   "en": "Applied Science and Engineering Progress",
+   "issn": "2672-9156 / 2673-0421",
+   "years": "2568-2572",
+   "url": "https://ph02.tci-thaijo.org/index.php/ijast"
+  },
+  {
+   "cat": "physical02",
+   "name": "ECTI Transactions on Electrical Engineering, Electronics, and Communications",
+   "en": "ECTI Transactions on Electrical Engineering, Electronics, and Communications",
+   "issn": "1685-9545",
+   "years": "2568-2572",
+   "url": "https://ph02.tci-thaijo.org/index.php/ECTI-EEC"
+  },
+  {
+   "cat": "physical02",
+   "name": "Engineering Access",
+   "en": "Engineering Access",
+   "issn": "2730-4175",
+   "years": "2568-2572",
+   "url": "https://ph02.tci-thaijo.org/index.php/mijet"
+  },
+  {
+   "cat": "physical02",
+   "name": "Environment and Natural Resources Journal",
+   "en": "Environment and Natural Resources Journal",
+   "issn": "1686-5456 / 2408-2384",
+   "years": "2568-2572",
+   "url": "https://ph02.tci-thaijo.org/index.php/ennrj"
+  },
+  {
+   "cat": "physical02",
+   "name": "Food Agricultural Sciences and Technology",
+   "en": "Food Agricultural Sciences and Technology",
+   "issn": "2822-1001 / 2822-101X",
+   "years": "2568-2572",
+   "url": "https://ph02.tci-thaijo.org/index.php/stej"
+  },
+  {
+   "cat": "physical02",
+   "name": "INTERNATIONAL SCIENTIFIC JOURNAL OF ENGINEERING AND TECHNOLOGY (ISJET)",
+   "en": "INTERNATIONAL SCIENTIFIC JOURNAL OF ENGINEERING AND TECHNOLOGY (ISJET)",
+   "issn": "2586-8527",
+   "years": "2568-2572",
+   "url": "https://ph02.tci-thaijo.org/index.php/isjet"
+  },
+  {
+   "cat": "physical02",
+   "name": "International Journal of Industrial Education and Technology",
+   "en": "International Journal of Industrial Education and Technology",
+   "issn": "2673-0448",
+   "years": "2568-2572",
+   "url": "https://ph02.tci-thaijo.org/index.php/IJIET"
+  },
+  {
+   "cat": "physical02",
+   "name": "Science & Technology Asia",
+   "en": "Science & Technology Asia",
+   "issn": "2586-9027",
+   "years": "2568-2572",
+   "url": "https://ph02.tci-thaijo.org/index.php/SciTechAsia"
+  },
+  {
+   "cat": "physical02",
+   "name": "Thailand Statistician",
+   "en": "Thailand Statistician",
+   "issn": "1685-9057 / 2351-0676",
+   "years": "2568-2572",
+   "url": "https://ph02.tci-thaijo.org/index.php/thaistat"
+  },
+  {
+   "cat": "physical02",
+   "name": "วารสารมหาวิทยาลัยศรีนครินทรวิโรฒ สาขาวิทยาศาสตร์และเทคโนโลยี",
+   "en": "Srinakharinwirot University Journal of Sciences and Technology",
+   "issn": "2985-2641",
+   "years": "2568-2572",
+   "url": "https://ph02.tci-thaijo.org/index.php/swujournal"
+  },
+  {
+   "cat": "physical02",
+   "name": "วารสารวิชาการและวิจัย มทร.พระนคร สาขาวิทยาศาสตร์และเทคโนโลยี",
+   "en": "RMUTP Research Journal Sciences and Technology",
+   "issn": "3027-8260",
+   "years": "2569-2572",
+   "url": "https://ph02.tci-thaijo.org/index.php/RMUTP"
+  },
+  {
+   "cat": "physical02",
+   "name": "วารสารวิทยาศาสตร์และเทคโนโลยี หัวเฉียวเฉลิมพระเกียรติ",
+   "en": "Huachiew Chalermprakiet Science and Technology Journal",
+   "issn": "2985-1653",
+   "years": "2568-2572",
+   "url": "https://ph02.tci-thaijo.org/index.php/scihcu"
+  },
+  {
+   "cat": "physical02",
+   "name": "วารสารไทยการวิจัยดำเนินงาน",
+   "en": "Thai Journal of Operations Research : TJOR",
+   "issn": "2822-1265",
+   "years": "2568-2572",
+   "url": "https://ph02.tci-thaijo.org/index.php/TJOR"
+  },
+  {
+   "cat": "physical03",
+   "name": "Asian Health, Science and Technology Reports",
+   "en": "Asian Health, Science and Technology Reports",
+   "issn": "3027-7167",
+   "years": "2568-2572",
+   "url": "https://ph03.tci-thaijo.org/index.php/ahstr"
+  },
+  {
+   "cat": "physical03",
+   "name": "Journal of Advanced Development in Engineering and Science",
+   "en": "Journal of Advanced Development in Engineering and Science",
+   "issn": "2985-1637",
+   "years": "2568-2572",
+   "url": "https://ph03.tci-thaijo.org/index.php/pitjournal"
+  },
+  {
+   "cat": "physical03",
+   "name": "วารสารวิทยาศาสตร์ประยุกต์ กรมวิทยาศาสตร์บริการ",
+   "en": "Bulletin of Applied Sciences",
+   "issn": "2822-1532 / 2822-1540",
+   "years": "2568-2572",
+   "url": "https://ph03.tci-thaijo.org/index.php/BAS"
+  },
+  {
+   "cat": "physical04",
+   "name": "Engineering Journal",
+   "en": "Engineering Journal",
+   "issn": "-",
+   "years": "2568-2572",
+   "url": "https://ph04.tci-thaijo.org/index.php/ENGJ"
+  },
+  {
+   "cat": "physical04",
+   "name": "GMSARN International Journal",
+   "en": "GMSARN International Journal",
+   "issn": "1905-9094",
+   "years": "2568-2572",
+   "url": "https://ph04.tci-thaijo.org/index.php/GMSARN"
+  },
+  {
+   "cat": "physical04",
+   "name": "Journal of Current Science and Technology",
+   "en": "Journal of Current Science and Technology",
+   "issn": "2630-0656",
+   "years": "2568-2572",
+   "url": "https://ph04.tci-thaijo.org/index.php/JCST"
+  },
+  {
+   "cat": "physical04",
+   "name": "Science and Engineering Connect",
+   "en": "Science and Engineering Connect",
+   "issn": "3027-7914",
+   "years": "2568-2572",
+   "url": "https://ph04.tci-thaijo.org/index.php/SEC"
+  },
+  {
+   "cat": "physical04",
+   "name": "Songklanakarin Journal of Science and Technology",
+   "en": "Songklanakarin Journal of Science and Technology",
+   "issn": "0125-3395 / 2408-1779",
+   "years": "2568-2572",
+   "url": "https://ph04.tci-thaijo.org/index.php/SJST"
+  },
+  {
+   "cat": "physical04",
+   "name": "Suranaree Journal of Science and Technology",
+   "en": "Suranaree Journal of Science and Technology",
+   "issn": "0858-849X / 2587-0009",
+   "years": "2568-2572",
+   "url": "https://ph04.tci-thaijo.org/index.php/SUJST"
+  },
+  {
+   "cat": "sc01",
+   "name": "Thammasat Review",
+   "en": "Thammasat Review",
+   "issn": "2630-0303",
+   "years": "2568-2572",
+   "url": "https://sc01.tci-thaijo.org/index.php/tureview"
+  },
+  {
+   "cat": "social01",
+   "name": "ASEAN Journal of Education",
+   "en": "ASEAN Journal of Education",
+   "issn": "2673-0766 / 2465-437X",
+   "years": "2568-2572",
+   "url": "https://so01.tci-thaijo.org/index.php/AJE"
+  },
+  {
+   "cat": "social01",
+   "name": "Asia-Pacific Journal of Science and Technology",
+   "en": "Asia-Pacific Journal of Science and Technology",
+   "issn": "2539-6293",
+   "years": "2568-2572",
+   "url": "https://so01.tci-thaijo.org/index.php/APST"
+  },
+  {
+   "cat": "social01",
+   "name": "Asian Administration and Management Review",
+   "en": "Asian Administration and Management Review",
+   "issn": "2539-6331",
+   "years": "2568-2572",
+   "url": "https://so01.tci-thaijo.org/index.php/AAMR"
+  },
+  {
+   "cat": "social01",
+   "name": "Asian Journal of Applied Economics",
+   "en": "Asian Journal of Applied Economics",
+   "issn": "2985-1610",
+   "years": "2568-2572",
+   "url": "https://so01.tci-thaijo.org/index.php/AEJ"
+  },
+  {
+   "cat": "social01",
+   "name": "Asian Political Science Review",
+   "en": "Asian Political Science Review",
+   "issn": "2351-0862",
+   "years": "2568-2572",
+   "url": "https://so01.tci-thaijo.org/index.php/APSR"
+  },
+  {
+   "cat": "social01",
+   "name": "BU Academic Review",
+   "en": "BU Academic Review",
+   "issn": "2651-0952",
+   "years": "2569-2572",
+   "url": "https://so01.tci-thaijo.org/index.php/buacademicreview"
+  },
+  {
+   "cat": "social01",
+   "name": "CMU Journal of Law and Social Sciences",
+   "en": "CMU Journal of Law and Social Sciences",
+   "issn": "2672-9245",
+   "years": "2568-2572",
+   "url": "https://so01.tci-thaijo.org/index.php/CMUJLSS"
+  },
+  {
+   "cat": "social01",
+   "name": "Chinese Journal of Social Science and Management",
+   "en": "Chinese Journal of Social Science and Management",
+   "issn": "2586-8535",
+   "years": "2568-2572",
+   "url": "https://so01.tci-thaijo.org/index.php/CJSSM"
+  },
+  {
+   "cat": "social01",
+   "name": "Communication and Media in Asia Pacific (CMAP)",
+   "en": "Communication and Media in Asia Pacific (CMAP)",
+   "issn": "2697-4428 / 2630-0621",
+   "years": "2568-2572",
+   "url": "https://so01.tci-thaijo.org/index.php/CMAP"
+  },
+  {
+   "cat": "social01",
+   "name": "Creative Business and Sustainability Journal",
+   "en": "Creative Business and Sustainability Journal",
+   "issn": "0125-6564 / 2821-9236",
+   "years": "2568-2572",
+   "url": "https://so01.tci-thaijo.org/index.php/CBSReview"
+  },
+  {
+   "cat": "social01",
+   "name": "Human Behavior, Development and Society",
+   "en": "Human Behavior, Development and Society",
+   "issn": "2651-1762",
+   "years": "2568-2572",
+   "url": "https://so01.tci-thaijo.org/index.php/hbds"
+  },
+  {
+   "cat": "social01",
+   "name": "Journal of Administration, Organization, and Development",
+   "en": "Journal of Administration, Organization, and Development",
+   "issn": "3125-9677",
+   "years": "2569-2572",
+   "url": "https://so01.tci-thaijo.org/index.php/HatyaiAcademicJournal"
+  },
+  {
+   "cat": "social01",
+   "name": "Journal of Inclusive and Innovative Education",
+   "en": "Journal of Inclusive and Innovative Education",
+   "issn": "2985-0266",
+   "years": "2568-2572",
+   "url": "https://so01.tci-thaijo.org/index.php/cmujedu"
+  },
+  {
+   "cat": "social01",
+   "name": "e-Journal of Education Studies, Burapha University",
+   "en": "e-Journal of Education Studies, Burapha University",
+   "issn": "2697-3863",
+   "years": "2568-2572",
+   "url": "https://so01.tci-thaijo.org/index.php/ejes"
+  },
+  {
+   "cat": "social01",
+   "name": "ดำรงวิชาการ",
+   "en": "Damrong Journal of The Faculty of Archaeology Silpakorn University",
+   "issn": "3027-6004 / 3027-6012",
+   "years": "2568-2572",
+   "url": "https://so01.tci-thaijo.org/index.php/damrong"
+  },
+  {
+   "cat": "social01",
+   "name": "ธรรมธารา",
+   "en": "Dhammadhara Journal of Buddhist Studies",
+   "issn": "2408-1892 / 2651-2262",
+   "years": "2568-2572",
+   "url": "https://so01.tci-thaijo.org/index.php/dhammadhara"
+  },
+  {
+   "cat": "social01",
+   "name": "พิฆเนศวร์สาร",
+   "en": "Ganesha Journal",
+   "issn": "2651-141X",
+   "years": "2568-2572",
+   "url": "https://so01.tci-thaijo.org/index.php/pikanasan"
+  },
+  {
+   "cat": "social01",
+   "name": "วารสาร มมร ล้านนาวิชาการ",
+   "en": "Academic Journal of MBU Lanna",
+   "issn": "3027-8961",
+   "years": "2569-2572",
+   "url": "https://so01.tci-thaijo.org/index.php/mbulncjournal"
+  },
+  {
+   "cat": "social01",
+   "name": "วารสารการจัดการธุรกิจ มหาวิทยาลัยบูรพา",
+   "en": "Burapha Journal of Business Management Burapha University",
+   "issn": "2730-230X",
+   "years": "2568-2572",
+   "url": "https://so01.tci-thaijo.org/index.php/BJBM"
+  },
+  {
+   "cat": "social01",
+   "name": "วารสารการพัฒนาทรัพยากรมนุษย์และองค์การ",
+   "en": "Human Resource and Organization Development Journal",
+   "issn": "1906-7321 / 2985-0746",
+   "years": "2568-2572",
+   "url": "https://so01.tci-thaijo.org/index.php/HRODJ"
+  },
+  {
+   "cat": "social01",
+   "name": "วารสารการวิจัยการบริหารการพัฒนา",
+   "en": "The Journal of Development Administration Research",
+   "issn": "2730-2075",
+   "years": "2568-2568",
+   "url": "https://so01.tci-thaijo.org/index.php/JDAR"
+  },
+  {
+   "cat": "social01",
+   "name": "วารสารนวัตกรรมสังคมและการเรียนรู้ตลอดชีวิต",
+   "en": "Journal of Social Innovation and Lifelong Learning",
+   "issn": "3027-8414",
+   "years": "2568-2572",
+   "url": "https://so01.tci-thaijo.org/index.php/FEU"
+  },
+  {
+   "cat": "social01",
+   "name": "วารสารนักบริหาร",
+   "en": "Executive Journal",
+   "issn": "2651-0960",
+   "years": "2568-2572",
+   "url": "https://so01.tci-thaijo.org/index.php/executivejournal"
+  },
+  {
+   "cat": "social01",
+   "name": "วารสารบัณฑิตศึกษา มหาวิทยาลัยราชภัฏเชียงราย",
+   "en": "Graduate School Journal Chiang Rai Rajabhat University",
+   "issn": "3027-7884",
+   "years": "2568-2572",
+   "url": "https://so01.tci-thaijo.org/index.php/crrugds_ejournal"
+  },
+  {
+   "cat": "social01",
+   "name": "วารสารมนุษยศาสตร์และสังคมศาสตร์ มหาวิทยาลัยราชภัฏพิบูลสงคราม",
+   "en": "Humanities and Social Sciences Journal of Pibulsongkram Rajabhat University",
+   "issn": "2985-0479 / 2985-0487",
+   "years": "2568-2572",
+   "url": "https://so01.tci-thaijo.org/index.php/GraduatePSRU"
+  },
+  {
+   "cat": "social01",
+   "name": "วารสารวิจัยราชภัฏกรุงเก่า สาขามนุษยศาสตร์และสังคมศาสตร์",
+   "en": "ARU Research Journal Humanities and Social Sciences",
+   "issn": "2985-0606",
+   "years": "2569-2572",
+   "url": "https://so01.tci-thaijo.org/index.php/rdi-aru"
+  },
+  {
+   "cat": "social01",
+   "name": "วารสารวิจัยเพื่อการพัฒนาเชิงพื้นที่",
+   "en": "Area Based Development Research Journal",
+   "issn": "1906-3628 / 2985-1807",
+   "years": "2568-2572",
+   "url": "https://so01.tci-thaijo.org/index.php/abcjournal"
+  },
+  {
+   "cat": "social01",
+   "name": "วารสารวิชาการ วิทยาลัยแสงธรรม",
+   "en": "Saengtham College Journal",
+   "issn": "3088-1226 / 3088-1250",
+   "years": "2569-2572",
+   "url": "https://so01.tci-thaijo.org/index.php/scj"
+  },
+  {
+   "cat": "social01",
+   "name": "วารสารศิลปกรรมศาสตร์ มหาวิทยาลัยศรีนครินทรวิโรฒ",
+   "en": "Fine Arts Journal: Srinakharinwirot University",
+   "issn": "3027-8864 / 3027-8872",
+   "years": "2568-2572",
+   "url": "https://so01.tci-thaijo.org/index.php/jfofa"
+  },
+  {
+   "cat": "social01",
+   "name": "วารสารสมาคมครูภาษาฝรั่งเศสแห่งประเทศไทยในพระราชูปถัมภ์สมเด็จพระเทพรัตนราชสุดาฯ สยามบรมราชกุมารี",
+   "en": "Bulletin De L' Association Thaïlandaise Des Professeurs de Français",
+   "issn": "0857-0604 / 2697-3847",
+   "years": "2568-2572",
+   "url": "https://so01.tci-thaijo.org/index.php/bulletinatpf"
+  },
+  {
+   "cat": "social01",
+   "name": "วารสารอิเล็กทรอนิกส์การเรียนรู้ทางไกลเชิงนวัตกรรม",
+   "en": "Electronic Journal of Open and Distance Innovative Learning (e-JODIL)",
+   "issn": "2985-1149",
+   "years": "2568-2572",
+   "url": "https://so01.tci-thaijo.org/index.php/e-jodil"
+  },
+  {
+   "cat": "social01",
+   "name": "วารสารเศรษฐศาสตร์และบริหารธุรกิจ มหาวิทยาลัยทักษิณ",
+   "en": "Economics and Business Administration Journal Thaksin University",
+   "issn": "2985-2048",
+   "years": "2568-2572",
+   "url": "https://so01.tci-thaijo.org/index.php/ecbatsu"
+  },
+  {
+   "cat": "social02",
+   "name": "Humanities, Arts and Social Sciences Studies",
+   "en": "Humanities, Arts and Social Sciences Studies",
+   "issn": "2630-0079",
+   "years": "2568-2572",
+   "url": "https://so02.tci-thaijo.org/index.php/hasss"
+  },
+  {
+   "cat": "social02",
+   "name": "International Journal of Crime, Law and Social Issues",
+   "en": "Asian Crime and Society Review",
+   "issn": "2351-0854",
+   "years": "2568-2572",
+   "url": "https://so02.tci-thaijo.org/index.php/IJCLSI"
+  },
+  {
+   "cat": "social02",
+   "name": "Journal of Business, Innovation and Sustainability (JBIS)",
+   "en": "Journal of Business, Innovation and Sustainability (JBIS)",
+   "issn": "3027-6608",
+   "years": "2568-2572",
+   "url": "https://so02.tci-thaijo.org/index.php/BECJournal"
+  },
+  {
+   "cat": "social02",
+   "name": "Journal of Global of Perspectives in Humanities and Social Sciences",
+   "en": "Journal of Global Perspectives in Humanities and Social Sciences",
+   "issn": "2985-1491",
+   "years": "2568-2572",
+   "url": "https://so02.tci-thaijo.org/index.php/JournalGradVRU"
+  },
+  {
+   "cat": "social02",
+   "name": "วารสารกระแสวัฒนธรรม",
+   "en": "Journal of Cultural Approach",
+   "issn": "1513-4458 / 2985-1831",
+   "years": "2568-2572",
+   "url": "https://so02.tci-thaijo.org/index.php/cultural_approach"
+  },
+  {
+   "cat": "social02",
+   "name": "วารสารการจัดการสิ่งแวดล้อมและความยั่งยืน",
+   "en": "JOURNAL OF ENVIRONMENTAL AND SUSTAINABLE MANAGEMENT",
+   "issn": "3056-9486",
+   "years": "2569-2572",
+   "url": "https://so02.tci-thaijo.org/index.php/JEM"
+  },
+  {
+   "cat": "social02",
+   "name": "วารสารการบัญชีและการจัดการ",
+   "en": "Journal of Accountancy and Management",
+   "issn": "1906-7933 / 2730-3276",
+   "years": "2568-2572",
+   "url": "https://so02.tci-thaijo.org/index.php/mbs"
+  },
+  {
+   "cat": "social02",
+   "name": "วารสารการวัดผลการศึกษา มหาวิทยาลัยมหาสารคาม",
+   "en": "Journal of Educational Measurement Mahasarakham University",
+   "issn": "2985-0614",
+   "years": "2569-2572",
+   "url": "https://so02.tci-thaijo.org/index.php/jemmsu"
+  },
+  {
+   "cat": "social02",
+   "name": "วารสารครุศาสตร์ จุฬาลงกรณ์มหาวิทยาลัย",
+   "en": "Journal of Education Studies, Chulalongkorn University",
+   "issn": "3057-1642",
+   "years": "2569-2572",
+   "url": "https://so02.tci-thaijo.org/index.php/EDUCU"
+  },
+  {
+   "cat": "social02",
+   "name": "วารสารญี่ปุ่นศึกษาธรรมศาสตร์",
+   "en": "Thammasat Journal of Japanese Studies",
+   "issn": "2821-9619 / 2821-9627",
+   "years": "2568-2572",
+   "url": "https://so02.tci-thaijo.org/index.php/japanese"
+  },
+  {
+   "cat": "social02",
+   "name": "วารสารนิเทศศาสตร์",
+   "en": "Journal of Communication Arts",
+   "issn": "0857-085X / 2673-0146",
+   "years": "2568-2572",
+   "url": "https://so02.tci-thaijo.org/index.php/jcomm"
+  },
+  {
+   "cat": "social02",
+   "name": "วารสารบัณฑิตวิจัย",
+   "en": "Journal of Graduate Research",
+   "issn": "2229-2756 / 2651-1401",
+   "years": "2568-2572",
+   "url": "https://so02.tci-thaijo.org/index.php/banditvijai"
+  },
+  {
+   "cat": "social02",
+   "name": "วารสารบัณฑิตศึกษา มหาวิทยาลัยราชภัฏสกลนคร",
+   "en": "Journal of Graduate School Sakon Nakhon Rajabhat University",
+   "issn": "2774-0420 / 2697-3855",
+   "years": "2568-2572",
+   "url": "https://so02.tci-thaijo.org/index.php/SNGSJ"
+  },
+  {
+   "cat": "social02",
+   "name": "วารสารบัณฑิตแสงโคมคำ",
+   "en": "Journal of SaengKhomKham Buddhist Studies",
+   "issn": "2697-5998",
+   "years": "2568-2572",
+   "url": "https://so02.tci-thaijo.org/index.php/jsbs"
+  },
+  {
+   "cat": "social02",
+   "name": "วารสารวิจัยและสาระสถาปัตยกรรม/การผังเมือง",
+   "en": "Journal of Architectural/Planning Research and Studies (JARS)",
+   "issn": "1905-2022 / 2773-8868",
+   "years": "2568-2572",
+   "url": "https://so02.tci-thaijo.org/index.php/jars"
+  },
+  {
+   "cat": "social02",
+   "name": "วารสารวิจิตรศิลป์ มหาวิทยาลัยเชียงใหม่",
+   "en": "Journal of Fine Arts, Chiang Mai University",
+   "issn": "-",
+   "years": "2568-2572",
+   "url": "https://so02.tci-thaijo.org/index.php/fineartsJournal"
+  },
+  {
+   "cat": "social02",
+   "name": "วารสารวิชาการบริหารธุรกิจ สมาคมสถาบันอุดมศึกษาเอกชนแห่งประเทศไทย",
+   "en": "Journal of Business Administration The Association of Private Higher Education Institutions of Thailand",
+   "issn": "2287-0717 / 2673-0529",
+   "years": "2569-2572",
+   "url": "https://so02.tci-thaijo.org/index.php/apheitvu"
+  },
+  {
+   "cat": "social02",
+   "name": "วารสารศิลปศาสตร์ มทร.กรุงเทพ",
+   "en": "RMUTK Journal of Liberal Arts",
+   "issn": "3027-6241 / 3027-625X",
+   "years": "2568-2572",
+   "url": "https://so02.tci-thaijo.org/index.php/larts-journal"
+  },
+  {
+   "cat": "social02",
+   "name": "วารสารศิลป์ พีระศรี",
+   "en": "Silpa Bhirasri (Journal of fine arts)",
+   "issn": "2392-5884 / 2697-6293",
+   "years": "2568-2572",
+   "url": "https://so02.tci-thaijo.org/index.php/jfa"
+  },
+  {
+   "cat": "social02",
+   "name": "วารสารศึกษาศาสตร์ มหาวิทยาลัยบูรพา",
+   "en": "Journal of Education Burapha University",
+   "issn": "2822-0730",
+   "years": "2569-2572",
+   "url": "https://so02.tci-thaijo.org/index.php/edubuu"
+  },
+  {
+   "cat": "social02",
+   "name": "วารสารศึกษาศาสตร์ มหาวิทยาลัยสงขลานครินทร์ วิทยาเขตปัตตานี",
+   "en": "Journal of Education, Prince of Songkla University, Pattani Campus",
+   "issn": "3027-7825",
+   "years": "2568-2572",
+   "url": "https://so02.tci-thaijo.org/index.php/edupsu"
+  },
+  {
+   "cat": "social02",
+   "name": "วารสารสถาปัตยกรรม การออกแบบและการก่อสร้าง",
+   "en": "Journal of Architecture, Design and Construction",
+   "issn": "2673-0332 / 2673-0340",
+   "years": "2569-2572",
+   "url": "https://so02.tci-thaijo.org/index.php/Jadc"
+  },
+  {
+   "cat": "social02",
+   "name": "วารสารสังคมศาสตร์วิจัย",
+   "en": "Journal for Social Sciences Research",
+   "issn": "3027-7604 / 2985-2374",
+   "years": "2568-2572",
+   "url": "https://so02.tci-thaijo.org/index.php/ssr"
+  },
+  {
+   "cat": "social02",
+   "name": "วารสารอักษราพิบูล",
+   "en": "Aksara Pibul Journal",
+   "issn": "3027-8651 / 3027-6144",
+   "years": "2568-2572",
+   "url": "https://so02.tci-thaijo.org/index.php/APBJ"
+  },
+  {
+   "cat": "social03",
+   "name": "International Journal of Multidisciplinary in Management and Tourism",
+   "en": "International Journal of Multidisciplinary in Management and Tourism",
+   "issn": "2730-3306",
+   "years": "2569-2572",
+   "url": "https://so03.tci-thaijo.org/index.php/ijmmt"
+  },
+  {
+   "cat": "social03",
+   "name": "Journal of Multidisciplinary in Social Sciences",
+   "en": "Journal of Multidisciplinary in Social Sciences",
+   "issn": "2672-9806 / 2673-0235",
+   "years": "2568-2572",
+   "url": "https://so03.tci-thaijo.org/index.php/sduhs"
+  },
+  {
+   "cat": "social03",
+   "name": "Journal of Politics and Governance",
+   "en": "Journal of Politics and Governance",
+   "issn": "2697-3790",
+   "years": "2568-2572",
+   "url": "https://so03.tci-thaijo.org/index.php/jopag"
+  },
+  {
+   "cat": "social03",
+   "name": "Journal of Population and Social Studies [JPSS]",
+   "en": "Journal of Population and Social Studies [JPSS]",
+   "issn": "0857-717X / 2465-4418",
+   "years": "2568-2572",
+   "url": "https://so03.tci-thaijo.org/index.php/jpss"
+  },
+  {
+   "cat": "social03",
+   "name": "Journal of Research and Curriculum Development",
+   "en": "Journal of Research and Curriculum Development",
+   "issn": "3057-174X",
+   "years": "2569-2572",
+   "url": "https://so03.tci-thaijo.org/index.php/jrcd"
+  },
+  {
+   "cat": "social03",
+   "name": "RMUTT Global Business and Economics Review",
+   "en": "RMUTT Global Business and Economics Review",
+   "issn": "1905-8446",
+   "years": "2568-2572",
+   "url": "https://so03.tci-thaijo.org/index.php/RMUTT-Gber"
+  },
+  {
+   "cat": "social03",
+   "name": "Trends of Humanities and Social Sciences Research",
+   "en": "Trends of Humanities and Social Sciences Research",
+   "issn": "2286-9395 / 2697-441X",
+   "years": "2569-2572",
+   "url": "https://so03.tci-thaijo.org/index.php/Humanties-up"
+  },
+  {
+   "cat": "social03",
+   "name": "มนุษยศาสตร์สาร มหาวิทยาลัยเชียงใหม่",
+   "en": "Chiang Mai University Journal of Humanities",
+   "issn": "2985-279X",
+   "years": "2569-2572",
+   "url": "https://so03.tci-thaijo.org/index.php/JHUMANS"
+  },
+  {
+   "cat": "social03",
+   "name": "วารสารการบริหารการปกครองและนวัตกรรมท้องถิ่น",
+   "en": "Journal of Local Governance and Innovation",
+   "issn": "3027-8120 / 2673-0405",
+   "years": "2568-2572",
+   "url": "https://so03.tci-thaijo.org/index.php/JLGISRRU"
+  },
+  {
+   "cat": "social03",
+   "name": "วารสารจิตวิทยาคลินิกไทย (Online)",
+   "en": "Thai Journal of Clinical Psychology (Online)",
+   "issn": "2774-1087",
+   "years": "2568-2572",
+   "url": "https://so03.tci-thaijo.org/index.php/tci-thaijclinicpsy"
+  },
+  {
+   "cat": "social03",
+   "name": "วารสารนวัตกรรมการศึกษาและการวิจัย",
+   "en": "Journal of Educational Innovation and Research",
+   "issn": "3027-6446",
+   "years": "2568-2572",
+   "url": "https://so03.tci-thaijo.org/index.php/jeir"
+  },
+  {
+   "cat": "social03",
+   "name": "วารสารบริหารศาสตร์ มหาวิทยาลัยอุบลราชธานี",
+   "en": "Journal of Management Science, Ubon Ratchathani University",
+   "issn": "2286-6809 / 2651-1819",
+   "years": "2568-2572",
+   "url": "https://so03.tci-thaijo.org/index.php/jms_ubu"
+  },
+  {
+   "cat": "social03",
+   "name": "วารสารมนุษยศาสตร์ มหาวิทยาลัยนเรศวร",
+   "en": "Journal of Humanities Naresuan University",
+   "issn": "3027-6101 / 2985-2544",
+   "years": "2568-2572",
+   "url": "https://so03.tci-thaijo.org/index.php/jhnu"
+  },
+  {
+   "cat": "social03",
+   "name": "วารสารมนุษยศาสตร์และสังคมศาสตร์ มหาวิทยาลัยมหาสารคาม",
+   "en": "Journal of Humanities and Social Sciences Mahasarakham University",
+   "issn": "2672-9733",
+   "years": "2568-2572",
+   "url": "https://so03.tci-thaijo.org/index.php/humsujournal"
+  },
+  {
+   "cat": "social03",
+   "name": "วารสารมนุษยศาสตร์และสังคมศาสตร์ มหาวิทยาลัยราชภัฏสุราษฎร์ธานี",
+   "en": "Journal of Humanities and Social Sciences Suratthani Rajabhat University",
+   "issn": "2697-5971 / 2672-9237",
+   "years": "2568-2572",
+   "url": "https://so03.tci-thaijo.org/index.php/jhsc"
+  },
+  {
+   "cat": "social03",
+   "name": "วารสารมนุษยสังคมศิลปาสาร",
+   "en": "Journal of Humanities, Social Sciences, and Arts",
+   "issn": "3056-9265 / 3056-9265",
+   "years": "2568-2572",
+   "url": "https://so03.tci-thaijo.org/index.php/hsa"
+  },
+  {
+   "cat": "social03",
+   "name": "วารสารมหาจุฬานาครทรรศน์",
+   "en": "Journal of MCU Nakhondhat",
+   "issn": "3027-8597",
+   "years": "2568-2572",
+   "url": "https://so03.tci-thaijo.org/index.php/JMND"
+  },
+  {
+   "cat": "social03",
+   "name": "วารสารวิชาการสังคมศาสตร์เครือข่ายวิจัยประชาชื่น",
+   "en": "Social Science Journal of Prachachuen Research Network",
+   "issn": "3088-2087",
+   "years": "2569-2572",
+   "url": "https://so03.tci-thaijo.org/index.php/prn"
+  },
+  {
+   "cat": "social03",
+   "name": "วารสารวิทยาการจัดการ มหาวิทยาลัยราชภัฏสุราษฎร์ธานี",
+   "en": "Journal of Management Sciences Suratthani Rajabhat University",
+   "issn": "2730-1923",
+   "years": "2569-2572",
+   "url": "https://so03.tci-thaijo.org/index.php/msj"
+  },
+  {
+   "cat": "social03",
+   "name": "วารสารวิทยาการจัดการ มหาวิทยาลัยราชภัฏเชียงราย",
+   "en": "Journal of Management Science Chiangrai Rajabhat University",
+   "issn": "1906-2397 / 2697-4223",
+   "years": "2568-2572",
+   "url": "https://so03.tci-thaijo.org/index.php/jmscrru"
+  },
+  {
+   "cat": "social03",
+   "name": "วารสารวิทยาการจัดการ มหาวิทยาลัยสงขลานครินทร์",
+   "en": "Songklanakarin Journal of Management Sciences",
+   "issn": "2730-3462",
+   "years": "2568-2572",
+   "url": "https://so03.tci-thaijo.org/index.php/jms_psu"
+  },
+  {
+   "cat": "social03",
+   "name": "วารสารวิทยาการจัดการมหาวิทยาลัยราชภัฏพิบูลสงคราม",
+   "en": "Journal of Management Science Pibulsongkram Rajabhat University",
+   "issn": "2985-2285 / 2985-2293",
+   "years": "2568-2572",
+   "url": "https://so03.tci-thaijo.org/index.php/jmspsru"
+  },
+  {
+   "cat": "social03",
+   "name": "วารสารวิเทศศึกษา มหาวิทยาลัยสงขลานครินทร์",
+   "en": "Journal of International Studies, Prince of Songkla University",
+   "issn": "2730-4167",
+   "years": "2569-2572",
+   "url": "https://so03.tci-thaijo.org/index.php/jis"
+  },
+  {
+   "cat": "social03",
+   "name": "วารสารศิลปศาสตร์ มหาวิทยาลัยธรรมศาสตร์",
+   "en": "Journal of Liberal Arts Thammasat University",
+   "issn": "1513-9131 / 2672-9814",
+   "years": "2568-2572",
+   "url": "https://so03.tci-thaijo.org/index.php/liberalarts"
+  },
+  {
+   "cat": "social03",
+   "name": "วารสารศิลปศาสตร์ มหาวิทยาลัยสงขลานครินทร์",
+   "en": "Journal of Liberal Arts Prince of Songkla University",
+   "issn": "1906-7208 / 2651-1126",
+   "years": "2569-2572",
+   "url": "https://so03.tci-thaijo.org/index.php/journal-la"
+  },
+  {
+   "cat": "social03",
+   "name": "วารสารศิลปศาสตร์ มหาวิทยาลัยอุบลราชธานี",
+   "en": "Journal of Liberal Arts, Ubon Ratchathani University",
+   "issn": "3057-1499",
+   "years": "2569-2572",
+   "url": "https://so03.tci-thaijo.org/index.php/jla_ubu"
+  },
+  {
+   "cat": "social03",
+   "name": "วารสารศิลปศาสตร์ มหาวิทยาลัยแม่โจ้",
+   "en": "Journal of Liberal Arts, Maejo University",
+   "issn": "-",
+   "years": "2568-2572",
+   "url": "https://so03.tci-thaijo.org/index.php/liberalartsjournal"
+  },
+  {
+   "cat": "social03",
+   "name": "วารสารศิลปศาสตร์ราชมงคลสุวรรณภูมิ",
+   "en": "Journal of Liberal Art of Rajamangala University of Technology Suvarnabhumi",
+   "issn": "2730-1982",
+   "years": "2568-2572",
+   "url": "https://so03.tci-thaijo.org/index.php/art"
+  },
+  {
+   "cat": "social03",
+   "name": "วารสารสถาบันราชสุดาเพื่อการวิจัยและพัฒนาคนพิการ",
+   "en": "Journal Of Ratchasuda Institute for Research and Development of Persons With Disabilities",
+   "issn": "3027-6705",
+   "years": "2568-2572",
+   "url": "https://so03.tci-thaijo.org/index.php/RSjournal"
+  },
+  {
+   "cat": "social03",
+   "name": "วารสารสังคมลุ่มน้ำโขง",
+   "en": "Journal of Mekong Societies",
+   "issn": "1686-6541 / 2697-6056",
+   "years": "2568-2572",
+   "url": "https://so03.tci-thaijo.org/index.php/mekongjournal"
+  },
+  {
+   "cat": "social03",
+   "name": "วารสารสันติศึกษาปริทรรศน์ มจร",
+   "en": "Journal of MCU Peace Studies",
+   "issn": "2287-0962 / 2985-1556",
+   "years": "2568-2572",
+   "url": "https://so03.tci-thaijo.org/index.php/journal-peace"
+  },
+  {
+   "cat": "social03",
+   "name": "วารสารอิสลามศึกษา มหาวิทยาลัยสงขลานครินทร์",
+   "en": "Journal of Islamic Studies, Prince of Songkla University",
+   "issn": "2773-9848 / 2697-3979",
+   "years": "2569-2572",
+   "url": "https://so03.tci-thaijo.org/index.php/JOIS"
+  },
+  {
+   "cat": "social03",
+   "name": "วิทยาการจัดการวไลยอลงกรณ์ปริทัศน์",
+   "en": "MANAGEMENT SCIENCES VALAYA ALONGKORN REVIEW",
+   "issn": "2730-1540 / 2730-1559",
+   "years": "2569-2572",
+   "url": "https://so03.tci-thaijo.org/index.php/MSVAR"
+  },
+  {
+   "cat": "social03",
+   "name": "สหวิทยาการและความยั่งยืนปริทัศน์ไทย",
+   "en": "Thai Interdisciplinary and Sustainability Review",
+   "issn": "2286-7252",
+   "years": "2568-2572",
+   "url": "https://so03.tci-thaijo.org/index.php/JIRGS"
+  },
+  {
+   "cat": "social04",
+   "name": "Asian Creative Architecture, Art and Design",
+   "en": "Asian Creative Architecture, Art and Design",
+   "issn": "3027-8201",
+   "years": "2568-2572",
+   "url": "https://so04.tci-thaijo.org/index.php/archkmitl"
+  },
+  {
+   "cat": "social04",
+   "name": "Journal of Information and Learning",
+   "en": "Journal of Information and Learning",
+   "issn": "2730-2202",
+   "years": "2568-2572",
+   "url": "https://so04.tci-thaijo.org/index.php/jil"
+  },
+  {
+   "cat": "social04",
+   "name": "Journal of Studies in the English Language",
+   "en": "Journal of Studies in the English Language",
+   "issn": "2672-989X",
+   "years": "2568-2572",
+   "url": "https://so04.tci-thaijo.org/index.php/jsel"
+  },
+  {
+   "cat": "social04",
+   "name": "Journal of Urban Culture Research",
+   "en": "Journal of Urban Culture Research",
+   "issn": "2228-8279 / 2408-1213",
+   "years": "2568-2572",
+   "url": "https://so04.tci-thaijo.org/index.php/JUCR"
+  },
+  {
+   "cat": "social04",
+   "name": "Kasetsart Journal of Social Sciences",
+   "en": "Kasetsart Journal of Social Sciences",
+   "issn": "2452-3151 / 2452-3151",
+   "years": "2568-2572",
+   "url": "https://so04.tci-thaijo.org/index.php/kjss"
+  },
+  {
+   "cat": "social04",
+   "name": "LEARN Journal: Language Education and Acquisition Research Network",
+   "en": "LEARN Journal: Language Education and Acquisition Research Network",
+   "issn": "2630-0672 / 2672-9431",
+   "years": "2568-2572",
+   "url": "https://so04.tci-thaijo.org/index.php/LEARN"
+  },
+  {
+   "cat": "social04",
+   "name": "Mahidol Music Journal",
+   "en": "Mahidol Music Journal",
+   "issn": "2586-9973 / 2774-132X",
+   "years": "2568-2572",
+   "url": "https://so04.tci-thaijo.org/index.php/mmj"
+  },
+  {
+   "cat": "social04",
+   "name": "Maritime Technology and Research",
+   "en": "Maritime Technology and Research",
+   "issn": "2651-205X",
+   "years": "2568-2572",
+   "url": "https://so04.tci-thaijo.org/index.php/MTR"
+  },
+  {
+   "cat": "social04",
+   "name": "Natural History Bulletin of the Siam Society",
+   "en": "Natural History Bulletin of the Siam Society",
+   "issn": "-",
+   "years": "2568-2572",
+   "url": "https://so04.tci-thaijo.org/index.php/nhbss"
+  },
+  {
+   "cat": "social04",
+   "name": "ภาษาและภาษาศาสตร์",
+   "en": "Language and Linguistics",
+   "issn": "0857-1406 / 2672-9881",
+   "years": "2568-2572",
+   "url": "https://so04.tci-thaijo.org/index.php/joling"
+  },
+  {
+   "cat": "social04",
+   "name": "มังรายสาร วารสารมนุษยศาสตร์และสังคมศาสตร์",
+   "en": "MANGRAI SAAN Journal of Humanities and Social Sciences",
+   "issn": "2672-9113 / 2673-0170",
+   "years": "2568-2572",
+   "url": "https://so04.tci-thaijo.org/index.php/mrsj"
+  },
+  {
+   "cat": "social04",
+   "name": "วารสารการบริการและการท่องเที่ยวไทย",
+   "en": "Journal of Thai Hospitality and Tourism",
+   "issn": "1905-6303 / 2985-184X",
+   "years": "2568-2572",
+   "url": "https://so04.tci-thaijo.org/index.php/tourismtaat"
+  },
+  {
+   "cat": "social04",
+   "name": "วารสารการวิจัยกาสะลองคำ มหาวิทยาลัยราชภัฏเชียงราย",
+   "en": "KASALONGKHAM RESEARCH JOURNAL, Chiang Rai Rajabhat University",
+   "issn": "1906-3016 / 2697-5017",
+   "years": "2568-2572",
+   "url": "https://so04.tci-thaijo.org/index.php/ksk"
+  },
+  {
+   "cat": "social04",
+   "name": "วารสารนาคบุตรปริทรรศน์",
+   "en": "Nakkhabut Paritat Journal",
+   "issn": "3027-7779",
+   "years": "2569-2572",
+   "url": "https://so04.tci-thaijo.org/index.php/nakboot"
+  },
+  {
+   "cat": "social04",
+   "name": "วารสารนิติศาสตร์ มหาวิทยาลัยนเรศวร",
+   "en": "Naresuan University Law Journal",
+   "issn": "2985-2064 / 2985-2072",
+   "years": "2568-2572",
+   "url": "https://so04.tci-thaijo.org/index.php/lawnujournal"
+  },
+  {
+   "cat": "social04",
+   "name": "วารสารบริหารธุรกิจและการบัญชี",
+   "en": "KKBS Journal of Business Administration and Accountancy",
+   "issn": "2539-6110 / 2651-2211",
+   "years": "2568-2572",
+   "url": "https://so04.tci-thaijo.org/index.php/kkbsjournal"
+  },
+  {
+   "cat": "social04",
+   "name": "วารสารมนุษยศาสตร์วิชาการ",
+   "en": "Journal of Studies in the Field of Humanities",
+   "issn": "2985-0568",
+   "years": "2568-2572",
+   "url": "https://so04.tci-thaijo.org/index.php/abc"
+  },
+  {
+   "cat": "social04",
+   "name": "วารสารมหาวิทยาลัยราชภัฏยะลา",
+   "en": "Journal of Yala Rajabhat University",
+   "issn": "2985-1424",
+   "years": "2568-2572",
+   "url": "https://so04.tci-thaijo.org/index.php/yru_human"
+  },
+  {
+   "cat": "social04",
+   "name": "วารสารมานุษยวิทยาเชิงพุทธ",
+   "en": "Journal of Buddhist Anthropology",
+   "issn": "2985-086X",
+   "years": "2568-2572",
+   "url": "https://so04.tci-thaijo.org/index.php/JSBA"
+  },
+  {
+   "cat": "social04",
+   "name": "วารสารวิชาการ วิจัย และนวัตกรรม มสธ. (มนุษยศาสตร์และสังคมศาสตร์)",
+   "en": "STOU Academic Journal of Research and Innovation (Humanities and Social Science)",
+   "issn": "3057-1626",
+   "years": "2569-2572",
+   "url": "https://so04.tci-thaijo.org/index.php/InnovationStou"
+  },
+  {
+   "cat": "social04",
+   "name": "วารสารวิทยาศาสตร์และวิทยาศาสตร์ศึกษา (JSSE)",
+   "en": "Journal of Science and Science Education (JSSE)",
+   "issn": "2586-9256 / 2697-410X",
+   "years": "2569-2572",
+   "url": "https://so04.tci-thaijo.org/index.php/JSSE"
+  },
+  {
+   "cat": "social04",
+   "name": "วารสารศรีนครินทรวิโรฒวิจัยและพัฒนา สาขามนุษยศาสตร์และสังคมศาสตร์",
+   "en": "Srinakharinwirot Research and Development Journal of Humanities and Social Sciences",
+   "issn": "3027-6039",
+   "years": "2568-2572",
+   "url": "https://so04.tci-thaijo.org/index.php/swurd"
+  },
+  {
+   "cat": "social04",
+   "name": "วารสารสถาบันวิชาการป้องกันประเทศ",
+   "en": "National Defence Studies Institute Journal",
+   "issn": "1906-7836 / 2651-1525",
+   "years": "2569-2572",
+   "url": "https://so04.tci-thaijo.org/index.php/ndsijournal"
+  },
+  {
+   "cat": "social04",
+   "name": "วารสารสหวิทยาการมนุษยศาสตร์และสังคมศาสตร์",
+   "en": "Journal of Multidisciplinary in Humanities and Social Sciences",
+   "issn": "2697-6471",
+   "years": "2568-2572",
+   "url": "https://so04.tci-thaijo.org/index.php/jmhs1_s"
+  },
+  {
+   "cat": "social04",
+   "name": "วารสารสังคมศาสตร์ มหาวิทยาลัยนเรศวร",
+   "en": "Journal of Social Sciences Naresuan University",
+   "issn": "2985-2811 / 2985-282X",
+   "years": "2568-2572",
+   "url": "https://so04.tci-thaijo.org/index.php/jssnu"
+  },
+  {
+   "cat": "social04",
+   "name": "วารสารเกษตรศาสตร์ธุรกิจประยุกต์",
+   "en": "Kasetsart Applied Business Journal",
+   "issn": "2985-2277",
+   "years": "2568-2572",
+   "url": "https://so04.tci-thaijo.org/index.php/KAB"
+  },
+  {
+   "cat": "social04",
+   "name": "วารสารเกษมบัณฑิต",
+   "en": "KASEM BUNDIT JOURNAL",
+   "issn": "3027-6713 / 2672-9954",
+   "years": "2569-2572",
+   "url": "https://so04.tci-thaijo.org/index.php/jkbu"
+  },
+  {
+   "cat": "social04",
+   "name": "วารสารเครือข่ายญี่ปุ่นศึกษา",
+   "en": "jsn Journal",
+   "issn": "2229-1997 / 2586-937X",
+   "years": "2568-2572",
+   "url": "https://so04.tci-thaijo.org/index.php/jsn"
+  },
+  {
+   "cat": "social04",
+   "name": "วารสารเทคโนโลยีภาคใต้",
+   "en": "JOURNAL OF SOUTHERN TECHNOLOGY",
+   "issn": "1906-0807 / 2985-0045",
+   "years": "2568-2572",
+   "url": "https://so04.tci-thaijo.org/index.php/journal_sct"
+  },
+  {
+   "cat": "social04",
+   "name": "วารสารเพื่อการพัฒนาการท่องเที่ยวสู่ความยั่งยืน",
+   "en": "Journal of Sustainable Tourism Development",
+   "issn": "2730-2911 / 2730-3322",
+   "years": "2568-2572",
+   "url": "https://so04.tci-thaijo.org/index.php/JSTD"
+  },
+  {
+   "cat": "social04",
+   "name": "วารสารไทยศึกษา",
+   "en": "Journal of Thai Studies",
+   "issn": "1686-7459 / 2822-0668",
+   "years": "2568-2572",
+   "url": "https://so04.tci-thaijo.org/index.php/TSDJ"
+  },
+  {
+   "cat": "social04",
+   "name": "หน้าจั่ว ว่าด้วยประวัติศาสตร์สถาปัตยกรรมและสถาปัตยกรรมไทย",
+   "en": "NAJUA: History of Architecture and Thai Architecture",
+   "issn": "1686-1841 / 2697-3901",
+   "years": "2568-2572",
+   "url": "https://so04.tci-thaijo.org/index.php/NAJUA"
+  },
+  {
+   "cat": "social04",
+   "name": "โขง-สาละวิน",
+   "en": "Mekong-Salween Civilization Studies Journal",
+   "issn": "3027-6284",
+   "years": "2568-2572",
+   "url": "https://so04.tci-thaijo.org/index.php/jnuks"
+  },
+  {
+   "cat": "social05",
+   "name": "Community and Social Development Journal",
+   "en": "Community and Social Development Journal",
+   "issn": "3027-7485 / 3027-7493",
+   "years": "2568-2572",
+   "url": "https://so05.tci-thaijo.org/index.php/cmruresearch"
+  },
+  {
+   "cat": "social05",
+   "name": "Connexion: Journal of Humanities and Social Sciences",
+   "en": "Connexion: Journal of Humanities and Social Sciences",
+   "issn": "2821-9651",
+   "years": "2568-2572",
+   "url": "https://so05.tci-thaijo.org/index.php/MFUconnexion"
+  },
+  {
+   "cat": "social05",
+   "name": "Journal of Social Sciences and Humanities Research in Asia",
+   "en": "Journal of Social Sciences and Humanities Research in Asia",
+   "issn": "2774-1044 / 2822-0986",
+   "years": "2568-2572",
+   "url": "https://so05.tci-thaijo.org/index.php/psujssh"
+  },
+  {
+   "cat": "social05",
+   "name": "PSAKU International Journal of Interdisciplinary Research",
+   "en": "Asian Interdisciplinary and Sustainability Review",
+   "issn": "2730-3632",
+   "years": "2568-2572",
+   "url": "https://so05.tci-thaijo.org/index.php/PSAKUIJIR"
+  },
+  {
+   "cat": "social05",
+   "name": "Research and Development Journal Suan Sunandha Rajabhat University",
+   "en": "Research and Development Journal Suan Sunandha Rajabhat University",
+   "issn": "2697-634X",
+   "years": "2569-2572",
+   "url": "https://so05.tci-thaijo.org/index.php/irdssru"
+  },
+  {
+   "cat": "social05",
+   "name": "SOUTHEAST ASIAN JOURNAL OF ECONOMICS",
+   "en": "SOUTHEAST ASIAN JOURNAL OF ECONOMICS",
+   "issn": "2286-8984 / 2465-5120",
+   "years": "2568-2572",
+   "url": "https://so05.tci-thaijo.org/index.php/saje"
+  },
+  {
+   "cat": "social05",
+   "name": "Silpakorn University e-Journal (Social Sciences, Humanities, and Arts)",
+   "en": "Silpakorn University e-Journal (Social Sciences, Humanities, and Arts)",
+   "issn": "2985-2536",
+   "years": "2568-2572",
+   "url": "https://so05.tci-thaijo.org/index.php/sujthai"
+  },
+  {
+   "cat": "social05",
+   "name": "Thailand and The World Economy",
+   "en": "Thailand and The World Economy",
+   "issn": "2630-0931 / 2651-0529",
+   "years": "2568-2572",
+   "url": "https://so05.tci-thaijo.org/index.php/TER"
+  },
+  {
+   "cat": "social05",
+   "name": "rEFLections",
+   "en": "rEFLections",
+   "issn": "1513-5934 / 2651-1479",
+   "years": "2568-2572",
+   "url": "https://so05.tci-thaijo.org/index.php/reflections"
+  },
+  {
+   "cat": "social05",
+   "name": "วารสาร มจร กาญจนปริทรรศน์",
+   "en": "Journal of MCU Kanchana Review",
+   "issn": "3027-6802",
+   "years": "2569-2572",
+   "url": "https://so05.tci-thaijo.org/index.php/Kanchana-editor"
+  },
+  {
+   "cat": "social05",
+   "name": "วารสารดุษฎีบัณฑิตทางสังคมศาสตร์",
+   "en": "Ph.D. in Social Sciences Journal",
+   "issn": "2985-0029 / 2985-0037",
+   "years": "2568-2572",
+   "url": "https://so05.tci-thaijo.org/index.php/phdssj"
+  },
+  {
+   "cat": "social05",
+   "name": "วารสารธรรมศาสตร์",
+   "en": "Thammasat Journal",
+   "issn": "3027-6195",
+   "years": "2568-2572",
+   "url": "https://so05.tci-thaijo.org/index.php/tujo"
+  },
+  {
+   "cat": "social05",
+   "name": "วารสารนิติศาสตร์ มหาวิทยาลัยธรรมศาสตร์",
+   "en": "Thammasat Law Journal",
+   "issn": "2985-2633",
+   "years": "2568-2572",
+   "url": "https://so05.tci-thaijo.org/index.php/tulawjournal"
+  },
+  {
+   "cat": "social05",
+   "name": "วารสารบริหารธุรกิจและศิลปศาสตร์ ราชมงคลล้านนา",
+   "en": "RMUTL Journal of Business Administration and Liberal Arts",
+   "issn": "3027-6470 / 3027-6543",
+   "years": "2569-2572",
+   "url": "https://so05.tci-thaijo.org/index.php/balajhss"
+  },
+  {
+   "cat": "social05",
+   "name": "วารสารประวัติศาสตร์ ธรรมศาสตร์",
+   "en": "Thammasat Journal of History",
+   "issn": "2408-0829 / 2672-9903",
+   "years": "2568-2572",
+   "url": "https://so05.tci-thaijo.org/index.php/thammasat_history"
+  },
+  {
+   "cat": "social05",
+   "name": "วารสารปัญญาภิวัฒน์",
+   "en": "Panyapiwat Journal",
+   "issn": "3057-1278",
+   "years": "2569-2572",
+   "url": "https://so05.tci-thaijo.org/index.php/pimjournal"
+  },
+  {
+   "cat": "social05",
+   "name": "วารสารปาริชาต",
+   "en": "Parichart Journal",
+   "issn": "2985-1238",
+   "years": "2568-2572",
+   "url": "https://so05.tci-thaijo.org/index.php/parichartjournal"
+  },
+  {
+   "cat": "social05",
+   "name": "วารสารพัฒนศาสตร์ วิทยาลัยพัฒนศาสตร์ ป๋วย อึ๊งภากรณ์ มหาวิทยาลัยธรรมศาสตร์",
+   "en": "PSDS Journal of Development Studies, Puey Ungphakorn School of Development Studies, Thammasat University",
+   "issn": "2774-0935",
+   "years": "2569-2572",
+   "url": "https://so05.tci-thaijo.org/index.php/gvc-tu"
+  },
+  {
+   "cat": "social05",
+   "name": "วารสารรัฐประศาสนศาสตร์",
+   "en": "Journal of Public Administration, Public Affairs, and Management",
+   "issn": "2985-0754 / 2985-0762",
+   "years": "2568-2572",
+   "url": "https://so05.tci-thaijo.org/index.php/pajournal"
+  },
+  {
+   "cat": "social05",
+   "name": "วารสารรัฐศาสตร์และรัฐประศาสนศาสตร์",
+   "en": "Political Science and Public Administration Journal",
+   "issn": "2985-2269",
+   "years": "2568-2572",
+   "url": "https://so05.tci-thaijo.org/index.php/polscicmujournal"
+  },
+  {
+   "cat": "social05",
+   "name": "วารสารราชพฤกษ์",
+   "en": "Ratchaphruek Journal",
+   "issn": "3027-7663",
+   "years": "2568-2572",
+   "url": "https://so05.tci-thaijo.org/index.php/Ratchaphruekjournal"
+  },
+  {
+   "cat": "social05",
+   "name": "วารสารราชภัฏสุราษฎร์ธานี",
+   "en": "Suratthani Rajabhat Journal",
+   "issn": "2985-2978",
+   "years": "2568-2572",
+   "url": "https://so05.tci-thaijo.org/index.php/srj"
+  },
+  {
+   "cat": "social05",
+   "name": "วารสารวิจัยและพัฒนา มหาวิทยาลัยราชภัฏเลย",
+   "en": "Research and Development Journal, Loei Rajabhat University",
+   "issn": "2774-1109",
+   "years": "2568-2572",
+   "url": "https://so05.tci-thaijo.org/index.php/researchjournal-lru"
+  },
+  {
+   "cat": "social05",
+   "name": "วารสารวิชาการ มทร.สุวรรณภูมิ ฉบับมนุษยศาสตร์และสังคมศาสตร์",
+   "en": "RMUTSB ACADEMIC JOURNAL (HUMANITIES AND SOCIAL SCIENCES)",
+   "issn": "2651-1940",
+   "years": "2568-2572",
+   "url": "https://so05.tci-thaijo.org/index.php/rmutsb-hs"
+  },
+  {
+   "cat": "social05",
+   "name": "วารสารวิชาการวิทยาลัยบริหารศาสตร์",
+   "en": "School of Administrative Studies Academic Journal",
+   "issn": "3027-6128",
+   "years": "2568-2572",
+   "url": "https://so05.tci-thaijo.org/index.php/SASAJ"
+  },
+  {
+   "cat": "social05",
+   "name": "วารสารวิศวกรรมสิ่งแวดล้อมไทย",
+   "en": "Thai Environmental Engineering Journal",
+   "issn": "1686-2961 / 2673-0359",
+   "years": "2568-2572",
+   "url": "https://so05.tci-thaijo.org/index.php/teej"
+  },
+  {
+   "cat": "social05",
+   "name": "วารสารศิลปกรรมศาสตร์วิชาการ วิจัย และงานสร้างสรรค์",
+   "en": "Journal of fine arts research and applied arts",
+   "issn": "2822-0048",
+   "years": "2568-2572",
+   "url": "https://so05.tci-thaijo.org/index.php/arts"
+  },
+  {
+   "cat": "social05",
+   "name": "วารสารศิลปากรศึกษาศาสตร์วิจัย",
+   "en": "Silpakorn Educational Research Journal",
+   "issn": "2672-9199",
+   "years": "2568-2572",
+   "url": "https://so05.tci-thaijo.org/index.php/suedureasearchjournal"
+  },
+  {
+   "cat": "social05",
+   "name": "วารสารศึกษาศาสตร์ มสธ.",
+   "en": "STOU Education Journal",
+   "issn": "3057-1294",
+   "years": "2569-2572",
+   "url": "https://so05.tci-thaijo.org/index.php/edjour_stou"
+  },
+  {
+   "cat": "social05",
+   "name": "วารสารสังคมศาสตร์ มหาวิทยาลัยเทคโนโลยีราชมงคลตะวันออก",
+   "en": "Rajamangala University of Technology Tawan-ok Social Science Journal",
+   "issn": "3027-835X",
+   "years": "2568-2572",
+   "url": "https://so05.tci-thaijo.org/index.php/SocialJournal2rmutto"
+  },
+  {
+   "cat": "social05",
+   "name": "วารสารสุทธิปริทัศน์",
+   "en": "SUTHIPARITHAT JOURNAL",
+   "issn": "2730-2709 / 2730-2717",
+   "years": "2569-2572",
+   "url": "https://so05.tci-thaijo.org/index.php/DPUSuthiparithatJournal"
+  },
+  {
+   "cat": "social05",
+   "name": "วารสารเทคโนโลยีสุรนารี",
+   "en": "Suranaree Journal of Social Science",
+   "issn": "1905-9329 / 2651-088X",
+   "years": "2568-2572",
+   "url": "https://so05.tci-thaijo.org/index.php/sjss"
+  },
+  {
+   "cat": "social05",
+   "name": "สาระศาสตร์: วารสารสถาปัตยกรรมและการออกแบบ",
+   "en": "Sarasatr: Journal of Architecture and Design",
+   "issn": "3027-8600",
+   "years": "2568-2572",
+   "url": "https://so05.tci-thaijo.org/index.php/sarasatr"
+  },
+  {
+   "cat": "social05",
+   "name": "สิกขา วารสารศึกษาศาสตร์",
+   "en": "SIKKHA Journal of Education",
+   "issn": "2408-1361 / 2985-2722",
+   "years": "2569-2572",
+   "url": "https://so05.tci-thaijo.org/index.php/sikkha"
+  },
+  {
+   "cat": "social06",
+   "name": "Asia Social Issues",
+   "en": "Asia Social Issues",
+   "issn": "2774-0315",
+   "years": "2568-2572",
+   "url": "https://so06.tci-thaijo.org/index.php/asi"
+  },
+  {
+   "cat": "social06",
+   "name": "Asian Journal of Arts and Culture",
+   "en": "Asian Journal of Arts and Culture",
+   "issn": "2773-9953",
+   "years": "2568-2572",
+   "url": "https://so06.tci-thaijo.org/index.php/cjwu"
+  },
+  {
+   "cat": "social06",
+   "name": "The Journal of Behavioral Science",
+   "en": "The Journal of Behavioral Science",
+   "issn": "1906-4675 / 2651-2246",
+   "years": "2568-2572",
+   "url": "https://so06.tci-thaijo.org/index.php/IJBS"
+  },
+  {
+   "cat": "social06",
+   "name": "The Journal of the Siam Society",
+   "en": "The Journal of the Siam Society",
+   "issn": "0304-226X / 2651-1851",
+   "years": "2568-2572",
+   "url": "https://so06.tci-thaijo.org/index.php/pub_jss"
+  },
+  {
+   "cat": "social06",
+   "name": "Thoughts",
+   "en": "Thoughts",
+   "issn": "1513-1025 / 2586-906X",
+   "years": "2568-2572",
+   "url": "https://so06.tci-thaijo.org/index.php/thoughts"
+  },
+  {
+   "cat": "social06",
+   "name": "ปัญญา",
+   "en": "Panya",
+   "issn": "2697-4940",
+   "years": "2568-2572",
+   "url": "https://so06.tci-thaijo.org/index.php/panya-thjo"
+  },
+  {
+   "cat": "social06",
+   "name": "วรรณวิทัศน์",
+   "en": "VANNAVIDAS",
+   "issn": "1513-9956 / 2672-9946",
+   "years": "2568-2572",
+   "url": "https://so06.tci-thaijo.org/index.php/VANNAVIDAS"
+  },
+  {
+   "cat": "social06",
+   "name": "วารสารการจัดการและการพัฒนา มหาวิทยาลัยราชภัฏอุบลราชธานี ( Journal of Management and Development Ubon Ratchathani Rajabhat University)",
+   "en": "Journal of Management and Development Ubon Ratchathani Rajabhat University",
+   "issn": "2985-0460",
+   "years": "2568-2572",
+   "url": "https://so06.tci-thaijo.org/index.php/JMDUBRU"
+  },
+  {
+   "cat": "social06",
+   "name": "วารสารการศึกษาและนวัตกรรมการเรียนรู้",
+   "en": "Journal of Education and Innovative Learning",
+   "issn": "3027-6187",
+   "years": "2568-2572",
+   "url": "https://so06.tci-thaijo.org/index.php/jeil"
+  },
+  {
+   "cat": "social06",
+   "name": "วารสารดนตรีรังสิต",
+   "en": "Rangsit Music Journal",
+   "issn": "3027-7094",
+   "years": "2568-2572",
+   "url": "https://so06.tci-thaijo.org/index.php/rmj"
+  },
+  {
+   "cat": "social06",
+   "name": "วารสารนิเทศศาสตรปริทัศน์",
+   "en": "Journal of Communication Arts Review",
+   "issn": "3027-8198",
+   "years": "2568-2572",
+   "url": "https://so06.tci-thaijo.org/index.php/jca"
+  },
+  {
+   "cat": "social06",
+   "name": "วารสารบริหารธุรกิจและภาษา",
+   "en": "Journal of Business Administration and Languages (JBAL)",
+   "issn": "2774-0609",
+   "years": "2568-2572",
+   "url": "https://so06.tci-thaijo.org/index.php/TNIJournalBA"
+  },
+  {
+   "cat": "social06",
+   "name": "วารสารวิจยวิชาการ",
+   "en": "The Journal of Research and Academics",
+   "issn": "2985-0053",
+   "years": "2568-2572",
+   "url": "https://so06.tci-thaijo.org/index.php/jra"
+  },
+  {
+   "cat": "social06",
+   "name": "วารสารวิจัยและพัฒนา วไลยอลงกรณ์ ในพระบรมราชูปถัมภ์ สาขาวิทยาศาสตร์และเทคโนโลยี",
+   "en": "Science and Technology for Emerging Innovations in Praxis",
+   "issn": "-",
+   "years": "2568-2572",
+   "url": "https://so06.tci-thaijo.org/index.php/vrurdistjournal"
+  },
+  {
+   "cat": "social06",
+   "name": "วารสารวิชาการธรรมทรรศน์",
+   "en": "Dhammathas Academic Journal",
+   "issn": "1513-5845 / 2697-6676",
+   "years": "2568-2572",
+   "url": "https://so06.tci-thaijo.org/index.php/dhammathas"
+  },
+  {
+   "cat": "social06",
+   "name": "วารสารวิชาการนวัตกรรมสื่อสารสังคม",
+   "en": "The journal of social communication innovation",
+   "issn": "3027-7698 / 3027-7728",
+   "years": "2569-2572",
+   "url": "https://so06.tci-thaijo.org/index.php/jcosci"
+  },
+  {
+   "cat": "social06",
+   "name": "วารสารวิชาการมนุษยศาสตร์และสังคมศาสตร์ มหาวิทยาลัยบูรพา",
+   "en": "Academic Journal of Humanities and Social Sciences Burapha University",
+   "issn": "3027-8171",
+   "years": "2568-2572",
+   "url": "https://so06.tci-thaijo.org/index.php/husojournal"
+  },
+  {
+   "cat": "social06",
+   "name": "วารสารสถาบันพระปกเกล้า",
+   "en": "King Prajadhipok’s Institute Journal",
+   "issn": "3057-1065 / 3057-1073",
+   "years": "2569-2572",
+   "url": "https://so06.tci-thaijo.org/index.php/kpi_journal"
+  },
+  {
+   "cat": "social06",
+   "name": "วารสารสังคมศาสตร์และวัฒนธรรม",
+   "en": "Journal of Social Science and Cultural",
+   "issn": "2730-1362 / 2697-6269",
+   "years": "2568-2572",
+   "url": "https://so06.tci-thaijo.org/index.php/JSC"
+  },
+  {
+   "cat": "social06",
+   "name": "วารสารห้องสมุด สมาคมห้องสมุดแห่งประเทศไทยฯ",
+   "en": "TLA Bulletin (Thai Library Association)",
+   "issn": "0857-0086 / 2730-4086",
+   "years": "2569-2572",
+   "url": "https://so06.tci-thaijo.org/index.php/tla_bulletin"
+  },
+  {
+   "cat": "social06",
+   "name": "วารสารเครือข่ายส่งเสริมการวิจัยทางมนุษยศาสตร์และสังคมศาสตร์",
+   "en": "Humanities and Social Science Research Promotion Network Journal",
+   "issn": "3056-9907",
+   "years": "2568-2572",
+   "url": "https://so06.tci-thaijo.org/index.php/hsrnj"
+  },
+  {
+   "cat": "social06",
+   "name": "วารสารไทยคดีศึกษา",
+   "en": "The Journal of the Thai Khadi Research Institute",
+   "issn": "2985-0576 / 2985-0584",
+   "years": "2568-2572",
+   "url": "https://so06.tci-thaijo.org/index.php/thaikhadijournal"
+  },
+  {
+   "cat": "social07",
+   "name": "International Journal of Science Education and Teaching",
+   "en": "International Journal of Science Education and Teaching",
+   "issn": "2821-9163",
+   "years": "2569-2572",
+   "url": "https://so07.tci-thaijo.org/index.php/IJSET"
+  },
+  {
+   "cat": "social07",
+   "name": "International Journal of Sociologies and Anthropologies Science Reviews",
+   "en": "International Journal of Sociologies and Anthropologies Science Reviews",
+   "issn": "2985-2730",
+   "years": "2568-2568",
+   "url": "https://so07.tci-thaijo.org/index.php/IJSASR"
+  },
+  {
+   "cat": "social07",
+   "name": "วารสารบริหารธุรกิจ มหาวิทยาลัยสยาม",
+   "en": "Siam University Journal of Business Administration",
+   "issn": "3057-0654",
+   "years": "2569-2572",
+   "url": "https://so07.tci-thaijo.org/index.php/sujba"
+  },
+  {
+   "cat": "social07",
+   "name": "วารสารวิชาการการบิน การเดินทาง และการบริการ",
+   "en": "Journal of Aviation, Travel, and Service",
+   "issn": "2822-0129 / 2822-0137",
+   "years": "2568-2572",
+   "url": "https://so07.tci-thaijo.org/index.php/tft"
+  },
+  {
+   "cat": "social07",
+   "name": "วารสารศิลปะและวัฒนธรรมลุ่มแม่น้ำมูล",
+   "en": "Arts and Culture Journal of the Lower Moon River",
+   "issn": "2822-1141 / 2822-0617",
+   "years": "2568-2572",
+   "url": "https://so07.tci-thaijo.org/index.php/acj"
+  },
+  {
+   "cat": "social08",
+   "name": "วารสารการจัดการโซ่คุณค่าและกลยุทธ์ธุรกิจ",
+   "en": "Journal of Value Chain Management and Business Strategy",
+   "issn": "2822-0226",
+   "years": "2569-2572",
+   "url": "https://so08.tci-thaijo.org/index.php/VCMBS"
+  },
+  {
+   "cat": "social08",
+   "name": "วารสารนิติศาสตร์ มหาวิทยาลัยแม่ฟ้าหลวง",
+   "en": "Mae Fah Luang University Law Journal",
+   "issn": "2774-0765 / 2774-020X",
+   "years": "2568-2572",
+   "url": "https://so08.tci-thaijo.org/index.php/MFULJ"
+  },
+  {
+   "cat": "social08",
+   "name": "วารสารวิชาการรัฐศาสตร์และรัฐประศาสนศาสตร์",
+   "en": "Academic Journal of Political Science and Public Administration",
+   "issn": "2822-065X / 2822-0676",
+   "years": "2568-2572",
+   "url": "https://so08.tci-thaijo.org/index.php/AJPP"
+  },
+  {
+   "cat": "social08",
+   "name": "วารสารวิทยาการจัดการ มหาวิทยาลัยราชภัฏอุดรธานี",
+   "en": "JOURNAL OF MANAGEMENT SCIENCE UDON THANI RAJABHAT UNIVERSITY",
+   "issn": "3056-9125",
+   "years": "2568-2572",
+   "url": "https://so08.tci-thaijo.org/index.php/MSJournal"
+  },
+  {
+   "cat": "social08",
+   "name": "วารสารอักษรศาสตร์และไทยศึกษา",
+   "en": "Journal of Arts and Thai Studies",
+   "issn": "2774-1419",
+   "years": "2568-2572",
+   "url": "https://so08.tci-thaijo.org/index.php/artssu"
+  },
+  {
+   "cat": "social09",
+   "name": "Journal of International Buddhist Studies",
+   "en": "Journal of International Buddhist Studies",
+   "issn": "1906-6244 / 2586-9620",
+   "years": "2568-2572",
+   "url": "https://so09.tci-thaijo.org/index.php/jibs"
+  },
+  {
+   "cat": "social09",
+   "name": "วารสารวิทยสารสนเทศและเทคโนโลยี",
+   "en": "Journal of Academic Information and Technology",
+   "issn": "2730-2199 / 2821-9414",
+   "years": "2568-2572",
+   "url": "https://so09.tci-thaijo.org/index.php/jait_ssru"
+  },
+  {
+   "cat": "social09",
+   "name": "วารสารสังคมศาสตร์และศาสตร์รวมสมัย",
+   "en": "Social Sciences and Modern Integrated Sciences",
+   "issn": "-",
+   "years": "2569-2572",
+   "url": "https://so09.tci-thaijo.org/index.php/JSMIS"
+  },
+  {
+   "cat": "social09",
+   "name": "วารสารสันติสุขปริทรรศน์",
+   "en": "Journal of Peace Periscope",
+   "issn": "-",
+   "years": "2568-2572",
+   "url": "https://so09.tci-thaijo.org/index.php/JPP"
+  },
+  {
+   "cat": "social10",
+   "name": "วารสารวิชาการครุศาสตร์อุตสาหกรรมและวิศวกรรมศึกษา",
+   "en": "Journal of Technical and Engineering Education",
+   "issn": "2985-2153",
+   "years": "2569-2572",
+   "url": "https://so10.tci-thaijo.org/index.php/FTEJournal"
+  },
+  {
+   "cat": "social11",
+   "name": "MANUSYA: Journal of Humanities",
+   "en": "MANUSYA: Journal of Humanities",
+   "issn": "-",
+   "years": "2568-2572",
+   "url": "https://so11.tci-thaijo.org/index.php/MANUSYA"
+  },
+  {
+   "cat": "social11",
+   "name": "PASAA",
+   "en": "PASAA",
+   "issn": "0125-2488 / 2287-0024",
+   "years": "2568-2572",
+   "url": "https://so11.tci-thaijo.org/index.php/PASAA"
+  },
+  {
+   "cat": "social12",
+   "name": "Journal of Contemporary Social Sciences and Humanities",
+   "en": "Journal of Contemporary Social Sciences and Humanities",
+   "issn": "2630-0583 / 2985-055X",
+   "years": "2568-2572",
+   "url": "https://so12.tci-thaijo.org/index.php/jcsh"
+  },
+  {
+   "cat": "social12",
+   "name": "RICE Journal of Creative Entrepreneurship and Management",
+   "en": "RICE Journal of Creative Entrepreneurship and Management",
+   "issn": "2730-2601 / 2821-9074",
+   "years": "2569-2572",
+   "url": "https://so12.tci-thaijo.org/index.php/RJCM"
+  },
+  {
+   "cat": "social14",
+   "name": "วารสารศิลปศาสตร์และวิทยาการจัดการ มหาวิทยาลัยเกษตรศาสตร์",
+   "en": "Journal of Liberal Arts and Management Science Kasetsart University",
+   "issn": "2985-2579",
+   "years": "2569-2572",
+   "url": "https://so14.tci-thaijo.org/index.php/jlams"
+  },
+  {
+   "cat": "social15",
+   "name": "วารสาร ปัญญาลิขิต",
+   "en": "Panyalikit Journal",
+   "issn": "3056-9036",
+   "years": "2569-2572",
+   "url": "https://so15.tci-thaijo.org/index.php/PYJ"
+  },
+  {
+   "cat": "social15",
+   "name": "วารสารพัฒนาธุรกิจและอุตสาหกรรม",
+   "en": "Journal of Business and Industrial Development",
+   "issn": "2985-2242 / 2985-2250",
+   "years": "2569-2572",
+   "url": "https://so15.tci-thaijo.org/index.php/Journalbid"
+  },
+  {
+   "cat": "social17",
+   "name": "Journal of English Language and Linguistics",
+   "en": "Journal of English Language and Linguistics",
+   "issn": "2730-2431 / 2821-952X",
+   "years": "2569-2572",
+   "url": "https://so17.tci-thaijo.org/index.php/JEL"
+  },
+  {
+   "cat": "social18",
+   "name": "วารสารการวิจัยเพื่อพัฒนาชุมชน (มนุษยศาสตร์และสังคมศาสตร์)",
+   "en": "Journal of Community Development Research (Humanities and Social Sciences)",
+   "issn": "2985-024X / 2985-0231",
+   "years": "2568-2572",
+   "url": "https://so18.tci-thaijo.org/index.php/JCDR-HS"
+  },
+  {
+   "cat": "social19",
+   "name": "วารสารนิติรัฐ",
+   "en": "Legal State Journal",
+   "issn": "2822-1281",
+   "years": "2568-2572",
+   "url": "https://so19.tci-thaijo.org/index.php/LSJ"
+  },
+  {
+   "cat": "social19",
+   "name": "วารสารวิชาการบัณฑิตวิทยาลัยสวนดุสิต",
+   "en": "Suan Dusit Graduate School Academic Journal",
+   "issn": "3027-6624 / 3027-6675",
+   "years": "2568-2572",
+   "url": "https://so19.tci-thaijo.org/index.php/SDUGSAJ"
+  }
+ ]
+}

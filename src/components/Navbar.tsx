@@ -25,6 +25,7 @@ const reportLinks = [
   { href: "/executive-summary/2569", label: "บทสรุปผู้บริหาร 2569" },
   { href: "/g9-2570", label: "การ์ดหัวข้อ ง.9 ปี 2570" },
   { href: "/#pathways", label: "ต่อยอด: SkillChain · ทุน SF · TCI" },
+  { href: "/tci-journals", label: "วารสาร TCI กลุ่ม 1 สำหรับส่งบทความ" },
 ];
 
 /** ค้นหาในรายงานผล → ส่งไปหน้าโครงการพร้อมคำค้น (ค้นชื่อโครงการ ผู้รับผิดชอบ พื้นที่ หน่วยงาน รหัส ERP) */
