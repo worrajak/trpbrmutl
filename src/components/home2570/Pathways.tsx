@@ -3,9 +3,11 @@
  *   SkillChain  — รับรองทักษะที่ได้จากโครงการ (แผนงานพัฒนากำลังคน)
  *   แหล่งทุนต่อยอด — SF1–SF4 สป.อว. + ทุนอื่นที่เปิดรับ ผูกกับแผนงานใต้ร่มฯ
  *   ตีพิมพ์ TCI — บทความที่ตอบรับแล้ว + วารสารที่ตรวจข้อมูลแล้ว
- * ข้อมูลจาก src/data/pathways-2570.json · สถานะปิดรับคำนวณจากวันนี้
+ * ทุน: rpf_funding_calls (published) ผ่าน getPublishedCalls() · สำรองจาก pathways-2570.json
+ * SkillChain/TCI: src/data/pathways-2570.json · สถานะปิดรับคำนวณจากวันนี้
  */
 import data from "@/data/pathways-2570.json";
+import { daysLeft, type FundingCall } from "@/lib/funding-calls";
 
 const planTone: Record<string, string> = {
   ผลักดันเทคโนโลยี: "bg-cyan-50 text-cyan-800 ring-cyan-200",
@@ -24,7 +26,7 @@ function PlanChip({ plan }: { plan: string }) {
 }
 
 function Deadline({ date, label, today }: { date: string; label: string; today: string }) {
-  const days = Math.round((Date.parse(date) - Date.parse(today)) / 86_400_000);
+  const days = daysLeft(date, today);
   const closed = days < 0;
   return (
     <span
@@ -40,8 +42,32 @@ function Deadline({ date, label, today }: { date: string; label: string; today: 
 const card = "overflow-hidden rounded-xl bg-white shadow-sm ring-1 ring-slate-200";
 const head = "px-4 py-2.5 text-[0.95rem] font-bold text-white";
 
-export default function Pathways({ today }: { today: string }) {
-  const { skillchain, sf, otherCalls, tci } = data;
+function Source({ c }: { c: FundingCall }) {
+  if (!c.source_url && !c.verified_at) return null;
+  const when = c.verified_at
+    ? new Date(c.verified_at).toLocaleDateString("th-TH", { day: "numeric", month: "short", year: "2-digit" })
+    : null;
+  return (
+    <p className="mt-1 text-[0.8rem] text-slate-500">
+      {when && <>ตรวจจากประกาศ {when}</>}
+      {c.source_url && (
+        <>
+          {when && " · "}
+          <a href={c.source_url} target="_blank" rel="noopener noreferrer" className="text-cyan-700 hover:underline">
+            ประกาศต้นทาง ↗
+          </a>
+        </>
+      )}
+    </p>
+  );
+}
+
+export default function Pathways({ today, calls }: { today: string; calls: FundingCall[] }) {
+  const { skillchain, tci } = data;
+  // แสดงทุนที่ยังเปิด + ที่เพิ่งปิดไม่เกิน 7 วัน (ขึ้นป้าย "ปิดแล้ว")
+  const shown = calls.filter((c) => daysLeft(c.deadline, today) >= -7);
+  const featured = shown.filter((c) => c.featured);
+  const others = shown.filter((c) => !c.featured);
 
   return (
     <section id="pathways" className="space-y-3">
@@ -95,43 +121,53 @@ export default function Pathways({ today }: { today: string }) {
         <div className={card}>
           <h3 className={`${head} bg-royal-600`}>
             💰 แหล่งทุนต่อยอด (SF และทุนอื่นที่เปิดรับ)
-            <span className="block text-[0.8rem] font-normal text-white/85">จากประกาศทางการ ตรวจ 21 พ.ย.–20 ธ.ค. 2569</span>
+            <span className="block text-[0.8rem] font-normal text-white/85">จากประกาศทางการ · ทีมกลางตรวจก่อนเผยแพร่</span>
           </h3>
           <div className="space-y-3 p-3.5 text-[0.9rem] leading-relaxed">
-            <div className="rounded-lg bg-slate-50 p-3">
-              <div className="flex flex-wrap items-start justify-between gap-2">
-                <b className="text-slate-800">{sf.name}</b>
-                <Deadline date={sf.deadline} label={sf.deadlineLabel} today={today} />
+            {featured.map((f) => (
+              <div key={f.name} className="rounded-lg bg-slate-50 p-3">
+                <div className="flex flex-wrap items-start justify-between gap-2">
+                  <b className="text-slate-800">{f.name}</b>
+                  <Deadline date={f.deadline} label={f.deadline_label || f.deadline} today={today} />
+                </div>
+                {f.themes.length > 0 && (
+                  <ul className="mt-2 space-y-1.5">
+                    {f.themes.map((t) => (
+                      <li key={t.code} className="flex flex-wrap items-center gap-x-2 gap-y-1">
+                        <b className="w-9 shrink-0 text-royal-700">{t.code}</b>
+                        <span className="min-w-[11rem] flex-1 text-slate-700">{t.name}</span>
+                        <PlanChip plan={t.plan} />
+                      </li>
+                    ))}
+                  </ul>
+                )}
+                {f.brief && <p className="mt-2 text-[0.85rem] text-slate-600">{f.brief}</p>}
+                {(f.minimum || f.how || f.period) && (
+                  <p className="mt-2 text-[0.85rem] text-slate-600">
+                    {f.minimum}
+                    {f.minimum && (f.how || f.period) && <br />}
+                    {[f.how, f.period].filter(Boolean).join(" · ")}
+                  </p>
+                )}
+                <Source c={f} />
               </div>
-              <ul className="mt-2 space-y-1.5">
-                {sf.themes.map((t) => (
-                  <li key={t.code} className="flex flex-wrap items-center gap-x-2 gap-y-1">
-                    <b className="w-9 shrink-0 text-royal-700">{t.code}</b>
-                    <span className="min-w-[11rem] flex-1 text-slate-700">{t.name}</span>
-                    <PlanChip plan={t.plan} />
-                  </li>
-                ))}
-              </ul>
-              <p className="mt-2 text-[0.85rem] text-slate-600">
-                {sf.minimum}
-                <br />
-                {sf.how} · {sf.period}
-              </p>
-            </div>
+            ))}
 
             <ul className="divide-y divide-slate-100">
-              {otherCalls.map((c) => (
+              {others.map((c) => (
                 <li key={c.name} className="py-2">
                   <div className="flex flex-wrap items-start justify-between gap-2">
                     <b className="text-slate-800">{c.name}</b>
-                    <Deadline date={c.deadline} label={c.deadlineLabel} today={today} />
+                    <Deadline date={c.deadline} label={c.deadline_label || c.deadline} today={today} />
                   </div>
                   <div className="mt-1 flex flex-wrap items-center gap-2 text-[0.85rem] text-slate-600">
                     <span className="min-w-[13rem] flex-1">{c.brief}</span>
-                    <PlanChip plan={c.plan} />
+                    {c.plan && <PlanChip plan={c.plan} />}
                   </div>
+                  <Source c={c} />
                 </li>
               ))}
+              {shown.length === 0 && <li className="py-2 text-slate-500">ยังไม่มีทุนที่เปิดรับในตอนนี้</li>}
             </ul>
           </div>
         </div>

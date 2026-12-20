@@ -1067,6 +1067,10 @@ function AreasPanel() {
         className="flex items-center justify-center gap-2 w-full rounded-lg bg-cyan-600 py-2.5 text-sm font-semibold text-white hover:bg-cyan-700">
         📚 เปิดหน้าจัดการสาขางานวิจัย →
       </a>
+      <a href="/admin/funding-calls"
+        className="flex items-center justify-center gap-2 w-full rounded-lg bg-amber-600 py-2.5 text-sm font-semibold text-white hover:bg-amber-700">
+        💰 แหล่งทุนต่อยอด (หน้าแรก) — เพิ่ม/ตรวจ/เผยแพร่ →
+      </a>
     </div>
   );
 }

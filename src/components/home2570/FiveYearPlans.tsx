@@ -39,7 +39,7 @@ const MAP = ["ผลักดันเทคโนโลยี → เสาห�
 
 export default function FiveYearPlans() {
   return (
-    <section className="overflow-hidden rounded-xl bg-white shadow-sm ring-1 ring-slate-200">
+    <section id="five-year" className="overflow-hidden rounded-xl bg-white shadow-sm ring-1 ring-slate-200">
       <h2 className="bg-slate-600 px-4 py-2.5 text-[0.95rem] font-bold text-white">
         🧭 แผน 5 ปีที่ต้องเดินตาม
         <span className="block text-[0.8rem] font-normal text-white/85">
