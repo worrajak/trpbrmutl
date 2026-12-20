@@ -18,6 +18,7 @@ maintained_by: Worrajak
 ## 🔥 Quick Access
 
 - เริ่มงานใหม่ → ดู [[_project-brief|brief ของ project active]]
+- หน้าแรกปีงบ 2570 (สามคอลัมน์ + แถบต่อยอด) → [[1_Projects/หน้าแรก-2570/_project-brief|หน้าแรก 2570]]
 - ดูผลปิดปีงบ 2569 → [[1_Projects/รายงานผลการดำเนินงาน-2569/ปิดปีงบ-2569-บันทึกการทำงาน|บันทึกการทำงาน + ตัวเลขที่ใช้อ้างอิง]]
 - ทำรายงานสิ้นปีงบ → [[1_Projects/รายงานผลการดำเนินงาน-2569/runbook-อัปเดตข้อมูล|runbook อัปเดตข้อมูล + build เล่ม]]
 - เปิดเอกสารตรวจรับ → [[1_Projects/acceptance-2569/_project-brief|Acceptance 2569]]
