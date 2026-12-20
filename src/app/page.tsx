@@ -5,6 +5,7 @@
  *   ซ้าย  — แผน 5 ปี 2571–2575 ที่แผนงานต้องเดินตาม
  *   กลาง  — แผนรับข้อเสนอ ง.9 ปี 2570 (ตามประกาศ ลว. 23 พ.ย. 2569)
  *   ขวา   — รายงานผลปี 2570 ณ วันนี้ (ไทม์ไลน์ · เส้นทางเงิน · การปล่อย งปม. รายหน่วยงาน)
+ * แถบล่าง — ต่อยอดจาก ง.8: SkillChain · แหล่งทุน SF และทุนอื่น · ตีพิมพ์ TCI (pathways-2570.json)
  *
  * หน้าแรกเดิม (dashboard ปี 2569 จาก Supabase) ย้ายไปที่ /report/2569
  * ข้อมูลปี 2570 อ่านจาก src/data/fy2570-status.json จนกว่าจะนำเข้าโครงการปี 2570 ลงฐานข้อมูล
@@ -15,6 +16,7 @@ import status from "@/data/fy2570-status.json";
 import FiveYearPlans from "@/components/home2570/FiveYearPlans";
 import G9Intake from "@/components/home2570/G9Intake";
 import Report2570 from "@/components/home2570/Report2570";
+import Pathways from "@/components/home2570/Pathways";
 
 export const revalidate = 3600;
 
@@ -56,6 +58,8 @@ export default function Home() {
         <G9Intake />
         <Report2570 today={today} />
       </div>
+
+      <Pathways today={today} />
 
       <p className="text-center text-[0.85rem] text-slate-500">
         รายงานผลปีงบประมาณ 2569 (ปิดแล้ว) ดูได้ที่{" "}
